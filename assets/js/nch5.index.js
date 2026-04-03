@@ -260,7 +260,7 @@
                         i = [];
                         for (var o in t)
                             i.push(o + "=" + encodeURIComponent(t[o]));
-                        (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
+                        (new Image).src = "//mock.mmstat.com/fsp.1.1?" + i.join("&")
                     }
                     var h = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (e) {
                         return typeof e
@@ -517,7 +517,7 @@
                         i = [];
                         for (var o in t)
                             i.push(o + "=" + encodeURIComponent(t[o]));
-                        (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
+                        (new Image).src = "//mock.mmstat.com/fsp.1.1?" + i.join("&")
                     }
                     var f = window,
                     d = document,
@@ -726,9 +726,9 @@
                     "use strict";
                     var i = t(2),
                     o = {
-                        log: "//log.mmstat.com/",
-                        gm: "//gm.mmstat.com/",
-                        gj: "//gj.mmstat.com/"
+                        log: "//mock.mmstat.com/",
+                        gm: "//mock.mmstat.com/",
+                        gj: "//mock.mmstat.com/"
                     };
                     n.mmstat_base = o;
                     var r = i.isIEX(8),
