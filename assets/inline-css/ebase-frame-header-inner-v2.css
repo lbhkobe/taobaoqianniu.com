@@ -1,0 +1,238 @@
+﻿.ebase-frame-header-inner-v2 {
+  position: relative;
+  padding: 0 47px;
+  font-weight: 500;
+}
+.ebase-frame-header-inner-v2:before, .ebase-frame-header-inner-v2:after {
+  content: " ";
+  display: table;
+}
+.ebase-frame-header-inner-v2:after {
+  clear: both;
+}
+.ebase-frame-header-root {
+  position: relative;
+  padding-bottom: 8px;
+  min-width: 1210px;
+}
+.ebase-frame-header-root.has-left-menu-root {
+  background: url("assets/img/O1CN01f0AXSF1uzW0EYAU4i_!!6000000006108-2-tps-4000-900.png");
+  background-size: cover;
+}
+.ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg {
+  display: none;
+}
+.ebase-frame-header-root .ebase-frame-header-root-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 380px;
+  width: 100%;
+}
+.ebase-frame-header-root.has-left-menu-root:after {
+  height: auto;
+  bottom: 0;
+}
+.ebase-frame-header-root .notice-top-wrapper {
+  position: relative;
+  z-index: 998;
+  margin: 8px 20px 0;
+}
+.ebase-frame-header-v2 {
+  min-width: 1210px;
+  position: relative;
+  margin-bottom: 0;
+}
+.ebase-frame-header-v2:before, .ebase-frame-header-v2:after {
+  content: " ";
+  display: table;
+}
+.ebase-frame-header-v2:after {
+  clear: both;
+}
+.ebase-frame-header-v2.ebase-frame-header-top {
+  z-index: 1000;
+  height: 60px;
+}
+.ebase-frame-header-v2.ebase-frame-header-down {
+  z-index: 999;
+}
+.ebase-frame-header-v2 a.ebase-frame-header-logo {
+  display: block;
+  float: left;
+  height: 30px;
+  width: 135px;
+  color: white;
+}
+.ebase-frame-header-v2 a.ebase-frame-header-logo:hover, .ebase-frame-header-v2 a.ebase-frame-header-logo:focus, .ebase-frame-header-v2 a.ebase-frame-header-logo:active {
+  color: white;
+}
+.ebase-frame-header-v2 a.ebase-frame-header-logo svg {
+  float: left;
+}
+.ebase-frame-header-v2 a.ebase-frame-header-logo .logo-text {
+  float: left;
+  margin-left: 10px;
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: normal;
+}
+.ebase-frame-header-v2.ebase-frame-header-down a.ebase-frame-header-logo {
+  height: 21px;
+}
+.ebase-frame-header-v2.ebase-frame-header-down a.ebase-frame-header-logo .logo-text {
+  line-height: 21px;
+  font-size: 18px;
+}
+.ebase-frame-header-v2 .ebase-frame-search {
+  position: absolute;
+  top: 16px;
+  right: 252px;
+}
+.ebase-frame-header-top .ebase-frame-header-logoWrapper {
+  float: left;
+  margin: 20px 0 0;
+}
+.ebase-frame-header-top .ebase-frame-header-split {
+  width: 1px;
+  background: #fff;
+  opacity: 0.3;
+  height: 21px;
+  float: left;
+  margin-right: 14px;
+  margin-top: 25px;
+}
+.ebase-frame-header-userTopBar-v2 {
+  float: right;
+  display: flex;
+  align-items: center;
+  margin-top: 7px;
+  position: relative;
+}
+.ebase-frame-header-userTopBar-v2 a.ebase-frame-header-userLink {
+  color: #fefefe;
+  opacity: 0.7;
+  margin-left: 16px;
+  font-size: 12px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ebase-frame-header-userTopBar-v2 a.ebase-frame-header-userLink > span {
+  vertical-align: middle;
+  margin-top: 5px;
+}
+.ebase-frame-header-userTopBar-v2 a.ebase-frame-header-userLink:hover, .ebase-frame-header-userTopBar-v2 a.ebase-frame-header-userLink:focus {
+  opacity: 1;
+}
+.ebase-frame-header-userTopBar-v2 a.ebase-frame-header-userLink.ebase-frame-header-disabled > a {
+  color: #99cfff;
+  cursor: default;
+}
+.ebase-frame-header-switch {
+  margin-right: 14px;
+  padding: 3px 6px;
+  vertical-align: middle;
+  font-size: 14px;
+  font-weight: normal;
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  display: inline-block;
+  text-align: center;
+  position: absolute;
+  right: -10px;
+  top: 64px;
+  cursor: pointer;
+}
+.ebase-frame-header-switch .ebase-frame-header-fanhui {
+  width: 12px;
+  margin-right: 4px;
+  margin-top: -2px;
+}
+a.ebase-frame-header-notification {
+  margin-left: 0px;
+}
+.ebase-frame-header-down {
+  transform: translate(0, 0);
+}
+.ebase-frame-header-down .ebase-frame-header-logoWrapper {
+  float: left;
+  width: 0;
+  overflow: hidden;
+  margin: 14px 0 0 0;
+}
+.ebase-frame-header-down .link-wrapper {
+  display: none;
+}
+.ebase-frame-header-down .ebase-frame-header-userLink {
+  display: none;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive {
+  background: url("assets/img/O1CN01f0AXSF1uzW0EYAU4i_!!6000000006108-2-tps-4000-900.png");
+  background-size: cover;
+  min-width: 1320px;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive .ebase-frame-header-logoWrapper {
+  width: 10%;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive .ebase-frame-header-topMenu {
+  width: 80%;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive .ebase-frame-header-userLink {
+  display: inline-block;
+  width: 5%;
+  text-align: center;
+  line-height: 50px;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive .link-wrapper {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  height: 50px;
+  width: 10%;
+  padding-right: 10px;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive .link-wrapper .ebase-frame-header-userLink {
+  width: 20px;
+  margin-right: 8px;
+  line-height: 22px;
+  color: #fefefe;
+  opacity: 0.7;
+}
+.ebase-frame-header-down.ebase-frame-header-menuStickyActive .link-wrapper .ebase-frame-header-userLink:hover, .ebase-frame-header-down.ebase-frame-header-menuStickyActive .link-wrapper .ebase-frame-header-userLink:focus {
+  opacity: 1;
+}
+@media (max-width: 1480px) {
+  .ebase-frame-header-down.ebase-frame-header-menuStickyActive .top-menu-list .item {
+    margin-right: 20px;
+  }
+}
+@media (min-width: 1480px) and (max-width: 1600px) {
+  .ebase-frame-header-down.ebase-frame-header-menuStickyActive .top-menu-list .item {
+    margin-right: 24px;
+  }
+}
+@media (min-width: 1600px) {
+  .ebase-frame-header-down.ebase-frame-header-menuStickyActive .top-menu-list .item {
+    margin-right: 29px;
+  }
+}
+.ebase-frame-header-help-remind {
+  position: relative;
+  top: -8px;
+  display: inline-block;
+  right: 0px;
+  width: 8px;
+  height: 8px;
+  background-color: #f3d024;
+  border-radius: 50%;
+}
+.ebase-frame-header-guide-popover .ant-popover-inner {
+  border-radius: 10px;
+}
+.ebase-frame-header-guide-popover-content a {
+  position: relative;
+  right: -120px;
+}

@@ -1,0 +1,46 @@
+﻿.modal-version-v2 .ant-drawer-content .ant-drawer-header {
+  border-bottom: none;
+}
+.modal-version-v2 .ant-modal-content {
+  box-shadow: 0px 0px 12px 0px rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-close-x::before {
+  font-size: 20px !important;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-header {
+  padding: 18px 24px;
+  border-bottom: none;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-header .ant-modal-title {
+  line-height: 24px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-body {
+  padding: 12px 24px;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-footer {
+  border-top: none;
+  height: 60px;
+  line-height: 60px;
+  padding: 0 24px;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-footer .ant-btn {
+  height: 36px;
+  border-radius: 9px;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-footer .ant-btn.ant-btn-primary {
+  background-color: #3D5EFF !important;
+}
+.modal-version-v2 .ant-modal-content .ant-modal-footer button + button {
+  margin-left: 12px;
+}
+
+.modal-version-v2 .ant-drawer-content .ant-drawer-header {
+  border-bottom: none;
+}
+.modal-version-v2 .ant-drawer-content .ant-drawer-body {
+  padding-top: 0px;
+}

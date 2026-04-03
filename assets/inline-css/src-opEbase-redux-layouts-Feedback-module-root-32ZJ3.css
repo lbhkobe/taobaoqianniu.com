@@ -1,0 +1,84 @@
+﻿.src-opEbase-redux-layouts-Feedback-module-root-32ZJ3 {
+  text-align: center;
+  z-index: 11;
+  margin: 0 auto;
+  height: 0;
+}
+
+.src-opEbase-redux-layouts-Feedback-module-qrWrapper-2WqgI {
+  position: absolute;
+  bottom: 10px;
+  right: 120px;
+  padding: 10px;
+  background: #fff;
+}
+.src-opEbase-redux-layouts-Feedback-module-qrWrapper-2WqgI:hover {
+  z-index: 1;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+.src-opEbase-redux-layouts-Feedback-module-qrWrapper-2WqgI:hover .src-opEbase-redux-layouts-Feedback-module-qrImg-3yMVk {
+  width: 94px;
+  height: 94px;
+  background-size: 94px;
+}
+
+.src-opEbase-redux-layouts-Feedback-module-qrCode-17Eo0 {
+  float: left;
+}
+.src-opEbase-redux-layouts-Feedback-module-qrCode-17Eo0 .src-opEbase-redux-layouts-Feedback-module-title-l0qRP {
+  color: #333;
+}
+.src-opEbase-redux-layouts-Feedback-module-qrCode-17Eo0 .src-opEbase-redux-layouts-Feedback-module-qrImg-3yMVk {
+  background-image: url(assets/img/TB13D_mKpXXXXaAapXXXXXXXXXX-80-80.png);
+  width: 36px;
+  height: 36px;
+  background-size: 36px;
+  background-repeat: no-repeat;
+  transition: all 200ms ease-in;
+}
+.src-opEbase-redux-layouts-Feedback-module-qrCode-17Eo0.src-opEbase-redux-layouts-Feedback-module-weixin-1CuGF {
+  margin-left: 20px;
+}
+
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w {
+  position: absolute;
+  top: -142px;
+  right: 0;
+  width: 77px;
+  height: 77px;
+  background: #2062E6;
+  color: #fff;
+  border-radius: 50%;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w .src-opEbase-redux-layouts-Feedback-module-feedbackIcon-1uKV- {
+  font-size: 42px;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w .src-opEbase-redux-layouts-Feedback-module-feedbackTxt-2ZJmD {
+  display: none;
+  font-size: 16px;
+  line-height: 22px;
+  margin-top: 15px;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w:before {
+  content: " ";
+  background: rgba(0, 0, 0, 0);
+  transition: all ease 200ms;
+  border-radius: 50%;
+  width: 38px;
+  height: 7px;
+  position: absolute;
+  left: 19px;
+  bottom: -25px;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w:hover {
+  cursor: pointer;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w:hover .src-opEbase-redux-layouts-Feedback-module-feedbackIcon-1uKV- {
+  display: none;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w:hover .src-opEbase-redux-layouts-Feedback-module-feedbackTxt-2ZJmD {
+  display: inline-block;
+}
+.src-opEbase-redux-layouts-Feedback-module-feedback-33X4w:hover:before {
+  background: rgba(0, 0, 0, 0.2);
+}

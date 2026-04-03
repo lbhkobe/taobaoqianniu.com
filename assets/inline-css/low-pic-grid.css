@@ -1,0 +1,56 @@
+﻿.low-pic-grid {
+  display: flex;
+  position: relative;
+}
+.low-pic-grid .low-index-transparent {
+  float: left;
+  margin-top: 18px;
+}
+.low-pic-grid .index-cell {
+  margin: 0 0 0 10px;
+  font-size: 14px;
+  height: 100%;
+}
+.low-pic-grid .index-cell .title {
+  color: #111111;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+.low-pic-grid.horizontal {
+  flex-direction: row;
+}
+.low-pic-grid.vertical {
+  flex-direction: column;
+  align-items: start;
+}
+.low-pic-grid.vertical .index-cell {
+  margin: 10px 0 0 0;
+  width: 100%;
+}
+.low-pic-grid.vertical .index-cell .title {
+  margin-bottom: 0;
+}
+.low-pic-grid.shadow {
+  padding: 0 0 15px 15px;
+  display: flex;
+  align-items: end;
+  position: relative;
+}
+.low-pic-grid.shadow::before {
+  content: "";
+  background: linear-gradient(90deg, rgba(61, 94, 255, 0.06) 0%, rgba(61, 94, 255, 0) 100%);
+  height: 80%;
+  width: 100%;
+  border-radius: 9px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.low-pic-grid .grid-img-item img {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

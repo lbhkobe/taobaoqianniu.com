@@ -1,0 +1,854 @@
+﻿@charset "UTF-8";
+@font-face {
+  font-family: "AlibabaSans102";
+  src: url("assets/fonts/AlibabaSans102-Bd.ttf") format("truetype");
+}
+.double-eleven2-grass-planting .ebase-frame-header, .double-eleven2-preheat-more-than-1d .ebase-frame-header, .double-eleven2-preheat .ebase-frame-header, .double-eleven2-activity .ebase-frame-header, .double-eleven2-activity-home .ebase-frame-header, .double-eleven2-registration-preheat .ebase-frame-header, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header, .double-eleven2-check .ebase-frame-header {
+  background: transparent;
+  box-shadow: none;
+}
+.double-eleven2-grass-planting .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-preheat-more-than-1d .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-preheat .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-activity .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-activity-home .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-registration-preheat .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header .ebase-Frame__treeTriangle, .double-eleven2-check .ebase-frame-header .ebase-Frame__treeTriangle {
+  color: rgba(255, 255, 255, 0.5);
+}
+.double-eleven2-grass-planting .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-preheat-more-than-1d .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-preheat .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-activity .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-activity-home .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-registration-preheat .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header .ebase-Frame__emptyMenuContent, .double-eleven2-check .ebase-frame-header .ebase-Frame__emptyMenuContent {
+  position: absolute;
+}
+.double-eleven2-grass-planting .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-preheat-more-than-1d .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-preheat .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-activity .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-activity-home .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-registration-preheat .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header-root .ebase-Frame__title, .double-eleven2-check .ebase-frame-header-root .ebase-Frame__title {
+  white-space: nowrap;
+  max-width: 194px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.double-eleven2-grass-planting .ebase-frame-header-root.has-left-menu-root, .double-eleven2-activity-gap-period .ebase-frame-header-root.has-left-menu-root, .double-eleven2-registration-preheat .ebase-frame-header-root.has-left-menu-root, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header-root.has-left-menu-root, .double-eleven2-preheat-more-than-1d .ebase-frame-header-root.has-left-menu-root, .double-eleven2-preheat .ebase-frame-header-root.has-left-menu-root {
+  background-image: var(--bgImage);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-grass-planting .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg, .double-eleven2-activity-gap-period .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg, .double-eleven2-registration-preheat .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg, .double-eleven2-preheat-more-than-1d .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg, .double-eleven2-preheat .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg {
+  display: none;
+}
+.double-eleven2-grass-planting .ebase-frame-header-root-bg, .double-eleven2-activity-gap-period .ebase-frame-header-root-bg, .double-eleven2-registration-preheat .ebase-frame-header-root-bg, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header-root-bg, .double-eleven2-preheat-more-than-1d .ebase-frame-header-root-bg, .double-eleven2-preheat .ebase-frame-header-root-bg {
+  height: 500px !important;
+}
+.double-eleven2-grass-planting .ebase-frame-header-root-bg, .double-eleven2-activity-gap-period .ebase-frame-header-root-bg, .double-eleven2-registration-preheat .ebase-frame-header-root-bg, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header-root-bg, .double-eleven2-preheat-more-than-1d .ebase-frame-header-root-bg, .double-eleven2-preheat .ebase-frame-header-root-bg {
+  background-image: var(--bgImage);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-grass-planting .ebase-frame-header-menuStickyActive, .double-eleven2-activity-gap-period .ebase-frame-header-menuStickyActive, .double-eleven2-registration-preheat .ebase-frame-header-menuStickyActive, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header-menuStickyActive, .double-eleven2-preheat-more-than-1d .ebase-frame-header-menuStickyActive, .double-eleven2-preheat .ebase-frame-header-menuStickyActive {
+  background-image: var(--bgImage);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+.double-eleven2-activity-wrapper, .double-eleven2-grass-planting-wrapper, .double-eleven2-registration-preheat-wrapper, .double-eleven2-activity-end-wrapper, .double-eleven2-activity-gap-period-wrapper, .double-eleven2-registration-preheat-more-than-1d-wrapper, .double-eleven2-preheat-more-than-1d-wrapper, .double-eleven2-registration-wrapper, .double-eleven2-preheat-wrapper {
+  position: relative;
+  float: left;
+  height: 0;
+  left: 12px;
+  margin-left: 10px;
+  margin-top: 11px;
+}
+.double-eleven2-activity-wrapper .calendar-gif, .double-eleven2-grass-planting-wrapper .calendar-gif, .double-eleven2-registration-preheat-wrapper .calendar-gif, .double-eleven2-activity-end-wrapper .calendar-gif, .double-eleven2-activity-gap-period-wrapper .calendar-gif, .double-eleven2-registration-preheat-more-than-1d-wrapper .calendar-gif, .double-eleven2-preheat-more-than-1d-wrapper .calendar-gif, .double-eleven2-registration-wrapper .calendar-gif, .double-eleven2-preheat-wrapper .calendar-gif {
+  position: absolute;
+  z-index: 1;
+  top: -9px;
+  left: -14px;
+  width: 210px;
+  height: 70px;
+  cursor: pointer;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.double-eleven2-activity-wrapper .calendar-gif-no-activity, .double-eleven2-grass-planting-wrapper .calendar-gif-no-activity, .double-eleven2-registration-preheat-wrapper .calendar-gif-no-activity, .double-eleven2-activity-end-wrapper .calendar-gif-no-activity, .double-eleven2-activity-gap-period-wrapper .calendar-gif-no-activity, .double-eleven2-registration-preheat-more-than-1d-wrapper .calendar-gif-no-activity, .double-eleven2-preheat-more-than-1d-wrapper .calendar-gif-no-activity, .double-eleven2-registration-wrapper .calendar-gif-no-activity, .double-eleven2-preheat-wrapper .calendar-gif-no-activity {
+  left: -12px !important;
+  cursor: auto;
+}
+.double-eleven2-activity-wrapper .count-down-wrapper, .double-eleven2-grass-planting-wrapper .count-down-wrapper, .double-eleven2-registration-preheat-wrapper .count-down-wrapper, .double-eleven2-activity-end-wrapper .count-down-wrapper, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper, .double-eleven2-registration-wrapper .count-down-wrapper, .double-eleven2-preheat-wrapper .count-down-wrapper {
+  position: relative;
+  z-index: 2;
+  top: -7px;
+  left: 62px;
+  background-repeat: no-repeat;
+  float: left;
+  margin-left: -25px;
+  padding: 19px 29px 2px 0;
+  border-radius: 25px;
+  pointer-events: none;
+}
+.double-eleven2-activity-wrapper .count-down-wrapper .dapinglink, .double-eleven2-grass-planting-wrapper .count-down-wrapper .dapinglink, .double-eleven2-registration-preheat-wrapper .count-down-wrapper .dapinglink, .double-eleven2-activity-end-wrapper .count-down-wrapper .dapinglink, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper .dapinglink, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper .dapinglink, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper .dapinglink, .double-eleven2-registration-wrapper .count-down-wrapper .dapinglink, .double-eleven2-preheat-wrapper .count-down-wrapper .dapinglink {
+  pointer-events: auto;
+}
+.double-eleven2-activity-wrapper .count-down-wrapper .registerLink, .double-eleven2-grass-planting-wrapper .count-down-wrapper .registerLink, .double-eleven2-registration-preheat-wrapper .count-down-wrapper .registerLink, .double-eleven2-activity-end-wrapper .count-down-wrapper .registerLink, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper .registerLink, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper .registerLink, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper .registerLink, .double-eleven2-registration-wrapper .count-down-wrapper .registerLink, .double-eleven2-preheat-wrapper .count-down-wrapper .registerLink {
+  pointer-events: auto;
+  cursor: pointer;
+  position: relative;
+  top: 12px;
+  left: 14px;
+}
+.double-eleven2-activity-wrapper .count-down-wrapper .top, .double-eleven2-grass-planting-wrapper .count-down-wrapper .top, .double-eleven2-registration-preheat-wrapper .count-down-wrapper .top, .double-eleven2-activity-end-wrapper .count-down-wrapper .top, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper .top, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper .top, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper .top, .double-eleven2-registration-wrapper .count-down-wrapper .top, .double-eleven2-preheat-wrapper .count-down-wrapper .top {
+  margin-bottom: 1px;
+  width: 105px;
+  height: 11px;
+}
+.double-eleven2-activity-wrapper .count-down-wrapper .bottom, .double-eleven2-activity-wrapper .count-down-wrapper .bottom a, .double-eleven2-grass-planting-wrapper .count-down-wrapper .bottom, .double-eleven2-grass-planting-wrapper .count-down-wrapper .bottom a, .double-eleven2-registration-preheat-wrapper .count-down-wrapper .bottom, .double-eleven2-registration-preheat-wrapper .count-down-wrapper .bottom a, .double-eleven2-activity-end-wrapper .count-down-wrapper .bottom, .double-eleven2-activity-end-wrapper .count-down-wrapper .bottom a, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper .bottom, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper .bottom a, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper .bottom, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper .bottom a, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper .bottom, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper .bottom a, .double-eleven2-registration-wrapper .count-down-wrapper .bottom, .double-eleven2-registration-wrapper .count-down-wrapper .bottom a, .double-eleven2-preheat-wrapper .count-down-wrapper .bottom, .double-eleven2-preheat-wrapper .count-down-wrapper .bottom a {
+  font-size: 12px;
+  margin: 1px 0 0 2px;
+  white-space: nowrap;
+  font-weight: bold;
+  color: #fff;
+}
+.double-eleven2-activity-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-grass-planting-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-registration-preheat-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-activity-end-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-activity-gap-period-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-registration-preheat-more-than-1d-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-preheat-more-than-1d-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-registration-wrapper .count-down-wrapper .inner-wrapper, .double-eleven2-preheat-wrapper .count-down-wrapper .inner-wrapper {
+  display: inline-block;
+  min-width: 67px;
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemOne-23xra {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemTwo-2X_pF {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemThree-2doIc {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  20% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemOne2-TRdJJ {
+  0% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemTwo2-115uW {
+  0% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  30% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideOne-1-4La {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideTwo-1PUwO {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideThree-2L5vb {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideOne2-zDRPi {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+@keyframes src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideTwo2-2WT9d {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+.double-eleven2-activity div.ebase-frame-header-root.has-left-menu-root, .double-eleven2-activity section.ebase-frame-header-menuStickyActive {
+  background-image: var(--activityBgImage);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-activity div.ebase-frame-header-root-bg {
+  background-image: var(--activityBgImage);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-activity-home, .double-eleven2-check {
+  font-family: "AlibabaSans102";
+}
+.double-eleven2-activity-home .home .oui-floor-nav, .double-eleven2-check .home .oui-floor-nav {
+  top: 460px;
+}
+.double-eleven2-activity-home a.ebase-frame-header-userLink:hover, .double-eleven2-check a.ebase-frame-header-userLink:hover {
+  color: #f3d024;
+}
+.double-eleven2-activity-home div.ebase-frame-header-root.has-left-menu-root, .double-eleven2-check div.ebase-frame-header-root.has-left-menu-root {
+  background-image: var(--activityBgImage);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-activity-home div.ebase-frame-header-root.has-left-menu-root div.ebase-frame-header-root-bg, .double-eleven2-check div.ebase-frame-header-root.has-left-menu-root div.ebase-frame-header-root-bg {
+  display: none;
+}
+.double-eleven2-activity-home div.ebase-frame-header-root-bg, .double-eleven2-check div.ebase-frame-header-root-bg {
+  height: 710px !important;
+}
+.double-eleven2-activity-home div.ebase-frame-header-root-bg, .double-eleven2-check div.ebase-frame-header-root-bg {
+  background-image: var(--activityBgImage);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-activity-home div.ebase-frame-header-root, .double-eleven2-check div.ebase-frame-header-root {
+  position: relative;
+  padding-top: 362px;
+}
+.double-eleven2-activity-home div.ebase-frame-header-root .ebase-Activity-module__root, .double-eleven2-check div.ebase-frame-header-root .ebase-Activity-module__root {
+  margin: 0 40px;
+  position: absolute;
+  bottom: 0;
+  top: -362px;
+  left: -15px;
+  right: -15px;
+  z-index: -1;
+}
+.double-eleven2-activity-home .showItem .double-eleven-video-bg:nth-of-type(1), .double-eleven2-check .showItem .double-eleven-video-bg:nth-of-type(1) {
+  opacity: 1;
+}
+.double-eleven2-activity-home .showItem .double-eleven-video-bg:nth-of-type(2), .double-eleven2-check .showItem .double-eleven-video-bg:nth-of-type(2) {
+  opacity: 0;
+}
+.double-eleven2-activity-home .hideItem .double-eleven-video-bg:nth-of-type(2), .double-eleven2-check .hideItem .double-eleven-video-bg:nth-of-type(2) {
+  opacity: 1;
+}
+.double-eleven2-activity-home .hideItem .double-eleven-video-bg:nth-of-type(1), .double-eleven2-check .hideItem .double-eleven-video-bg:nth-of-type(1) {
+  opacity: 0;
+}
+.double-eleven2-activity-home .double-eleven-video-bg, .double-eleven2-check .double-eleven-video-bg {
+  position: absolute;
+  top: 0;
+  left: -100px;
+  right: -100px;
+  bottom: 0;
+  height: 100%;
+  display: none;
+  margin: 0 auto;
+  transition-duration: 1000ms;
+}
+.double-eleven2-activity-home .double-eleven-video-bg .lib-video video, .double-eleven2-check .double-eleven-video-bg .lib-video video {
+  background: transparent !important;
+}
+.double-eleven2-activity-home .double-eleven-video-bg > div, .double-eleven2-check .double-eleven-video-bg > div {
+  height: 100%;
+}
+@media (max-width: 1480px) {
+  .double-eleven2-activity-home .double-eleven-video-bg, .double-eleven2-check .double-eleven-video-bg {
+    width: 1600px;
+  }
+}
+@media (min-width: 1480px) and (max-width: 1600px) {
+  .double-eleven2-activity-home .double-eleven-video-bg, .double-eleven2-check .double-eleven-video-bg {
+    width: 1700px;
+  }
+}
+@media (min-width: 1600px) {
+  .double-eleven2-activity-home .double-eleven-video-bg, .double-eleven2-check .double-eleven-video-bg {
+    width: 1800px;
+  }
+}
+.double-eleven2-activity-home .double-eleven-video-bg::after, .double-eleven2-check .double-eleven-video-bg::after {
+  display: block;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 10;
+  width: 60px;
+  background-image: linear-gradient(90deg, #d42145 0%, transparent 100%);
+}
+.double-eleven2-activity-home .double-eleven-video-bg::before, .double-eleven2-check .double-eleven-video-bg::before {
+  display: block;
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  width: 60px;
+  background-image: linear-gradient(90deg, transparent 0%, #d42145 100%);
+}
+.double-eleven2-activity-home .double-eleven-video-bg.show-double-eleven-video, .double-eleven2-check .double-eleven-video-bg.show-double-eleven-video {
+  display: block;
+}
+.double-eleven2-activity-home .double-eleven-video-bg .lib-video, .double-eleven2-check .double-eleven-video-bg .lib-video {
+  line-height: 0;
+}
+@media (max-width: 1480px) {
+  .double-eleven2-activity-home .fixed-width .double-eleven-video-bg, .double-eleven2-check .fixed-width .double-eleven-video-bg {
+    width: 1600px;
+  }
+}
+@media (min-width: 1480px) and (max-width: 1600px) {
+  .double-eleven2-activity-home .fixed-width .double-eleven-video-bg, .double-eleven2-check .fixed-width .double-eleven-video-bg {
+    width: 1600px;
+  }
+}
+@media (min-width: 1600px) {
+  .double-eleven2-activity-home .fixed-width .double-eleven-video-bg, .double-eleven2-check .fixed-width .double-eleven-video-bg {
+    width: 1600px;
+  }
+}
+.double-eleven2-activity-home .vjs-control-bar, .double-eleven2-activity-home .vjs-center-container, .double-eleven2-check .vjs-control-bar, .double-eleven2-check .vjs-center-container {
+  display: none;
+}
+.double-eleven2-activity-home .ebase-frame-header-menuStickyActive, .double-eleven2-check .ebase-frame-header-menuStickyActive {
+  background-image: var(--activityBgImage);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.double-eleven2-activity-home .left-data, .double-eleven2-check .left-data {
+  margin-left: 28px;
+}
+.double-eleven2-activity-home .left-data .divide-line, .double-eleven2-check .left-data .divide-line {
+  width: 430px;
+  height: 4px;
+  margin: 20px 0;
+  border-radius: 14px;
+  opacity: 0.5;
+  background: linear-gradient(90deg, #FFFFFF 0%, rgba(255, 255, 255, 0) 100%);
+}
+.double-eleven2-activity-home .left-data .sub-order-text, .double-eleven2-check .left-data .sub-order-text {
+  margin-bottom: 5px;
+  font-size: 16px;
+  color: #fff;
+  font-weight: bold;
+}
+.double-eleven2-activity-home .left-data .sub-order-wrapper, .double-eleven2-check .left-data .sub-order-wrapper {
+  color: #fff;
+  font-size: 50px;
+  vertical-align: text-top;
+  min-width: 440px;
+  height: 50px;
+  line-height: 64px;
+  font-family: "AlibabaSans102";
+  font-weight: bold;
+}
+.double-eleven2-activity-home .left-data .sub-order-wrapper .oui-counter-digit, .double-eleven2-check .left-data .sub-order-wrapper .oui-counter-digit {
+  vertical-align: bottom;
+}
+.double-eleven2-activity-home .left-data .sub-order-wrapper .unit-wrapper, .double-eleven2-check .left-data .sub-order-wrapper .unit-wrapper {
+  display: inline-block;
+  position: relative;
+  top: -40px;
+  font-size: 28px;
+  line-height: 150px;
+  margin-right: 6px;
+  vertical-align: text-top;
+}
+.double-eleven2-activity-home .left-data .sub-order-wrapper .oui-counter-yen:before, .double-eleven2-check .left-data .sub-order-wrapper .oui-counter-yen:before {
+  display: inline;
+  content: "¥";
+}
+.double-eleven2-activity-home .left-data .sub-order-wrapper .oui-counter-comma, .double-eleven2-check .left-data .sub-order-wrapper .oui-counter-comma {
+  position: relative;
+  top: -8px;
+  line-height: 50px;
+}
+.double-eleven2-activity-home .left-today-data-wrapper, .double-eleven2-check .left-today-data-wrapper {
+  position: absolute;
+  display: flex;
+  top: 30px;
+  left: 15px;
+  z-index: 1000;
+}
+.double-eleven2-activity-home .left-today-data-logo, .double-eleven2-check .left-today-data-logo {
+  width: 120px;
+  margin-bottom: 8px;
+  margin-top: 4px;
+}
+.double-eleven2-activity-home .today-info-wrapper, .double-eleven2-check .today-info-wrapper {
+  min-height: 115px;
+}
+.double-eleven2-activity-home .timestamp-wrapper, .double-eleven2-check .timestamp-wrapper {
+  display: inline-block;
+  font-size: 20px;
+  color: #fff;
+  font-weight: bold;
+}
+.double-eleven2-activity-home .timestamp-wrapper .tip, .double-eleven2-check .timestamp-wrapper .tip {
+  margin-left: 4px;
+}
+.double-eleven2-activity-home .timestamp-wrapper .text, .double-eleven2-check .timestamp-wrapper .text {
+  font-size: 16px;
+}
+.double-eleven2-activity-home .payAmt-wrapper, .double-eleven2-check .payAmt-wrapper {
+  color: #fff;
+  font-size: 80px;
+  vertical-align: text-top;
+  min-width: 540px;
+  height: 80px;
+  line-height: 80px;
+  font-family: "AlibabaSans102";
+  font-weight: bold;
+}
+.double-eleven2-activity-home .payAmt-wrapper .activity-entrance, .double-eleven2-check .payAmt-wrapper .activity-entrance {
+  display: inline-block;
+  cursor: pointer;
+  height: 92px;
+  animation: 1s ease-out 0s 1 normal forwards running double-eleven2-activity-fadeIn, 0.6s ease-out 0.9s 1 normal none running double-eleven2-activity-hover-shake;
+}
+.double-eleven2-activity-home .payAmt-wrapper .activity-entrance img, .double-eleven2-check .payAmt-wrapper .activity-entrance img {
+  margin-top: -12px;
+  width: 100%;
+  height: 100%;
+}
+.double-eleven2-activity-home .payAmt-wrapper .unit-wrapper, .double-eleven2-check .payAmt-wrapper .unit-wrapper {
+  display: inline-block;
+  position: relative;
+  top: -15px;
+  font-size: 40px;
+  line-height: 150px;
+  vertical-align: text-top;
+}
+.double-eleven2-activity-home .payAmt-wrapper .oui-counter-digit, .double-eleven2-check .payAmt-wrapper .oui-counter-digit {
+  vertical-align: bottom;
+}
+.double-eleven2-activity-home .payAmt-wrapper .oui-counter-comma, .double-eleven2-check .payAmt-wrapper .oui-counter-comma {
+  position: relative;
+  top: -8px;
+  font-size: 74px;
+  line-height: 88px;
+}
+.double-eleven2-activity-home .payAmt-wrapper .oui-counter-yen:before, .double-eleven2-check .payAmt-wrapper .oui-counter-yen:before {
+  display: inline;
+  content: "¥";
+}
+.double-eleven2-activity-home .other-index-wrapper, .double-eleven2-check .other-index-wrapper {
+  position: relative;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+.double-eleven2-activity-home .other-index-wrapper .show-data, .double-eleven2-check .other-index-wrapper .show-data {
+  position: relative;
+  z-index: 0;
+  transition-duration: 1000ms;
+  opacity: 0;
+}
+.double-eleven2-activity-home .other-index-wrapper .hide-data, .double-eleven2-check .other-index-wrapper .hide-data {
+  transition-duration: 1000ms;
+  position: absolute;
+  top: 5px;
+  opacity: 1;
+  z-index: 1;
+}
+.double-eleven2-activity-home .other-index-wrapper.show-left-data .show-data, .double-eleven2-check .other-index-wrapper.show-left-data .show-data {
+  opacity: 1;
+  z-index: 1;
+}
+.double-eleven2-activity-home .other-index-wrapper.show-left-data .hide-data, .double-eleven2-check .other-index-wrapper.show-left-data .hide-data {
+  opacity: 0;
+  z-index: 0;
+}
+.double-eleven2-activity-home .other-index-wrapper .left-data-toggle, .double-eleven2-check .other-index-wrapper .left-data-toggle {
+  position: relative;
+  z-index: 10;
+  top: -2px;
+  margin-right: 10px;
+  width: 19px;
+  height: 19px;
+  cursor: pointer;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index-net, .double-eleven2-check .other-index-wrapper .other-index-net {
+  margin-right: 10px;
+  display: inline-block;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index-net-item-link, .double-eleven2-check .other-index-wrapper .other-index-net-item-link {
+  width: 84px;
+  font-size: 14px;
+  padding: 3px 6px;
+  height: 20px;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: #FF335E;
+  line-height: 20px;
+  text-align: center;
+  margin-left: 4px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index-net .left-data-toggle, .double-eleven2-check .other-index-wrapper .other-index-net .left-data-toggle {
+  top: 0px;
+  margin-right: 2px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index-net-item, .double-eleven2-check .other-index-wrapper .other-index-net-item {
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index-net .tip, .double-eleven2-check .other-index-wrapper .other-index-net .tip {
+  position: relative;
+  top: -2px;
+  margin: 0 2px 0 4px;
+  width: 15px;
+  height: 15px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index-net .low-createcrowd, .double-eleven2-check .other-index-wrapper .other-index-net .low-createcrowd {
+  padding-left: 0px;
+  top: 0px;
+  position: relative;
+  margin-right: 0px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index, .double-eleven2-check .other-index-wrapper .other-index {
+  margin-right: 10px;
+  display: inline-block;
+  color: #fff;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index .tip, .double-eleven2-check .other-index-wrapper .other-index .tip {
+  position: relative;
+  top: -2px;
+  margin: 0 2px 0 4px;
+  width: 15px;
+  height: 15px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index .num, .double-eleven2-check .other-index-wrapper .other-index .num {
+  position: relative;
+  top: 1px;
+  font-size: 20px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index span, .double-eleven2-check .other-index-wrapper .other-index span {
+  margin-left: 8px;
+}
+.double-eleven2-activity-home .other-index-wrapper .other-index img, .double-eleven2-check .other-index-wrapper .other-index img {
+  position: relative;
+  top: -1px;
+  width: 6px;
+  margin-left: 4px;
+}
+.double-eleven2-activity-home .right-data-wrapper, .double-eleven2-check .right-data-wrapper {
+  position: absolute;
+  top: 16px;
+  right: 15px;
+  z-index: 1000;
+}
+.double-eleven2-activity-home .right-data-toggle, .double-eleven2-check .right-data-toggle {
+  position: relative;
+  cursor: pointer;
+  color: #fff;
+  font-size: 14px;
+  text-align: right;
+}
+.double-eleven2-activity-home .right-data-toggle > span, .double-eleven2-check .right-data-toggle > span {
+  display: inline-block;
+  line-height: 30px;
+}
+.double-eleven2-activity-home .right-data-toggle .oui-pro-tips, .double-eleven2-check .right-data-toggle .oui-pro-tips {
+  display: inline-block;
+  margin-left: 5px;
+  position: relative;
+  top: 4px;
+}
+.double-eleven2-activity-home .right-data-toggle .oui-pro-tips .highlightPointBackground, .double-eleven2-check .right-data-toggle .oui-pro-tips .highlightPointBackground {
+  background: #fff !important;
+}
+.double-eleven2-activity-home .right-data-toggle .oui-pro-tips .highlightPointCenter, .double-eleven2-check .right-data-toggle .oui-pro-tips .highlightPointCenter {
+  position: relative;
+  border: 1px solid #fff;
+  background: transparent !important;
+}
+.double-eleven2-activity-home .right-data-toggle .oui-pro-tips .highlightPointCenter::after, .double-eleven2-check .right-data-toggle .oui-pro-tips .highlightPointCenter::after {
+  content: "+";
+  display: inline-block;
+  position: absolute;
+  top: -8px;
+  left: 4px;
+  font-size: 20px;
+}
+.double-eleven2-activity-home .right-data-toggle img, .double-eleven2-check .right-data-toggle img {
+  position: relative;
+  top: -1px;
+  width: 30px;
+}
+.double-eleven2-activity-home .right-data-list, .double-eleven2-check .right-data-list {
+  max-height: 286px;
+  overflow-y: scroll;
+}
+.double-eleven2-activity-home .right-data-list.has-animation.show-list .right-data-item:nth-of-type(1), .double-eleven2-check .right-data-list.has-animation.show-list .right-data-item:nth-of-type(1) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemOne-23xra 500ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-animation.show-list .right-data-item:nth-of-type(2), .double-eleven2-check .right-data-list.has-animation.show-list .right-data-item:nth-of-type(2) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemTwo-2X_pF 650ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-animation.show-list .right-data-item:nth-of-type(3), .double-eleven2-check .right-data-list.has-animation.show-list .right-data-item:nth-of-type(3) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemThree-2doIc 800ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-animation.hide-list .right-data-item, .double-eleven2-check .right-data-list.has-animation.hide-list .right-data-item {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+.double-eleven2-activity-home .right-data-list.has-animation.hide-list .right-data-item:nth-of-type(3), .double-eleven2-check .right-data-list.has-animation.hide-list .right-data-item:nth-of-type(3) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideOne-1-4La 500ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-animation.hide-list .right-data-item:nth-of-type(2), .double-eleven2-check .right-data-list.has-animation.hide-list .right-data-item:nth-of-type(2) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideTwo-1PUwO 650ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-animation.hide-list .right-data-item:nth-of-type(1), .double-eleven2-check .right-data-list.has-animation.hide-list .right-data-item:nth-of-type(1) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideThree-2L5vb 800ms linear;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item, .double-eleven2-check .right-data-list .right-data-item {
+  position: relative;
+  max-width: 480px;
+  margin-bottom: 6px;
+  height: 66px;
+  padding: 10px 18px;
+  min-width: 480px;
+  padding-right: 160px;
+  border-radius: 8px;
+  color: #fff;
+  background: rgba(135, 27, 95, 0.49);
+  background-repeat: no-repeat;
+  backdrop-filter: blur(30px);
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-title, .double-eleven2-check .right-data-list .right-data-item .right-data-item-title {
+  margin-bottom: 3px;
+  white-space: nowrap;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-desc, .double-eleven2-check .right-data-list .right-data-item .right-data-item-desc {
+  max-width: 400px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item.predict-wrapper, .double-eleven2-check .right-data-list .right-data-item.predict-wrapper {
+  padding: 10px 18px 10px 18px;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item.predict-wrapper .right-data-item-title, .double-eleven2-check .right-data-list .right-data-item.predict-wrapper .right-data-item-title {
+  margin-bottom: 0;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .bg-img, .double-eleven2-check .right-data-list .right-data-item .bg-img {
+  position: absolute;
+  top: 89px;
+  right: 0;
+  width: 102px;
+  opacity: 0.5;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item:hover, .double-eleven2-check .right-data-list .right-data-item:hover {
+  background: rgba(135, 27, 95, 0.3);
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-title, .double-eleven2-check .right-data-list .right-data-item .right-data-item-title {
+  font-weight: bold;
+  font-size: 16px;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-title .tip, .double-eleven2-check .right-data-list .right-data-item .right-data-item-title .tip {
+  margin: 0 2px 0 4px;
+  width: 15px;
+  height: 15px;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-num, .double-eleven2-check .right-data-list .right-data-item .right-data-item-num {
+  margin-top: 4px;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 24px;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-desc, .double-eleven2-check .right-data-list .right-data-item .right-data-item-desc {
+  font-weight: normal;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-btns, .double-eleven2-check .right-data-list .right-data-item .right-data-item-btns {
+  position: absolute;
+  top: 20px;
+  right: 12px;
+}
+.double-eleven2-activity-home .right-data-list .right-data-item .right-data-item-btns .btn, .double-eleven2-check .right-data-list .right-data-item .right-data-item-btns .btn {
+  display: inline-block;
+  margin-left: 8px;
+  height: 34px;
+  cursor: pointer;
+  line-height: 34px;
+  width: 96px;
+  text-align: center;
+  background: #FEFFFF;
+  border-radius: 18px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #F74241;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item, .double-eleven2-check .right-data-list.has-two .right-data-item {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 16px;
+  width: 218px;
+  height: 242px;
+  border: none;
+  padding: 20px 10px;
+  padding-right: 30px;
+  background: rgba(255, 108, 152, 0.2);
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item:nth-of-type(1), .double-eleven2-check .right-data-list.has-two .right-data-item:nth-of-type(1) {
+  padding-right: 26px;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item:last-child, .double-eleven2-check .right-data-list.has-two .right-data-item:last-child {
+  margin-right: 0;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item .right-data-item-title, .double-eleven2-check .right-data-list.has-two .right-data-item .right-data-item-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item .right-data-item-num, .double-eleven2-check .right-data-list.has-two .right-data-item .right-data-item-num {
+  font-size: 22px;
+  margin-top: 0;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item .right-data-item-desc, .double-eleven2-check .right-data-list.has-two .right-data-item .right-data-item-desc {
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 28px;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item .right-data-item-btns, .double-eleven2-check .right-data-list.has-two .right-data-item .right-data-item-btns {
+  bottom: 20px;
+  left: 6px;
+  right: auto;
+  top: auto;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item:hover, .double-eleven2-check .right-data-list.has-two .right-data-item:hover {
+  background: rgba(255, 108, 152, 0.12);
+}
+.double-eleven2-activity-home .right-data-list.has-two.has-animation.show-list .right-data-item:nth-of-type(1), .double-eleven2-check .right-data-list.has-two.has-animation.show-list .right-data-item:nth-of-type(1) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemTwo2-115uW 500ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-two.has-animation.show-list .right-data-item:nth-of-type(2), .double-eleven2-check .right-data-list.has-two.has-animation.show-list .right-data-item:nth-of-type(2) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemOne2-TRdJJ 650ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-two.has-animation.hide-list .right-data-item, .double-eleven2-check .right-data-list.has-two.has-animation.hide-list .right-data-item {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+.double-eleven2-activity-home .right-data-list.has-two.has-animation.hide-list .right-data-item:nth-of-type(2), .double-eleven2-check .right-data-list.has-two.has-animation.hide-list .right-data-item:nth-of-type(2) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideTwo2-2WT9d 500ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-two.has-animation.hide-list .right-data-item:nth-of-type(1), .double-eleven2-check .right-data-list.has-two.has-animation.hide-list .right-data-item:nth-of-type(1) {
+  animation: src-opEbase-ActivityDoubleEleven-Activity-module-rightItemHideOne2-zDRPi 650ms linear;
+}
+.double-eleven2-activity-home .right-data-list.has-two .right-data-item-btns .btn:first-child, .double-eleven2-check .right-data-list.has-two .right-data-item-btns .btn:first-child {
+  margin-left: 2px;
+}
+.double-eleven2-activity-home-data-tip-wrapper.ant-tooltip-placement-top.oui-canary-tooltip .ant-tooltip-inner::after, .double-eleven2-check-data-tip-wrapper.ant-tooltip-placement-top.oui-canary-tooltip .ant-tooltip-inner::after {
+  bottom: 8px;
+}
+.double-eleven2-activity-home-data-tip-wrapper.oui-canary-tooltip .ant-tooltip-inner, .double-eleven2-check-data-tip-wrapper.oui-canary-tooltip .ant-tooltip-inner {
+  border-radius: 4px;
+  padding: 12px;
+  min-width: 210px;
+  box-shadow: 0 2px 12px 0 #AE344C;
+  font-size: 12px;
+  line-height: 18px;
+}
+.double-eleven2-activity-home-data-tip-wrapper.oui-canary-tooltip .ant-tooltip-inner::after, .double-eleven2-check-data-tip-wrapper.oui-canary-tooltip .ant-tooltip-inner::after {
+  display: block;
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 22px;
+  border-radius: 0 0 4px 4px;
+  background-image: url("assets/img/O1CN01JW7CVv23wbumjKsOP_!!6000000007320-2-tps-412-44.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.activity-special-menuContent {
+  width: 210px !important;
+}
+.double-eleven2-registration-preheat-wrapper .calendar-gif-no-activity, .double-eleven2-activity-gap-period-wrapper .calendar-gif-no-activity, .double-eleven2-registration-preheat-more-than-1d-wrapper .calendar-gif-no-activity, .double-eleven2-activity-end-wrapper .calendar-gif-no-activity, .double-eleven2-registration-wrapper .calendar-gif-no-activity {
+  left: -6px !important;
+}
+.double-eleven2-registration-preheat-wrapper .calendar-gif-no-activity .registerLink, .double-eleven2-activity-gap-period-wrapper .calendar-gif-no-activity .registerLink, .double-eleven2-registration-preheat-more-than-1d-wrapper .calendar-gif-no-activity .registerLink, .double-eleven2-activity-end-wrapper .calendar-gif-no-activity .registerLink, .double-eleven2-registration-wrapper .calendar-gif-no-activity .registerLink {
+  color: #FFFFFF;
+  position: absolute;
+  left: 52px;
+  bottom: 19px;
+}
+.double-eleven2-activity-end-wrapper .calendar-gif-no-activity, .double-eleven2-activity-gap-period-wrapper .calendar-gif-no-activity {
+  cursor: pointer;
+}
+
+.src-opEbase-ActivityDoubleEleven-Activity-module-root-VgKVN {
+  position: relative;
+  z-index: 2000;
+}

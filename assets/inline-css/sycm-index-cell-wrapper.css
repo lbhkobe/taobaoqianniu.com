@@ -1,0 +1,13 @@
+﻿.sycm-index-cell-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+.sycm-index-cell-wrapper .oui-index-cell-indexChange {
+  max-width: initial;
+}
+.sycm-index-cell-wrapper .oui-index-cell-indexValue {
+  margin-bottom: 2px;
+}
+.sycm-index-cell-wrapper .oui-index-cell-ratioTrendIcon {
+  width: auto;
+}

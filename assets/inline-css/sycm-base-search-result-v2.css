@@ -1,0 +1,69 @@
+﻿.sycm-base-search-result-v2 {
+  margin-top: -16px;
+  overflow-y: overlay;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.sycm-base-search-result-v2-main, .sycm-base-search-result-v2-info {
+  height: 610px;
+}
+.sycm-base-search-result-v2-info .sycm-base-search-result-v2-feedback {
+  position: absolute;
+  bottom: 0;
+}
+.sycm-base-search-result-v2-right-arrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ccc;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  margin-top: -6px;
+}
+.sycm-base-search-result-v2-card-right-arrow {
+  right: 12px;
+}
+.sycm-base-search-result-v2-list {
+  flex: 1 0 auto;
+}
+.sycm-base-search-result-v2-list-synonym {
+  color: #999;
+  height: 48px;
+  line-height: 48px;
+  cursor: default;
+}
+.sycm-base-search-result-v2-list-guess.sycm-base-search-result-v2-list-item {
+  height: 40px;
+  line-height: 40px;
+}
+.sycm-base-search-result-v2-list-itemType {
+  padding: 6px 16px 0 15px;
+  display: inline-flex;
+  gap: 6px;
+}
+.sycm-base-search-result-v2-list-itemType span {
+  cursor: pointer;
+  background: #F7F8FA;
+  border-radius: 6px;
+  padding: 3px 6px;
+}
+.sycm-base-search-result-v2-list-itemType-active {
+  color: #3D5EFF;
+}
+.sycm-base-search-result-v2 em {
+  color: #1c64e8;
+  font-style: normal;
+}
+.sycm-base-search-result-v2 .active {
+  background: rgba(153, 153, 153, 0.2);
+}
+.sycm-base-search-result-v2 .has-bottom-border:after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  bottom: 0;
+  width: calc(100% - 32px);
+  height: 1px;
+  border-bottom: 1px solid #ecf2f8;
+}

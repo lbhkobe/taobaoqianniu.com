@@ -1,0 +1,51 @@
+﻿.operation-strategy-wrapper a {
+  font-size: 12px;
+  color: #2062e6;
+}
+.operation-strategy-wrapper .anticon-down {
+  color: #2062e6;
+  margin-left: 3px;
+}
+.operation-strategy-wrapper .anticon-down.reverse {
+  transform: rotate(180deg);
+  transition: 0.1s;
+}
+
+.sycm-operate-strategy {
+  width: 310px;
+}
+.sycm-operate-strategy .center-text {
+  display: inline-block;
+  width: 48px;
+}
+.sycm-operate-strategy.ant-popover-inner {
+  border-radius: 6px;
+}
+.sycm-operate-strategy-category-title {
+  line-height: 17px;
+  font-size: 12px;
+  color: #999999;
+}
+.sycm-operate-strategy-category-list {
+  margin-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.sycm-operate-strategy-category-list-item {
+  margin: 0 8px 8px 0;
+  min-width: 82px;
+  padding: 0 6px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  font-size: 12px;
+  border-radius: 2px;
+  color: #333333;
+  background-color: #f6f6f6;
+  box-sizing: border-box;
+}
+.sycm-operate-strategy-category-list-item:hover {
+  cursor: pointer;
+  color: #2062e6;
+  background-color: #e8effc;
+}

@@ -1,0 +1,22 @@
+﻿.strategy-from {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+  top: -1px;
+}
+.strategy-from a.strategy-from-link {
+  color: #999999;
+}
+.strategy-from .resource-from-tag {
+  height: 20px;
+  background-color: #f1af00;
+  border-radius: 10px;
+  padding: 0 6px 0 10px;
+  margin-right: 4px;
+  color: #fff;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}

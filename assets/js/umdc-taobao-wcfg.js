@@ -1,0 +1,1 @@
+(function(){window.BXSS_WEB_CFG=window.BXSS_WEB_CFG||{};})();

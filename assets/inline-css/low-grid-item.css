@@ -1,0 +1,20 @@
+﻿.low-grid-item {
+  position: relative;
+}
+.low-grid-item.bordered {
+  border: 1px solid #eaeaea;
+  margin: 0 -1px -1px 0;
+}
+.low-grid-item .grid-tag {
+  color: #fff;
+  background-color: red;
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: block;
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  border-radius: 18px;
+  transform: scale(0.7);
+}

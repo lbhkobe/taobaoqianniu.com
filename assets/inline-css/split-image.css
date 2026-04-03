@@ -1,0 +1,27 @@
+﻿.repeater-wrapper .split-image {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  z-index: 10;
+  width: 64px;
+  height: 64px;
+  transform: translateY(-50%);
+}
+.repeater-wrapper .empty-tag {
+  background-color: #f7f9fb;
+  text-align: center;
+  line-height: 50px;
+  font-size: 30px;
+  color: rgba(0, 0, 0, 0.14902);
+}
+
+.repeater-empty {
+  line-height: 100px;
+  text-align: center;
+}
+
+.low-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

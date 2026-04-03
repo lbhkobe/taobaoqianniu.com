@@ -1,0 +1,383 @@
+﻿.sycm-async-icon {
+  display: inline-block;
+  color: inherit;
+  font-size: 1em;
+  font-style: normal;
+  line-height: 0;
+  text-align: center;
+  text-transform: none;
+  vertical-align: -0.125em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sycm-async-icon > * {
+  line-height: 1;
+}
+
+.sycm-async-icon svg {
+  display: inline-block;
+}
+
+.sycm-async-icon::before {
+  display: none;
+}
+
+.sycm-async-icon .sycm-async-icon-icon {
+  display: block;
+}
+
+.sycm-async-icon-spin::before,
+.sycm-async-icon-spin,
+.sycm-async-icon-loading,
+.sycm-async-icon-loading::before {
+  display: inline-block;
+  -webkit-animation: loadingCircle 2s infinite linear;
+  animation: loadingCircle 2s infinite linear;
+}
+
+@-webkit-keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+.sycm-async-icon-xxs {
+  font-size: 12px;
+}
+.sycm-async-icon-xs {
+  font-size: 14px;
+}
+.sycm-async-icon-small {
+  font-size: 16px;
+}
+.sycm-async-icon-medium {
+  font-size: 20px;
+}
+.sycm-async-icon-large {
+  font-size: 24px;
+}
+.sycm-async-icon-xl {
+  font-size: 32px;
+}
+.sycm-async-icon-xxl {
+  font-size: 48px;
+}
+.sycm-async-icon-xxxl {
+  font-size: 64px;
+}
+.sycm-async-icon-lg {
+  font-size: 1.33333333em;
+    line-height: 0.75em;
+    vertical-align: -15%;
+}
+.sycm-async-icon-2x {
+  font-size: 2em;
+}
+.sycm-async-icon-3x {
+  font-size: 3em;
+}
+.sycm-async-icon-4x {
+  font-size: 4em;
+}
+.sycm-async-icon-5x {
+  font-size: 5em;
+}
+
+
+.sycm-async-icon {
+  display: inline-block;
+  color: inherit;
+  font-size: 1em;
+  font-style: normal;
+  line-height: 0;
+  text-align: center;
+  text-transform: none;
+  vertical-align: -0.125em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sycm-async-icon > * {
+  line-height: 1;
+}
+
+.sycm-async-icon svg {
+  display: inline-block;
+}
+
+.sycm-async-icon::before {
+  display: none;
+}
+
+.sycm-async-icon .sycm-async-icon-icon {
+  display: block;
+}
+
+.sycm-async-icon-spin::before,
+.sycm-async-icon-spin,
+.sycm-async-icon-loading,
+.sycm-async-icon-loading::before {
+  display: inline-block;
+  -webkit-animation: loadingCircle 2s infinite linear;
+  animation: loadingCircle 2s infinite linear;
+}
+
+@-webkit-keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+.sycm-async-icon-xxs {
+  font-size: 12px;
+}
+.sycm-async-icon-xs {
+  font-size: 14px;
+}
+.sycm-async-icon-small {
+  font-size: 16px;
+}
+.sycm-async-icon-medium {
+  font-size: 20px;
+}
+.sycm-async-icon-large {
+  font-size: 24px;
+}
+.sycm-async-icon-xl {
+  font-size: 32px;
+}
+.sycm-async-icon-xxl {
+  font-size: 48px;
+}
+.sycm-async-icon-xxxl {
+  font-size: 64px;
+}
+.sycm-async-icon-lg {
+  font-size: 1.33333333em;
+    line-height: 0.75em;
+    vertical-align: -15%;
+}
+.sycm-async-icon-2x {
+  font-size: 2em;
+}
+.sycm-async-icon-3x {
+  font-size: 3em;
+}
+.sycm-async-icon-4x {
+  font-size: 4em;
+}
+.sycm-async-icon-5x {
+  font-size: 5em;
+}
+
+
+.sycm-async-icon {
+  display: inline-block;
+  color: inherit;
+  font-size: 1em;
+  font-style: normal;
+  line-height: 0;
+  text-align: center;
+  text-transform: none;
+  vertical-align: -0.125em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sycm-async-icon > * {
+  line-height: 1;
+}
+
+.sycm-async-icon svg {
+  display: inline-block;
+}
+
+.sycm-async-icon::before {
+  display: none;
+}
+
+.sycm-async-icon .sycm-async-icon-icon {
+  display: block;
+}
+
+.sycm-async-icon-spin::before,
+.sycm-async-icon-spin,
+.sycm-async-icon-loading,
+.sycm-async-icon-loading::before {
+  display: inline-block;
+  -webkit-animation: loadingCircle 2s infinite linear;
+  animation: loadingCircle 2s infinite linear;
+}
+
+@-webkit-keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+.sycm-async-icon-xxs {
+  font-size: 12px;
+}
+.sycm-async-icon-xs {
+  font-size: 14px;
+}
+.sycm-async-icon-small {
+  font-size: 16px;
+}
+.sycm-async-icon-medium {
+  font-size: 20px;
+}
+.sycm-async-icon-large {
+  font-size: 24px;
+}
+.sycm-async-icon-xl {
+  font-size: 32px;
+}
+.sycm-async-icon-xxl {
+  font-size: 48px;
+}
+.sycm-async-icon-xxxl {
+  font-size: 64px;
+}
+.sycm-async-icon-lg {
+  font-size: 1.33333333em;
+    line-height: 0.75em;
+    vertical-align: -15%;
+}
+.sycm-async-icon-2x {
+  font-size: 2em;
+}
+.sycm-async-icon-3x {
+  font-size: 3em;
+}
+.sycm-async-icon-4x {
+  font-size: 4em;
+}
+.sycm-async-icon-5x {
+  font-size: 5em;
+}
+
+
+.sycm-async-icon {
+  display: inline-block;
+  color: inherit;
+  font-size: 1em;
+  font-style: normal;
+  line-height: 0;
+  text-align: center;
+  text-transform: none;
+  vertical-align: -0.125em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sycm-async-icon > * {
+  line-height: 1;
+}
+
+.sycm-async-icon svg {
+  display: inline-block;
+}
+
+.sycm-async-icon::before {
+  display: none;
+}
+
+.sycm-async-icon .sycm-async-icon-icon {
+  display: block;
+}
+
+.sycm-async-icon-spin::before,
+.sycm-async-icon-spin,
+.sycm-async-icon-loading,
+.sycm-async-icon-loading::before {
+  display: inline-block;
+  -webkit-animation: loadingCircle 2s infinite linear;
+  animation: loadingCircle 2s infinite linear;
+}
+
+@-webkit-keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loadingCircle {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+.sycm-async-icon-xxs {
+  font-size: 12px;
+}
+.sycm-async-icon-xs {
+  font-size: 14px;
+}
+.sycm-async-icon-small {
+  font-size: 16px;
+}
+.sycm-async-icon-medium {
+  font-size: 20px;
+}
+.sycm-async-icon-large {
+  font-size: 24px;
+}
+.sycm-async-icon-xl {
+  font-size: 32px;
+}
+.sycm-async-icon-xxl {
+  font-size: 48px;
+}
+.sycm-async-icon-xxxl {
+  font-size: 64px;
+}
+.sycm-async-icon-lg {
+  font-size: 1.33333333em;
+    line-height: 0.75em;
+    vertical-align: -15%;
+}
+.sycm-async-icon-2x {
+  font-size: 2em;
+}
+.sycm-async-icon-3x {
+  font-size: 3em;
+}
+.sycm-async-icon-4x {
+  font-size: 4em;
+}
+.sycm-async-icon-5x {
+  font-size: 5em;
+}
+

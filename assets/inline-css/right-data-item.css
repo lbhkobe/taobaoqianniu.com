@@ -1,0 +1,149 @@
+﻿.agency-carousel-container .right-data-item {
+  position: relative;
+  max-width: 480px;
+  margin-bottom: 6px;
+  height: 66px;
+  padding: 10px 18px;
+  min-width: 480px;
+  padding-right: 160px;
+  border-radius: 8px;
+  color: #fff;
+  background: rgba(135, 27, 95, 0.49);
+  background-repeat: no-repeat;
+  backdrop-filter: blur(30px);
+}
+.agency-carousel-container .right-data-item .right-data-item-title {
+  margin-bottom: 3px;
+  white-space: nowrap;
+}
+.agency-carousel-container .right-data-item .right-data-item-desc {
+  max-width: 400px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.agency-carousel-container .right-data-item.predict-wrapper {
+  padding: 10px 18px 10px 18px;
+}
+.agency-carousel-container .right-data-item.predict-wrapper .right-data-item-title {
+  margin-bottom: 0;
+}
+.agency-carousel-container .right-data-item .bg-img {
+  position: absolute;
+  top: 89px;
+  right: 0;
+  width: 102px;
+  opacity: 0.5;
+}
+.agency-carousel-container .right-data-item:hover {
+  background: rgba(135, 27, 95, 0.3);
+}
+.agency-carousel-container .right-data-item .right-data-item-title {
+  font-weight: bold;
+  font-size: 16px;
+}
+.agency-carousel-container .right-data-item .right-data-item-title .tip {
+  margin: 0 2px 0 4px;
+  width: 15px;
+  height: 15px;
+}
+.agency-carousel-container .right-data-item .right-data-item-num {
+  margin-top: 4px;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 24px;
+}
+.agency-carousel-container .right-data-item .right-data-item-desc {
+  font-weight: normal;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+}
+.agency-carousel-container .right-data-item .right-data-item-btns {
+  position: absolute;
+  top: 20px;
+  right: 12px;
+}
+.agency-carousel-container .right-data-item .right-data-item-btns .btn {
+  display: inline-block;
+  margin-left: 8px;
+  height: 34px;
+  cursor: pointer;
+  line-height: 34px;
+  width: 96px;
+  text-align: center;
+  background: #FEFFFF;
+  border-radius: 18px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #F74241;
+}
+.agency-carousel-container .high-price {
+  background: rgba(255, 255, 255, 0.9);
+}
+.agency-carousel-container .high-price .right-data-item-desc {
+  color: #FF0000;
+}
+.agency-carousel-container .high-price .right-data-item-btns .btn {
+  opacity: 0.9;
+  background: #FF0000;
+  color: #fff;
+}
+.agency-carousel-container .high-price .right-data-item-title {
+  color: #FF0000;
+}
+.agency-carousel-container .high-price .right-data-item-title img {
+  height: 22px;
+}
+.agency-carousel-container .high-price:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+.agency-carousel-container .agency-list {
+  max-height: 280px;
+  overflow: hidden;
+}
+.agency-carousel-container .carousel-inner {
+  transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+.agency-carousel-container .carousel-item {
+  flex: 1 0 25%;
+  margin: 0 8px;
+}
+.agency-carousel-container .agency-carousel-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  max-height: 280px;
+  perspective: 1000px;
+}
+.agency-carousel-container .agency-carousel-track {
+  width: 100%;
+  will-change: transform;
+  transition: transform 0.6s ease;
+}
+.agency-carousel-container .agency-carousel-item {
+  flex: 0 0 25%;
+  box-sizing: border-box;
+  transform-origin: center center;
+  transition: all 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transform-style: preserve-3d;
+}
+.agency-carousel-container .agency-carousel-item.slide-exit {
+  transform: rotateX(-90deg);
+  opacity: 0;
+}
+.agency-carousel-container .agency-carousel-item.slide-enter {
+  transform: rotateX(90deg);
+  opacity: 0;
+}
+.agency-carousel-container .agency-carousel-item.slide-enter-active {
+  transform: rotateX(0);
+  opacity: 1;
+}
+.agency-carousel-container .agency-carousel-item.slide-exit-active {
+  transform: rotateX(-90deg);
+  opacity: 0;
+}
+.agency-carousel-container .agency-carousel-track {
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+}

@@ -1,0 +1,35 @@
+﻿.recommend-words-wrapper {
+  margin-top: 2px;
+}
+.recommend-words-title {
+  font-size: 12px;
+  color: #999999;
+  line-height: 18px;
+}
+.recommend-words-list {
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.recommend-words-list .word {
+  padding: 0 4px;
+  margin: 0 6px 6px 0;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 20px;
+  border-radius: 2px;
+  background-color: #E7EFFF;
+}
+.recommend-words-list .word .text {
+  font-size: 12px;
+  color: #333333;
+}
+.recommend-words-list .word .separate {
+  margin: 0 6px;
+  height: 10px;
+  width: 1px;
+  background-color: #C3D2F5;
+}

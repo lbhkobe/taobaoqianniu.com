@@ -1,0 +1,19 @@
+﻿.low-button.low-button-v2:after {
+  display: none !important;
+}
+.low-button.low-button-v2.ant-btn-secondary {
+  background-color: #e1e9ff;
+  color: #5980ff;
+  border: none;
+  height: 28px;
+}
+.low-button.low-button-v2.ant-btn-secondary:hover {
+  background-color: #edf2ff;
+  color: #85a1ff;
+  border: none;
+}
+.low-button.low-button-v2.ant-btn-secondary:active {
+  background-color: #ccdaff;
+  color: #3861e8;
+  border: none;
+}

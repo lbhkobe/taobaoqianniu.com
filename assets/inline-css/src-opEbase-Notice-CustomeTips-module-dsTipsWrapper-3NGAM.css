@@ -1,0 +1,39 @@
+﻿.src-opEbase-Notice-CustomeTips-module-dsTipsWrapper-3NGAM {
+  overflow: hidden;
+}
+
+.src-opEbase-Notice-CustomeTips-module-dsTipsImageWrapper-3hv21 {
+  float: left;
+  margin-right: 20px;
+  max-width: 130px;
+  margin-top: 10px;
+}
+.src-opEbase-Notice-CustomeTips-module-dsTipsImageWrapper-3hv21 > img {
+  max-width: 100%;
+  width: auto;
+  vertical-align: middle;
+  border: 0;
+}
+
+.src-opEbase-Notice-CustomeTips-module-dsTips-3g7FC .ant-modal-content .ant-btn-primary {
+  padding: 0px 18px;
+  border-radius: 100px;
+  background-color: #3D5EFF !important;
+}
+
+.src-opEbase-Notice-CustomeTips-module-dsTips-3g7FC .ant-modal-content {
+  background-color: #f7faff;
+  background-image: url("assets/img/O1CN01sxSsYR29EXsycm3GQ_!!6000000008036-2-tps-440-440.png");
+  background-position: right bottom;
+  background-repeat: no-repeat;
+  background-size: 280px 280px;
+}
+
+.src-opEbase-Notice-CustomeTips-module-dsTips-3g7FC .ant-modal-header {
+  background-color: #f7faff;
+  border-bottom: none;
+}
+
+.src-opEbase-Notice-CustomeTips-module-dsTips-3g7FC .ant-modal-footer {
+  border-top: none;
+}

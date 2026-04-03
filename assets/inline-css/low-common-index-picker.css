@@ -1,0 +1,64 @@
+﻿.low-common-index-picker {
+  cursor: pointer;
+  margin-right: 16px;
+}
+.low-common-index-picker-control {
+  background: #F9F9F9;
+  border-radius: 4px;
+  padding: 5px 8px;
+  display: flex;
+  align-items: center;
+}
+.low-common-index-picker-control .num {
+  color: #5980FF;
+}
+.low-common-index-picker-flatten-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-left: 10px;
+}
+.low-common-index-picker-flatten-setting {
+  margin-bottom: 12px;
+}
+.low-common-index-picker-flatten-setting span:nth-child(2) {
+  color: #5980FF;
+  margin-right: 6px;
+  cursor: pointer;
+}
+.low-common-index-picker-flatten-setting span:nth-child(3) {
+  color: #999999;
+}
+.low-common-index-picker .outer {
+  background-color: #F0F2FA;
+}
+.low-common-index-picker .outer img {
+  width: 16px;
+  height: 15px;
+  margin-right: 4px;
+}
+.low-common-index-picker .inner span:nth-child(1) {
+  margin-right: 4px;
+}
+.low-common-index-picker .inner span:nth-child(2) {
+  margin-left: 4px;
+  color: #5980FF;
+}
+
+.low-common-index-picker-drawer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.low-common-index-picker-footer {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  bottom: 20px;
+  right: 8px;
+  width: 90%;
+  justify-content: space-between;
+}
+.low-common-index-picker-footer button {
+  margin-right: 8px;
+}

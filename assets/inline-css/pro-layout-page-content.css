@@ -1,0 +1,49 @@
+﻿.lowcode-plugin-comp-preview .pro-layout-page-content {
+  padding: 0px;
+}
+.lowcode-plugin-comp-preview .pro-layout-page {
+  min-height: auto !important;
+}
+.lowcode-plugin-comp-preview .pro-layout-page .oui-card {
+  margin-bottom: 0;
+}
+.lowcode-plugin-comp-preview,
+.lowcode-plugin-page-preview {
+  position: relative;
+}
+.lowcode-plugin-page-preview .pro-layout-page {
+  background-color: transparent;
+}
+.lowcode-comp-guider {
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 100;
+  display: block;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+}
+.lowcode-comp-guider img {
+  right: -9px;
+  position: relative;
+  top: -9px;
+  opacity: 0.6;
+}
+.lowcode-blood-guider {
+  position: absolute;
+  top: 0px;
+  right: 19px;
+  z-index: 100;
+  display: block;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+}
+.lowcode-blood-guider img {
+  top: -2px;
+  right: 0;
+  width: 26px;
+  position: relative;
+  opacity: 0.6;
+}

@@ -1,0 +1,29 @@
+﻿.low-common-index-picker-flatten-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.low-common-index-picker-flatten-group-checkbox-button {
+  background: #F7F8FA;
+  border-radius: 6px;
+  color: #666666;
+  height: 30px;
+  padding: 5.75px 9px;
+  width: fit-content;
+  border: 1px solid #F7F8FA;
+  text-decoration: underline;
+  text-decoration-color: #F7F8FA;
+  cursor: pointer;
+  margin-right: 10px;
+}
+.low-common-index-picker-flatten-group-title {
+  margin-right: 20px;
+}
+.low-common-index-picker-flatten-group .btn-checked {
+  color: #3D5EFF;
+  border: 1px solid #3D5EFF;
+}
+.low-common-index-picker-flatten-group .btn-last {
+  margin-right: 42px;
+}

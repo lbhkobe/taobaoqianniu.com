@@ -1,0 +1,17 @@
+﻿.low-Checkbox-v2 .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #5980FF !important;
+  border-color: #5980FF !important;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+}
+.low-Checkbox-v2 .ant-checkbox-inner {
+  width: 18px !important;
+  height: 18px !important;
+  border-radius: 6px !important;
+}
+.low-Checkbox-v2 .ant-checkbox-checked .ant-checkbox-inner:after {
+  left: 5px !important;
+  top: 3px !important;
+  transform: rotate(45deg) scale(0.8);
+  border-width: 2px;
+}

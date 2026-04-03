@@ -1,0 +1,2 @@
+﻿/** oui-ellipsis */
+/** oui-ellipsis */.oui-ellipsis {  overflow: hidden;  display: inline-block;  word-break: break-all;  width: 100%; }  .oui-ellipsis-lines {    position: relative; }    .oui-ellipsis-lines .shadow {      display: block;      position: absolute;      color: transparent;      opacity: 0;      z-index: -999; }  .oui-ellipsis-lineClamp {    position: relative;    overflow: hidden;    text-overflow: ellipsis;    display: -webkit-box; }

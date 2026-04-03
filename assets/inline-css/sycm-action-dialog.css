@@ -1,0 +1,104 @@
+﻿@charset "UTF-8";
+.sycm-action-dialog {
+  
+  
+  
+  
+}
+.sycm-action-dialog.recommend-tab .ant-modal-header {
+  padding: 0;
+  border-bottom: none;
+  background: #f7f6f6;
+}
+.sycm-action-dialog .ant-modal-title .oui-tabs .ant-tabs-nav-container {
+  font-size: 14px;
+}
+.sycm-action-dialog .oui-tabs .ant-tabs-bar {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+.sycm-action-dialog .oui-tabs .ant-tabs-nav .ant-tabs-tab {
+  padding: 17px 16px;
+  margin: 0;
+}
+.sycm-action-dialog .oui-tabs .ant-tabs-nav .ant-tabs-tab:hover {
+  color: #2062e6;
+}
+.sycm-action-dialog .oui-tabs .ant-tabs-ink-bar {
+  height: 0;
+}
+.sycm-action-dialog .oui-tabs .ant-tabs-nav .ant-tabs-tab-active {
+  background: #fff;
+  color: #000000;
+}
+.sycm-action-dialog .oui-canary-btn.ant-btn-hollow {
+  color: #2062e6;
+  border-color: #2062e6;
+}
+.sycm-action-dialog .oui-canary-btn.ant-btn-primary {
+  background-color: #2062e6;
+  border-color: #2062e6;
+}
+.sycm-action-dialog .oui-canary-input:focus, .sycm-action-dialog .ant-input:focus {
+  border-color: #2062e6 !important;
+}
+.sycm-action-dialog .oui-canary-input.ant-input-affix-wrapper:hover .ant-input:not(.ant-input-disabled) {
+  border-color: #2062e6 !important;
+}
+.sycm-action-dialog .recommend > div:not(.operate) {
+  margin-bottom: 15px;
+}
+.sycm-action-dialog .form-area {
+  display: flex;
+  align-items: center;
+}
+.sycm-action-dialog .form-area .label {
+  width: 82px;
+}
+.sycm-action-dialog.create .operate, .sycm-action-dialog.create-success .operate, .sycm-action-dialog.create-error .operate {
+  margin-top: 80px;
+}
+.sycm-action-dialog.recommend .operate {
+  margin-top: 30px;
+}
+.sycm-action-dialog.recommend .oui-canary-btn.ant-btn-primary.beyond-disable {
+  cursor: not-allowed;
+  opacity: 0.29;
+}
+.sycm-action-dialog .input-error-desc {
+  color: #FB2F2F;
+  margin-left: 78px;
+  margin-top: 9px;
+  font-size: 12px;
+}
+.sycm-action-dialog .operate {
+  text-align: right;
+}
+.sycm-action-dialog .operate button {
+  margin-left: 20px;
+}
+.sycm-action-dialog .main-text {
+  font-size: 20px;
+}
+.sycm-action-dialog .success-desc,
+.sycm-action-dialog .error-desc {
+  margin: 9px 0;
+  line-height: 22px;
+}
+.sycm-action-dialog .error-icon {
+  color: #FB2F2F;
+  margin-right: 2px;
+}
+.sycm-action-dialog .desc {
+  color: #9B9B9B;
+  line-height: 22px;
+}
+.sycm-action-dialog .tip::before {
+  display: inline-block;
+  margin-right: 4px;
+  color: #f5222d;
+  font-size: 14px;
+  font-family: SimSun, sans-serif;
+  line-height: 1;
+  content: "*";
+}

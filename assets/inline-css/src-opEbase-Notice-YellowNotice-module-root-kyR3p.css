@@ -1,0 +1,46 @@
+﻿.src-opEbase-Notice-YellowNotice-module-root-kyR3p {
+  padding: 11px 126px 11px 42px;
+  position: relative;
+  margin-bottom: 8px;
+  opacity: 0.9;
+  background-color: #fff7f2;
+  border-radius: 8px;
+  color: #333;
+}
+.src-opEbase-Notice-YellowNotice-module-root-kyR3p .oui-canary-icon {
+  margin-right: 8px;
+  font-size: 14px;
+  color: #f85948;
+  vertical-align: -1px;
+}
+
+.src-opEbase-Notice-YellowNotice-module-left-32UYE {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  font-size: 14px;
+  margin-top: -10px;
+  cursor: pointer;
+}
+
+.src-opEbase-Notice-YellowNotice-module-right-2bwiP {
+  position: absolute;
+  right: 16px;
+  top: 12px;
+  color: #5980ff;
+}
+.src-opEbase-Notice-YellowNotice-module-right-2bwiP .src-opEbase-Notice-YellowNotice-module-sycm-async-icon-2vABs {
+  position: relative;
+  top: 2px;
+}
+
+.src-opEbase-Notice-YellowNotice-module-noticeLink-2os0L {
+  margin-left: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  margin-right: 15px;
+}
+
+.src-opEbase-Notice-YellowNotice-module-content-2L9qO {
+  cursor: pointer;
+}

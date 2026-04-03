@@ -1,0 +1,20 @@
+﻿.sycm-operation-strategy-iframe-drawer {
+  z-index: 3000;
+}
+.sycm-operation-strategy-iframe-drawer .ant-drawer-wrapper-body {
+  display: flex;
+  flex-direction: column;
+}
+.sycm-operation-strategy-iframe-drawer .ant-drawer-wrapper-body .ant-drawer-header {
+  flex-shrink: 0;
+}
+.sycm-operation-strategy-iframe-drawer .ant-drawer-wrapper-body .ant-drawer-body {
+  flex: 1;
+  padding: 0;
+  width: 100%;
+}
+.sycm-operation-strategy-iframe-drawer .iframe-tag {
+  border: none;
+  width: 100%;
+  height: 100%;
+}

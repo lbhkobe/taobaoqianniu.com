@@ -1,0 +1,22 @@
+﻿.sycm-goodcost-modal .sku-name {
+  margin-left: 48px;
+  max-width: 220px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.sycm-goodcost-modal .sycm-goods-td {
+  padding-right: 0;
+}
+.sycm-goodcost-modal .ant-modal-body {
+  max-height: 330px;
+  overflow: auto;
+}
+.sycm-goodcost-modal .ant-table-tbody > tr > td {
+  border-bottom: 0;
+}
+
+.goodcost-message-container.ant-message {
+  z-index: 1399;
+}

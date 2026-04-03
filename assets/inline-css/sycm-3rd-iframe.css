@@ -1,0 +1,5 @@
+﻿.sycm-3rd-iframe {
+  width: 100%;
+  border: none;
+  min-height: calc(100vh - 120px);
+}

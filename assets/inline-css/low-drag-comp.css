@@ -1,0 +1,86 @@
+﻿.low-drag-comp {
+  margin-left: 12px;
+}
+.low-drag-comp .trigger-button img {
+  width: 100px;
+  height: 30px;
+  display: block;
+  cursor: pointer;
+}
+
+.low-drag-comp-drawer .ant-drawer-header {
+  border-bottom: none;
+}
+.low-drag-comp-drawer .ant-drawer-body {
+  padding: 0 24px;
+}
+.low-drag-comp-drawer .title span {
+  font-size: 12px;
+  color: #666666;
+  padding-left: 12px;
+  font-weight: normal;
+}
+.low-drag-comp-drawer .container-top {
+  font-size: 12px;
+  font-family: AlibabaSans102;
+  color: #666666;
+  padding-bottom: 40px;
+}
+.low-drag-comp-drawer .container-bottom {
+  font-size: 12px;
+  font-family: AlibabaSans102;
+  color: #666666;
+  padding-bottom: 60px;
+}
+.low-drag-comp-drawer .container .empty {
+  margin-top: 28px;
+  width: 312px;
+  height: 62px;
+  border: 1px dashed #D8D8D8;
+}
+.low-drag-comp-drawer .container .line {
+  margin-top: 12px;
+  padding: 10px;
+  background: #F7F8FA;
+  width: 312px;
+  height: 62px;
+  border-radius: 6px;
+  cursor: move;
+}
+.low-drag-comp-drawer .container .line-top {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.low-drag-comp-drawer .container .line-top .icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+.low-drag-comp-drawer .container .line-top .title {
+  padding-left: 10px;
+  font-size: 14px;
+  color: #111111;
+  font-weight: 600;
+}
+.low-drag-comp-drawer .container .line .oui-checkbox {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  right: 0px;
+  top: 0px;
+}
+.low-drag-comp-drawer .container .line-content {
+  color: #666666;
+  font-size: 12px;
+  padding-top: 4px;
+}
+.low-drag-comp-drawer .drawer-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 18px;
+}
+.low-drag-comp-drawer .drawer-footer button {
+  border-radius: 100px;
+  margin-left: 12px;
+}

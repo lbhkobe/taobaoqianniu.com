@@ -1,0 +1,23 @@
+﻿.SW__src-components-entries-embedded-Content-index-module__content--1I1sT {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.SW__src-components-entries-embedded-Content-index-module__content--1I1sT .sw-page {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+.SW__src-components-entries-embedded-Content-index-module__content--1I1sT .sw-page.sw-show {
+  display: block;
+}
+.SW__src-components-entries-embedded-Content-index-module__content--1I1sT .sw-page iframe {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

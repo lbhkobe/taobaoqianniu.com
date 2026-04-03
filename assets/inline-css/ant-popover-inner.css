@@ -1,0 +1,41 @@
+﻿.sycm-card-popover .ant-popover-inner {
+  border-radius: 8px;
+  overflow: hidden;
+}
+.sycm-card-popover .ant-popover-inner-content {
+  padding: 0;
+}
+.sycm-card-popover-btn {
+  height: 22px;
+  padding: 0 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2px;
+  margin-left: 7px;
+  color: #fff !important;
+  background-color: #ec6c00;
+  border: none;
+}
+.sycm-card-popover-btn.xiaoer-strategy {
+  background-color: #ef292f;
+}
+.sycm-card-popover-btn.img-button {
+  background-color: transparent;
+}
+.sycm-card-popover-btn.img-button img {
+  height: 18px;
+}
+.sycm-card-popover-icon {
+  width: 12px;
+  height: 12px;
+  margin-right: 4px;
+}
+.sycm-card-popover-icon.icon-chance {
+  background: url("assets/img/O1CN01VH5KJf1vKa5PspCcF_!!6000000006154-2-tps-26-26.png") 0 0 no-repeat;
+  background-size: 100% 100%;
+}
+.sycm-card-popover-icon.icon-problem {
+  background: url("assets/img/O1CN01oUj7MJ1JsyQceuMSB_!!6000000001085-2-tps-26-26.png") 0 0 no-repeat;
+  background-size: 100% 100%;
+}

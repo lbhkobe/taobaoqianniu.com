@@ -1,0 +1,331 @@
+﻿.oui-date-picker-menu-v2.oui-date-picker-menu {
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 20px 0 rgba(187, 200, 227, 0.5);
+  border-radius: 10px;
+  border: none;
+}
+.oui-date-picker-menu-v2 .oui-date-picker-period-panel {
+  text-align: center;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-content .oui-dt-calendar-pannel {
+  border-bottom: 1px solid rgba(167, 182, 210, 0.25);
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-content .oui-dt-calendar-control > i {
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  background-color: #F4F6F9;
+  border-radius: 2px;
+  color: #6B798E;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date,
+.oui-date-picker-menu-v2 .oui-dt-calendar-month {
+  border-spacing: 0 4px;
+  border-collapse: inherit;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-table {
+  margin-top: 4px;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date td {
+  padding: 0 10px;
+  height: 32px;
+  color: #333;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date td:hover:not(.disabled-element):not(.previous-month):not(.next-month):not(.range-element):not(.focused-element) {
+  background-color: #E1E9FF;
+  color: #333;
+  border-radius: 4px;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date td:first-child {
+  border-radius: 4px 0 0 4px;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date td:last-child {
+  border-radius: 0 4px 4px 0;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date .oui-dt-calendar-date-column td.focused-element {
+  background-color: #5980FF;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-content.day .oui-dt-calendar-date .oui-dt-calendar-date-column td.focused-element {
+  border-radius: 4px;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-month .oui-dt-calendar-month-column td.focused-element,
+.oui-date-picker-menu-v2 .oui-dt-calendar-month .oui-dt-calendar-month-column td.range-element {
+  background-color: #5980FF;
+  border-radius: 4px;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date .oui-dt-calendar-date-column td.range-element {
+  background-color: #E1E9FF;
+  color: #333;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date .oui-dt-calendar-date-column td.disabled-element,
+.oui-date-picker-menu-v2 .oui-dt-calendar-month .oui-dt-calendar-month-column td.disabled-element {
+  background-color: #F4F6F9;
+  color: #6B798E;
+}
+.oui-date-picker-menu-v2 .oui-dt-calendar-date .oui-dt-calendar-day-column th {
+  background: #f4f6f9;
+  color: #6B798E;
+}
+.oui-date-picker-menu-v2 .date-panel-footer-message {
+  padding: 10px 12px 10px;
+  background-color: #e9f0fd;
+  margin: 0;
+  margin-top: 5px;
+  text-align: left;
+  color: #333333;
+}
+.oui-date-picker-menu-v2 .date-panel-footer-message i {
+  color: #2163e6;
+  margin-right: 5px;
+}
+.oui-date-picker-menu-v2 .lowcode-dateware-house-default {
+  background-image: url("assets/img/O1CN01yHmej11fL0nVRY6KJ_!!6000000003989-2-tps-38-38.png");
+  background-position: right top;
+  background-repeat: no-repeat;
+  background-size: 10px 10px;
+}
+.oui-date-picker-menu-v2 .lowcode-dateware-house-focus {
+  background-image: url("assets/img/O1CN01Y01f5B1quF208MAA9_!!6000000005555-2-tps-48-48.png");
+  background-position: right top;
+  background-repeat: no-repeat;
+  background-size: 10px 10px;
+}
+.oui-date-picker-menu-v2 .lowcode-dateware-house-range {
+  background-image: url("assets/img/O1CN01Y01f5B1quF208MAA9_!!6000000005555-2-tps-48-48.png");
+  background-position: right top;
+  background-repeat: no-repeat;
+  background-size: 10px 10px;
+}
+
+.lowcode-dataware-modal {
+  width: 300px;
+  text-align: center;
+}
+.lowcode-dataware-modal .ant-modal-content {
+  width: 180px;
+}
+.lowcode-dataware-modal .ant-modal-content .anticon-info-circle::before {
+  content: "";
+  position: absolute;
+  left: 72px;
+  top: -13px;
+  width: 36px;
+  height: 36px;
+  border-radius: 100% 100%;
+  background-color: #FFF;
+  border-top: 1px solid #ccc;
+}
+.lowcode-dataware-modal .ant-modal-body {
+  padding: 20px;
+}
+.lowcode-dataware-modal .ant-modal-body .ant-confirm-content {
+  margin: 0;
+}
+.lowcode-dataware-modal .ant-modal-body .ant-confirm-btns {
+  float: none;
+  text-align: center;
+}
+.lowcode-dataware-modal .trumpet {
+  position: absolute;
+  top: -4px;
+  left: 83px;
+  z-index: 9999;
+  width: 14px;
+  height: 14px;
+}
+.lowcode-dataware-modal .lowcode-dataware-modal-body {
+  color: #666;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.sycm-filter {
+  margin: 0;
+}
+.sycm-filter .home-time-range {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+}
+.sycm-filter .home-time-range.time-range-fixed {
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.05);
+  margin-top: 0;
+  border-top: 1px solid #f0f0f0;
+}
+.sycm-filter .oui-card {
+  margin-bottom: 0;
+  padding-left: 20px;
+  padding-right: 20px;
+  box-shadow: none;
+}
+.sycm-filter .oui-card .oui-card-content {
+  padding: 0;
+  min-height: 0;
+}
+
+.sycm-filter-v2 .oui-date-picker-current-date {
+  color: #97A1AF;
+  margin-right: 17px;
+  line-height: 28px;
+  font-family: AlibabaSans102;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button {
+  overflow: hidden;
+  background: #fff;
+  margin: 0 6px;
+  border-radius: 6px;
+  border: 1px solid #E4E6ED;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn,
+.sycm-filter-v2 .oui-date-picker-particle-button button.arrow[disabled] {
+  padding: 0;
+  height: 28px;
+  line-height: 28px;
+  width: 46px;
+  color: #333;
+  background: #fff;
+  margin-right: 0 !important;
+  border: none;
+  border-right: 1px solid #E4E6ED;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn:last-child,
+.sycm-filter-v2 .oui-date-picker-particle-button button.arrow[disabled]:last-child {
+  border-right: none;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn:not(.arrow):hover {
+  color: #3D5EFF;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.arrow {
+  color: #333;
+  width: 26px;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.arrow:hover {
+  color: #3D5EFF;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.arrow[disabled] {
+  color: #97A1AF;
+  width: 26px;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn-primary {
+  position: relative;
+  color: #3D5EFF;
+  background-color: #fff;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn-primary span {
+  position: relative;
+  z-index: 20;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn-primary .common-filter-custom-options {
+  position: relative;
+  z-index: 20;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button.ant-btn-primary:before {
+  content: "";
+  display: none;
+  position: absolute;
+  top: 0;
+  left: -5px;
+  right: -5px;
+  height: 100%;
+  z-index: 10;
+  opacity: 1;
+  background: #E1E9FF;
+  color: #3D5EFF;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.sycm-filter-v2 .oui-date-picker-particle-button button[ant-click-animating-without-extra-node]::after {
+  display: none;
+}
+
+.oui-affix {
+  z-index: 999;
+}
+
+.common-filter-custom-options i {
+  color: #2062e6;
+}
+
+.ant-btn-primary .common-filter-custom-options i {
+  color: #fff !important;
+}
+
+.filter .top,
+.filter .middle,
+.filter .bottom {
+  padding: 10px 30px;
+  min-height: 40px;
+}
+.filter .top,
+.filter .bottom {
+  display: flex;
+  align-items: center;
+}
+.filter .top .left,
+.filter .top .right {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: auto;
+  display: flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.filter .top .left > *:not(:first-child),
+.filter .top .right > *:not(:first-child) {
+  margin-left: 10px;
+}
+.filter .top .left .item-date,
+.filter .top .right .item-date {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+.filter .top .left + .right {
+  flex-grow: 0;
+  flex-basis: auto;
+}
+.filter .top + * {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+.filter .bottom {
+  padding: 0;
+}
+.filter .bottom .left,
+.filter .bottom .right {
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  line-height: 40px;
+}
+.filter .bottom .left > *:not(:first-child),
+.filter .bottom .right > *:not(:first-child) {
+  margin-left: 15px;
+}
+.filter .bottom .left {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: auto;
+  vertical-align: middle;
+}
+.filter .bottom .left .oui-tab-switch {
+  height: inherit;
+  line-height: 40px;
+  font-size: 14px;
+}
+.filter .bottom .left .oui-tab-switch > span {
+  margin-left: 40px;
+}
+.filter .bottom .left .oui-tab-switch > span:first-child {
+  margin-left: 0;
+}
+.filter .bottom [data-position] {
+  display: inline-block;
+}
+
+.filter-top-left .top,
+.filter-top-left .middle,
+.filter-top-left .bottom {
+  padding: 0;
+  min-height: 0px;
+}

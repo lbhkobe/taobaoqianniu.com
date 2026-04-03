@@ -1,0 +1,25 @@
+﻿@font-face {
+  font-family: 'shIconfont';
+  /* Project id 1937921 */
+  src: url('assets/fonts/font_1937921_93tqrfhy4k6.woff2') format('woff2'), url('assets/fonts/font_1937921_93tqrfhy4k6.woff') format('woff'), url('assets/fonts/font_1937921_93tqrfhy4k6.ttf') format('truetype');
+}
+.SW__src-components-App-index-module__app--3ixkT .sh-icon {
+  font-family: 'shIconfont';
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-stroke-width: 0.2px;
+  -moz-osx-font-smoothing: grayscale;
+}
+.SW__src-components-App-index-module__app--3ixkT .fade.in {
+  display: block;
+}
+.SW__src-components-App-index-module__app--3ixkT .fade.out {
+  display: none;
+}
+.scenario-widget-frame-prefetcher {
+  position: fixed;
+  width: 1px;
+  right: -1px;
+  bottom: -1px;
+  visibility: hidden;
+}

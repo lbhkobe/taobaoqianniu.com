@@ -1,0 +1,102 @@
+﻿.sycm-base-search {
+  width: 300px !important;
+  position: relative;
+}
+.sycm-base-search .ant-tabs-nav-container {
+  width: 100%;
+  text-align: center;
+}
+.sycm-base-search .ant-tabs-nav .ant-tabs-tab {
+  padding: 0;
+  height: 48px;
+  line-height: 48px;
+  font-size: 14px;
+  color: #333333;
+  font-weight: 600;
+  margin-right: 57px;
+}
+.sycm-base-search .ant-tabs-nav .ant-tabs-tab:last-child {
+  margin-right: 0;
+}
+.sycm-base-search .ant-tabs-ink-bar {
+  height: 4px;
+}
+.sycm-base-search .ant-input-search.ant-input-search-enter-button > .ant-input,
+.sycm-base-search .close {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-radius: 9px;
+  -webkit-backdrop-filter: blur(31px);
+  backdrop-filter: blur(31px);
+  border: 0;
+  color: #fff;
+}
+.sycm-base-search .ant-input::-webkit-input-placeholder {
+  color: #fff;
+  opacity: 0.7;
+  font-size: 14px;
+}
+.sycm-base-search .ant-input-suffix > .ant-input-search-button {
+  width: 40px;
+  background: rgba(255, 255, 255, 0) !important;
+  border: 0;
+  border-top-right-radius: 9px;
+  border-bottom-right-radius: 9px;
+  font-weight: 700;
+}
+.sycm-base-search .close {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  line-height: 15px !important;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.sycm-base-search .sycm-base-search-tab-pane {
+  background: #fff;
+  box-shadow: 0 12px 24px 0 rgba(42, 53, 59, 0.07);
+  border-radius: 2px;
+  background-color: #fff;
+  position: relative;
+  top: 8px;
+  display: none;
+  right: 150px;
+  border-radius: 9px !important;
+}
+.sycm-base-search .sycm-base-search-tab-pane.sycm-base-search-tab-pane-show {
+  display: block !important;
+  margin-left: 0 !important;
+  width: 450px;
+}
+.sycm-base-search .sycm-base-search-tab-pane.sycm-base-search-tab-pane-show-ai {
+  right: 340px;
+  width: 640px;
+}
+.sycm-base-search .sycm-base-search-tab-pane.sycm-base-search-tab-pane-show-ai .ant-tabs-nav {
+  margin-left: 60px;
+}
+.sycm-base-search .sycm-base-search-tab-pane.sycm-base-search-tab-pane-show-ai .ant-tabs-nav .ant-tabs-tab {
+  margin-right: 80px;
+}
+.sycm-base-search .ant-tabs-tab-active {
+  color: #3D5EFF !important;
+}
+.sycm-base-search .ant-input-search > .ant-input-suffix > .ant-input-search-button > .anticon-search {
+  margin-top: 2px;
+}
+.sycm-base-search .ant-input-wrapper {
+  position: relative;
+}
+.sycm-base-search .ant-input-search .ant-input {
+  background: transparent;
+  color: #fff;
+}
+
+.sycm-base-search-disable-scroll {
+  overflow: hidden;
+  height: 100%;
+}
+
+.sycm-base-search-tooltip {
+  max-width: 500px !important;
+}

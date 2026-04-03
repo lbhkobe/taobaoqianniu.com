@@ -1,0 +1,718 @@
+﻿.sycm-ai-card-competition-shop {
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: 0px 2px 12px 0px rgba(61, 61, 255, 0.06);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table,
+.sycm-ai-card-competition-shop table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table th, .sycm-ai-card-competition-shop .low-copilot-output-markdown table td,
+.sycm-ai-card-competition-shop table th,
+.sycm-ai-card-competition-shop table td {
+  border: 1px solid #E4E6ED;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table th,
+.sycm-ai-card-competition-shop table th {
+  background: #F7F8FA;
+  font-weight: 600;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table td,
+.sycm-ai-card-competition-shop table td {
+  color: #666666;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table thead th,
+.sycm-ai-card-competition-shop table thead th {
+  background: #F7F8FA;
+  font-weight: 600;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table tbody tr:nth-child(even),
+.sycm-ai-card-competition-shop table tbody tr:nth-child(even) {
+  background: #FAFBFC;
+}
+.sycm-ai-card-competition-shop .low-copilot-output-markdown table tbody tr:hover,
+.sycm-ai-card-competition-shop table tbody tr:hover {
+  background: #F5F7FA;
+}
+.sycm-ai-card-competition-shop::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 12px;
+  padding: 1px;
+  background: linear-gradient(93deg, rgba(61, 94, 255, 0.7) 0%, rgba(149, 225, 255, 0.6) 52%, rgba(138, 60, 255, 0.6) 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.sycm-ai-card-competition-shop-header {
+  display: flex;
+  align-items: center;
+  padding: 18px;
+  justify-content: space-between;
+  width: 100%;
+  background: #F8FAFB;
+}
+.sycm-ai-card-competition-shop-left {
+  display: flex;
+  align-items: center;
+}
+.sycm-ai-card-competition-shop-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+.sycm-ai-card-competition-shop-title {
+  font-size: 14px;
+  color: #111111;
+  font-weight: 500;
+}
+.sycm-ai-card-competition-shop-rivals {
+  display: flex;
+  align-items: center;
+  margin-left: 24px;
+  gap: 0;
+}
+.sycm-ai-card-competition-shop-rival-item {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+.sycm-ai-card-competition-shop-rival-item:hover {
+  background: rgba(61, 94, 255, 0.05);
+}
+.sycm-ai-card-competition-shop-rival-item.active .sycm-ai-card-competition-shop-rival-name {
+  color: #3D5EFF;
+  font-weight: 500;
+}
+.sycm-ai-card-competition-shop-rival-logo {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.sycm-ai-card-competition-shop-rival-name {
+  font-size: 12px;
+  color: #111111;
+  font-weight: 300;
+}
+.sycm-ai-card-competition-shop-divider {
+  width: 1px;
+  height: 12px;
+  background: #E4E6ED;
+  margin: 0 16px;
+}
+.sycm-ai-card-competition-shop-expand-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+.sycm-ai-card-competition-shop-expand-btn:hover {
+  background: rgba(61, 94, 255, 0.05);
+}
+.sycm-ai-card-competition-shop-expand-icon {
+  width: 16px;
+  height: 16px;
+}
+.sycm-ai-card-competition-shop-right {
+  display: flex;
+  align-items: center;
+}
+.sycm-ai-card-competition-shop-desc {
+  font-size: 12px;
+  color: #50607A;
+  margin-right: 18px;
+}
+.sycm-ai-card-competition-shop-feedback {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
+.sycm-ai-card-competition-shop-feedback-btn {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  margin-right: 12px;
+}
+.sycm-ai-card-competition-shop-feedback-btn:last-child {
+  margin-right: 0;
+}
+.sycm-ai-card-competition-shop-feedback-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.sycm-ai-card-competition-shop-feedback-btn:hover {
+  transform: scale(1.1);
+}
+.sycm-ai-card-competition-shop-feedback-btn.sycm-ai-card-competition-shop-feedback-btn-like:hover {
+  filter: brightness(1.2);
+}
+.sycm-ai-card-competition-shop-feedback-btn.sycm-ai-card-competition-shop-feedback-btn-dislike:hover {
+  filter: brightness(1.2);
+}
+.sycm-ai-card-competition-shop-feedback-btn.active {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+  background: rgba(61, 94, 255, 0.1);
+  border-radius: 50%;
+}
+.sycm-ai-card-competition-shop-analyzing {
+  display: flex;
+  align-items: center;
+  margin-right: 18px;
+}
+.sycm-ai-card-competition-shop-analyzing-icon {
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+  animation: rotate 1s linear infinite;
+}
+.sycm-ai-card-competition-shop-analyzing-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+}
+.sycm-ai-card-competition-shop-button {
+  display: flex;
+  align-items: center;
+  padding: 4px 6px;
+  background: #3D5EFF;
+  border: none;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+  margin-right: 12px;
+}
+.sycm-ai-card-competition-shop-button:hover:not(:disabled) {
+  background: #2B47E5;
+}
+.sycm-ai-card-competition-shop-button:disabled {
+  background: #D3D5DA;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.sycm-ai-card-competition-shop-button-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.sycm-ai-card-competition-shop-analysis-report {
+  padding: 18px;
+  background: transparent;
+  box-shadow: none;
+  border-top: 1px solid #E4E6ED;
+}
+.sycm-ai-card-competition-shop-analysis-report-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111111;
+  margin: 0 0 16px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #E4E6ED;
+}
+.sycm-ai-card-competition-shop-analysis-report-content {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h1, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h2, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h3, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h4, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h5, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h6 {
+  color: #111111 !important;
+  font-weight: 600;
+  margin: 20px 0 12px 0;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h1:first-child, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h2:first-child, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h3:first-child, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h4:first-child, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h5:first-child, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h6:first-child {
+  margin-top: 0;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h1 {
+  font-size: 20px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h2 {
+  font-size: 18px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h3 {
+  font-size: 16px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h4 {
+  font-size: 15px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h5 {
+  font-size: 14px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown h6 {
+  font-size: 13px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown ul, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown ol {
+  margin: 12px 0;
+  padding-left: 20px;
+  list-style-position: outside;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown ul {
+  list-style-type: disc;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown ol {
+  list-style-type: decimal;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown li {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown strong {
+  font-weight: 600;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown p {
+  margin: 8px 0;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown table th, .sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown table td {
+  border: 1px solid #E4E6ED;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown table th {
+  background: #F7F8FA;
+  font-weight: 600;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop-analysis-report-content .low-copilot-output-markdown table td {
+  color: #666666;
+}
+
+.sycm-ai-card-competition-shop-nodes-status {
+  margin-bottom: 20px;
+}
+
+.sycm-ai-card-competition-shop-node-row {
+  display: flex;
+  margin-bottom: 16px;
+}
+.sycm-ai-card-competition-shop-node-row:last-child {
+  margin-bottom: 0;
+}
+
+.sycm-ai-card-competition-shop-node-item {
+  flex: 1;
+  position: relative;
+}
+.sycm-ai-card-competition-shop-node-item:not(:last-child) {
+  margin-right: 32px;
+}
+.sycm-ai-card-competition-shop-node-item.sycm-ai-card-competition-shop-node-item-full {
+  flex: none;
+  width: 100%;
+  margin-right: 0;
+}
+.sycm-ai-card-competition-shop-node-item:not(:last-child):not(.sycm-ai-card-competition-shop-node-item-full)::after {
+  content: "";
+  position: absolute;
+  right: -16px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: #F1F1F1;
+}
+
+.sycm-ai-card-competition-shop-node-content {
+  background: transparent;
+}
+
+.sycm-ai-card-competition-shop-node-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.sycm-ai-card-competition-shop-node-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.sycm-ai-card-competition-shop-node-icon {
+  width: 15px;
+  height: 15px;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+.sycm-ai-card-competition-shop-node-icon.sycm-ai-card-competition-shop-node-icon-loading {
+  animation: rotate 1s linear infinite;
+}
+
+.sycm-ai-card-competition-shop-node-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.sycm-ai-card-competition-shop-node-fullscreen-btn {
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+.sycm-ai-card-competition-shop-node-fullscreen-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+.sycm-ai-card-competition-shop-node-fullscreen-btn .sycm-ai-card-competition-shop-node-fullscreen-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sycm-ai-card-competition-shop-node-result {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666666;
+}
+.sycm-ai-card-competition-shop-node-row:nth-child(2) .sycm-ai-card-competition-shop-node-result {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: calc(1.5em * 3);
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h1, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h2, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h3, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h4, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h5, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h6 {
+  color: #333333 !important;
+  font-weight: 600;
+  margin: 12px 0 8px 0;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h1:first-child, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h2:first-child, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h3:first-child, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h4:first-child, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h5:first-child, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h6:first-child {
+  margin-top: 0;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h1 {
+  font-size: 16px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h2 {
+  font-size: 15px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h3 {
+  font-size: 14px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h4 {
+  font-size: 13px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h5 {
+  font-size: 12px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown h6 {
+  font-size: 11px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown ul, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown ol {
+  margin: 8px 0;
+  padding-left: 16px;
+  list-style-position: outside;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown ul {
+  list-style-type: disc;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown ol {
+  list-style-type: decimal;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown li {
+  margin: 4px 0;
+  line-height: 1.4;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown strong {
+  font-weight: 600;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown p {
+  margin: 6px 0;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown table th, .sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown table td {
+  border: 1px solid #E4E6ED;
+  padding: 6px 8px;
+  text-align: left;
+  font-size: 11px;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown table th {
+  background: #F7F8FA;
+  font-weight: 600;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop-node-result .low-copilot-output-markdown table td {
+  color: #666666;
+}
+
+.sycm-ai-card-competition-shop-node-complete {
+  margin-bottom: 24px;
+  padding: 20px;
+  background: #F8F9FF;
+  border-radius: 8px;
+  border: 1px solid rgba(61, 94, 255, 0.1);
+}
+.sycm-ai-card-competition-shop-node-complete:last-child {
+  margin-bottom: 0;
+}
+.sycm-ai-card-competition-shop-node-complete h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3D5EFF;
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(61, 94, 255, 0.2);
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h1, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h2, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h3, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h4, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h5, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h6 {
+  color: #333333 !important;
+  font-weight: 600;
+  margin: 16px 0 10px 0;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h1:first-child, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h2:first-child, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h3:first-child, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h4:first-child, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h5:first-child, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h6:first-child {
+  margin-top: 0;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h1 {
+  font-size: 17px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h2 {
+  font-size: 16px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h3 {
+  font-size: 15px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h4 {
+  font-size: 14px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h5 {
+  font-size: 13px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown h6 {
+  font-size: 12px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown ul, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown ol {
+  margin: 10px 0;
+  padding-left: 18px;
+  list-style-position: outside;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown ul {
+  list-style-type: disc;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown ol {
+  list-style-type: decimal;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown li {
+  margin: 5px 0;
+  line-height: 1.5;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown strong {
+  font-weight: 600;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown table th, .sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown table td {
+  border: 1px solid #E4E6ED;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 12px;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown table th {
+  background: #F7F8FA;
+  font-weight: 600;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop-node-complete .low-copilot-output-markdown table td {
+  color: #666666;
+}
+
+.sycm-ai-card-competition-shop-modal-header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.sycm-ai-card-competition-shop-modal-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.sycm-ai-card-competition-shop-modal-tabs {
+  display: flex;
+  border-bottom: 1px solid #E4E6ED;
+  background: #FFFFFF;
+  padding: 0;
+  overflow-x: auto;
+  margin-bottom: 0;
+}
+.sycm-ai-card-competition-shop-modal-tab {
+  padding: 12px 16px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666666;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+.sycm-ai-card-competition-shop-modal-tab:hover:not(.disabled) {
+  color: #3D5EFF;
+}
+.sycm-ai-card-competition-shop-modal-tab.active {
+  color: #3D5EFF;
+  border-bottom-color: #3D5EFF;
+}
+.sycm-ai-card-competition-shop-modal-tab.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.sycm-ai-card-competition-shop-modal-tab .loading-icon {
+  margin-left: 8px;
+  display: inline-flex;
+  align-items: center;
+}
+.sycm-ai-card-competition-shop-modal-tab .loading-icon .loading-spin {
+  width: 12px;
+  height: 12px;
+  animation: rotate 1s linear infinite;
+}
+.sycm-ai-card-competition-shop-modal-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  min-height: 400px;
+}
+.sycm-ai-card-competition-shop-modal-content-text {
+  line-height: 1.6;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h1, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h2, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h3, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h4, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h5, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h6 {
+  color: #111111 !important;
+  font-weight: 600;
+  margin: 20px 0 12px 0;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h1:first-child, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h2:first-child, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h3:first-child, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h4:first-child, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h5:first-child, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h6:first-child {
+  margin-top: 0;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h1 {
+  font-size: 20px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h2 {
+  font-size: 18px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h3 {
+  font-size: 16px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h4 {
+  font-size: 15px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h5 {
+  font-size: 14px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown h6 {
+  font-size: 13px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown ul, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown ol {
+  margin: 12px 0;
+  padding-left: 20px;
+  list-style-position: outside;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown ul {
+  list-style-type: disc;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown ol {
+  list-style-type: decimal;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown li {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown strong {
+  font-weight: 600;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown p {
+  margin: 8px 0;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown table th, .sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown table td {
+  border: 1px solid #E4E6ED;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown table th {
+  background: #F7F8FA;
+  font-weight: 600;
+  color: #333333;
+}
+.sycm-ai-card-competition-shop-modal-content-text .low-copilot-output-markdown table td {
+  color: #666666;
+}
+.sycm-ai-card-competition-shop-modal-empty {
+  text-align: center;
+  color: #999999;
+  font-size: 14px;
+  padding: 40px 20px;
+}

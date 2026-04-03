@@ -1,0 +1,21 @@
+﻿.src-opEbase-Notice-Tips-module-dsTipsWrapper-1BR8F {
+  overflow: hidden;
+}
+
+.src-opEbase-Notice-Tips-module-dsTipsImageWrapper-3LEVH {
+  float: left;
+  margin-right: 20px;
+  max-width: 130px;
+  margin-top: 10px;
+}
+.src-opEbase-Notice-Tips-module-dsTipsImageWrapper-3LEVH > img {
+  max-width: 100%;
+  width: auto;
+  vertical-align: middle;
+  border: 0;
+}
+
+.src-opEbase-Notice-Tips-module-dsTipsContent-3RJMr {
+  overflow: hidden;
+  line-height: 1.7;
+}

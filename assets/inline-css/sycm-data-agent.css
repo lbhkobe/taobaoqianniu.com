@@ -1,0 +1,55 @@
+﻿.sycm-data-agent {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: var(--rightAgentWidth);
+  height: 100vh;
+  background: transparent;
+  display: flex;
+  z-index: 100001;
+}
+.sycm-data-agent .sycm-data-agent-resize-handle {
+  background-color: transparent;
+}
+.sycm-data-agent.dragging {
+  user-select: none;
+}
+.sycm-data-agent.dragging .sycm-data-agent-resize-handle .resize-handle-line {
+  background-color: #fff;
+}
+.sycm-data-agent .sycm-data-agent-resize-handle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6px;
+  height: 100%;
+  cursor: ew-resize;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+.sycm-data-agent .sycm-data-agent-resize-handle:hover .resize-handle-line {
+  background-color: #1890ff;
+}
+.sycm-data-agent .sycm-data-agent-resize-handle .resize-handle-line {
+  width: 2px;
+  height: 40px;
+  background-color: #d9d9d9;
+  border-radius: 1px;
+  transition: background-color 0.2s ease;
+}
+.sycm-data-agent .sycm-data-agent-content {
+  flex: 1;
+  margin-left: 6px;
+  overflow: auto;
+  border-left: 0.5px solid #DADFE5;
+  background-color: #fff;
+  box-shadow: inset 0px 0px 12px 0px rgba(50, 58, 109, 0.06);
+}
+.sycm-data-agent .sycm-data-agent-content [class^=__dt-micro-app-wrapper] {
+  height: 100%;
+}
+.sycm-data-agent .sycm-data-agent-content [class^=__dt-micro-app-wrapper] [id^=__qiankun_microapp_wrapper] {
+  height: 100%;
+}

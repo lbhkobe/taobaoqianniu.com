@@ -1,0 +1,79 @@
+﻿.sycm-feedback {
+  z-index: 1000;
+  width: 28px;
+  padding: 8px 0px;
+  background-color: white;
+  box-shadow: -3px 0px 12px 0px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  border: 1px solid #E4E6ED;
+  position: fixed;
+  cursor: pointer;
+}
+
+.feedback_drawer {
+  z-index: 100001;
+}
+.feedback_drawer .ant-drawer-header {
+  border-bottom: none;
+}
+.feedback_drawer .ant-drawer-wrapper-body {
+  display: flex;
+  flex-direction: column;
+}
+.feedback_drawer .ant-drawer-wrapper-body .ant-drawer-body {
+  flex: 1;
+  padding-top: 8px;
+}
+.feedback_drawer .ant-drawer-wrapper-body .ant-drawer-body .ant-spin-nested-loading {
+  height: 100%;
+}
+.feedback_drawer .ant-drawer-wrapper-body .ant-drawer-body .ant-spin-nested-loading .ant-spin-container {
+  height: 100%;
+}
+.feedback_drawer .ant-btn-primary {
+  background-color: #5980FF;
+  border-color: #5980FF;
+  border-radius: 4px;
+}
+.feedback_drawer .ant-btn:hover,
+.feedback_drawer .ant-btn-dashed:hover {
+  border-color: #5980FF;
+}
+.feedback_drawer .ant-btn:focus,
+.feedback_drawer .ant-btn-dashed:focus {
+  border-color: #5980FF;
+}
+.feedback_drawer .ant-btn-primary:focus {
+  background-color: #5980FF;
+  border-color: #5980FF;
+}
+.feedback_drawer .oui-canary-input:hover,
+.feedback_drawer .ant-input:hover {
+  border-color: #5980FF !important;
+}
+.feedback_drawer .oui-checkbox .ant-checkbox-checked .ant-checkbox-inner,
+.feedback_drawer .ant-checkbox-group .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #5980FF;
+  border-color: #5980FF;
+}
+.feedback_drawer .oui-radio .ant-radio-inner:after,
+.feedback_drawer .ant-radio-group .ant-radio-inner:after {
+  background-color: #fff;
+}
+.feedback_drawer .ant-checkbox-checked .ant-checkbox-inner:after {
+  transform: rotate(45deg) scale(0.7);
+  border: 2px solid #fff !important;
+  left: 2.5px !important;
+  top: -1px !important;
+  border-top: 0 !important;
+  border-left: 0 !important;
+}
+.feedback_drawer .ant-radio-checked .ant-radio-inner {
+  background-color: #5980FF;
+}
+.feedback_drawer .ant-radio-inner {
+  border-color: #5980FF;
+}
+.feedback_drawer .ant-upload.ant-upload-select-picture-card:hover {
+  border-color: #5980FF;
+}

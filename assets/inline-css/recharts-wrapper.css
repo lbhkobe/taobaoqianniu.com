@@ -1,0 +1,74 @@
+﻿.lowcode-chart .recharts-wrapper {
+  width: 100% !important;
+}
+.lowcode-chart .recharts-surface {
+  width: 100% !important;
+}
+.lowcode-chart .recharts-tooltip-wrapper {
+  z-index: 100;
+  outline: none !important;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content {
+  background-color: #000000e6;
+  border-radius: 8px;
+  color: #fff;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content.small-tooltip .oui-pro-chart-component-tooltip-content-list > li {
+  min-width: 132px;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content.small-tooltip .oui-pro-chart-component-tooltip-content-list > li:before, .lowcode-chart .oui-pro-chart-component-tooltip-content.small-tooltip .oui-pro-chart-component-tooltip-content-list > li:after {
+  box-sizing: content-box;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content-name {
+  margin: 0;
+  line-height: 16px;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content-value {
+  margin: 0;
+  margin-left: 5px;
+  line-height: 16px;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content-label {
+  margin-top: 0;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content-list > li {
+  min-width: 190px;
+  width: max-content;
+  margin-bottom: 4px;
+}
+.lowcode-chart .oui-pro-chart-component-tooltip-content-list > li:before, .lowcode-chart .oui-pro-chart-component-tooltip-content-list > li:after {
+  box-sizing: content-box;
+}
+.lowcode-chart .recharts-cartesian-axis-tick text {
+  fill: #acb3c0;
+}
+.lowcode-chart .recharts-active-dot circle {
+  stroke: #fff;
+}
+.lowcode-chart .oui-pro-chart-component-legend-icon {
+  height: 12px;
+  margin-right: -6px;
+  margin-top: -2px;
+}
+.lowcode-chart .oui-pro-chart-component-legend-icon rect {
+  width: 4px;
+  height: 10px;
+  rx: 2;
+  ry: 2;
+}
+.lowcode-chart .chart-empty {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.chart-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.charts-has-events .oui-pro-mono-y-axis-chart {
+  z-index: 1;
+}

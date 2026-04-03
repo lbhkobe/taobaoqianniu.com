@@ -1,0 +1,107 @@
+﻿.double-eleven-timeline {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  margin-bottom: 12px;
+}
+.double-eleven-timeline .timeline-container {
+  position: relative;
+  padding: 12px 0;
+}
+.double-eleven-timeline .timeline-stages {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.double-eleven-timeline .timeline-stage {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  position: relative;
+}
+.double-eleven-timeline .timeline-stage-content {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.double-eleven-timeline .timeline-stage .stage-dot {
+  width: 6px;
+  height: 6px;
+  background: #FF335F;
+  border: 2px solid rgba(255, 177, 177, 0.39);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(255, 177, 177, 0.39);
+  margin-right: 8px;
+}
+.double-eleven-timeline .timeline-stage .stage-date {
+  font-size: 12px;
+  color: #FF335F;
+  text-align: center;
+}
+.double-eleven-timeline .timeline-stage .timeline-line {
+  position: absolute;
+  width: 42px;
+  left: 65px;
+  height: 2px;
+  background-image: repeating-linear-gradient(to right, #FF335F 0, #FF335F 2px, transparent 2px, transparent 6px);
+}
+.double-eleven-timeline .timeline-stage .stage-card {
+  border-radius: 8px;
+  background: linear-gradient(0deg, #FDF4F4, #FDF4F4), #FF0036;
+  backdrop-filter: blur(21.76px);
+  padding: 6px 8px;
+  text-align: center;
+  min-width: 80px;
+  margin-top: 12px;
+  color: #FF0036;
+}
+.double-eleven-timeline .timeline-stage .stage-card .stage-title {
+  font-size: 12px;
+  font-weight: normal;
+  margin-bottom: 6px;
+}
+.double-eleven-timeline .timeline-stage .stage-card .stage-subtitle {
+  font-size: 14px;
+  font-weight: bold;
+}
+.double-eleven-timeline .timeline-stage:nth-child(3) .timeline-line {
+  left: 55px;
+  width: 52px;
+}
+.double-eleven-timeline .timeline-description {
+  background: linear-gradient(0deg, #FDF4F4, #FDF4F4), #FF0036;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.double-eleven-timeline .timeline-description .description-content {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+.double-eleven-timeline .timeline-description .description-content .description-icon {
+  margin-right: 8px;
+  margin-top: -3px;
+}
+.double-eleven-timeline .timeline-description .description-content .description-text {
+  font-family: Alibaba PuHuiTi 3;
+  color: #FF0036;
+  font-size: 14px;
+  font-weight: 600;
+}
+.double-eleven-timeline .timeline-description .register-button {
+  height: 26px;
+  line-height: 26px;
+  color: #FF335E;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.double-eleven-timeline .timeline-description .register-button img {
+  margin-left: 8px;
+  margin-top: -2px;
+}

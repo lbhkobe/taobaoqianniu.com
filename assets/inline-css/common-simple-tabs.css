@@ -1,0 +1,37 @@
+﻿.common-simple-tabs {
+  display: flex;
+  align-items: center;
+}
+.common-simple-tabs .disabled {
+  background-color: #F0F0F0 !important;
+  color: #cecece !important;
+  cursor: not-allowed !important;
+}
+.common-simple-tabs .tab-item {
+  font-size: 14px;
+  color: #111;
+  font-weight: 400;
+  position: relative;
+  margin-right: 24px;
+  cursor: pointer;
+}
+.common-simple-tabs .tab-item.active {
+  font-weight: 500;
+  color: #5980ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.common-simple-tabs .tab-item.active:after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 90%;
+  background: #5980ff;
+  position: absolute;
+  bottom: -4px;
+}
+.common-simple-tabs .tab-item:last-child {
+  margin-right: 0;
+}

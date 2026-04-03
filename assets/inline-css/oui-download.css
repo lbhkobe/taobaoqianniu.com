@@ -1,0 +1,2 @@
+﻿/** oui-download */
+/** oui-download */.oui-download {  display: inline-block;  cursor: pointer;  color: #2062e6; }.oui-download-disabled {  display: inline-block;  cursor: not-allowed;  color: #cecece;  pointer-events: none; }

@@ -1,0 +1,95 @@
+﻿.double-eleven-tm-rank-list-wrapper {
+  width: 480px;
+  padding: 0 18px 18px 18px;
+  background: rgba(126, 24, 88, 0.6);
+  backdrop-filter: blur(21.76px);
+  border-radius: 8px;
+  height: 282px;
+  overflow: hidden;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list {
+  display: flex;
+  gap: 14px;
+  height: 240px;
+  flex-direction: column;
+  overflow-y: scroll;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list-item {
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  height: 20px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list-item-rank {
+  display: inline-block;
+  margin-right: 10px;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list-item-progress {
+  background-size: 100% 100%;
+  height: 20px;
+  position: relative;
+  line-height: 20px;
+  background-repeat: no-repeat;
+  position: relative;
+  padding-left: 10px;
+  border-radius: 14px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list-item-progress-title {
+  display: inline-block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  word-break: break-all;
+  white-space: nowrap;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list-item-progress-icon {
+  position: absolute;
+  top: 3px;
+  margin-left: 6px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-list-item-logo {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  right: -3px;
+  bottom: -5px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-tips {
+  margin: 0 -18px;
+  color: #FFFFFF;
+  padding: 0px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  height: 34px;
+  line-height: 34px;
+  border-radius: 0px 0px 8px 8px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-tips-cate {
+  font-weight: 600;
+  margin-right: 15px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-tips-cate::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 12px;
+  width: 1px;
+  height: 12px;
+  opacity: 0.5;
+  background: #FFFFFF;
+  margin-left: 6px;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-tips a {
+  color: #FFFFFF;
+}
+.double-eleven-tm-rank-list-wrapper .double-eleven-tm-rank-tips a img {
+  margin-left: 4px;
+}

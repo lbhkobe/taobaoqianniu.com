@@ -1,0 +1,31 @@
+﻿.low-copilot-output-markdown {
+  font-size: 14px;
+  color: #000111;
+}
+.low-copilot-output-markdown li {
+  min-height: 20px;
+  margin-top: 14px;
+  margin-bottom: calc(var(--font-size-body-1, 12px) * 0.5);
+}
+.low-copilot-output-markdown li:first-child {
+  margin-top: 0;
+}
+.low-copilot-output-markdown li:last-child {
+  margin-bottom: 0;
+}
+.low-copilot-output-markdown li > p {
+  margin: 0;
+}
+.low-copilot-output-markdown p {
+  word-break: break-word;
+  font-size: 14px;
+}
+.low-copilot-output-markdown pre {
+  overflow-x: scroll;
+}
+.low-copilot-output-markdown > p:first-child {
+  margin-top: 0;
+}
+.low-copilot-output-markdown > p:last-child {
+  margin-bottom: 0;
+}

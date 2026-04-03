@@ -1,0 +1,70 @@
+﻿body {
+  font-size: 12px;
+}
+
+.high-price .low-table-v2 {
+  padding: 0 20px;
+}
+
+.high-price .high-price-table-footer {
+  display: flex;
+  justify-content: end;
+  margin-right: 20px;
+  margin-top: 12px;
+}
+
+.high-price-table-footer .btn {
+  display: inline-block;
+  width: 84px;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 4px;
+  background: #F23C3C;
+  text-align: center;
+  color: #fff;
+}
+
+.gambel-info .ant-modal-content {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.gambel-info .ant-modal-close-x {
+  display: none;
+}
+
+.high-price .ant-modal-body {
+  padding: 20px;
+}
+
+.high-price .ant-modal-close {
+  top: 8px;
+}
+
+.high-price .ant-modal-close-x:before {
+  font-size: 20px;
+}
+
+.high-price .ant-modal-content {
+  border-radius: 8px;
+}
+
+.high-price .limit-text img {
+  margin-right: 6px;
+  vertical-align: sub;
+
+}
+
+.high-price .title {
+  margin: -20px -20px 20px -20px;
+  background: linear-gradient(0deg, rgba(255, 0, 0, 0.1), rgba(255, 0, 0, 0.1)), rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  height: 73px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: normal;
+  color: #FF0037;
+}

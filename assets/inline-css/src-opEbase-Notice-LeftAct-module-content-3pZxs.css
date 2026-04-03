@@ -1,0 +1,34 @@
+﻿.src-opEbase-Notice-LeftAct-module-content-3pZxs {
+  position: fixed;
+  top: 250px;
+  left: 0;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.src-opEbase-Notice-LeftAct-module-close-21rBW {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 23px;
+  height: 29px;
+  background: url("assets/img/TB1qWrlNFXXXXanXXXXXXXXXXXX-62-29.png");
+  background-position: -9px 0;
+  cursor: pointer;
+  margin-top: -11px;
+  margin-right: -12px;
+}
+.src-opEbase-Notice-LeftAct-module-close-21rBW:hover {
+  background-position: -32px 0;
+}
+
+.src-opEbase-Notice-LeftAct-module-root-2sy6D {
+  position: relative;
+  width: 100%;
+  display: block;
+  z-index: 1200;
+}
+
+.src-opEbase-Notice-LeftAct-module-img-1NMKJ {
+  max-width: 200px;
+}

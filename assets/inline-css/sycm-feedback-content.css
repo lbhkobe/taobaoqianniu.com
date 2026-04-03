@@ -1,0 +1,89 @@
+﻿@charset "UTF-8";
+.sycm-feedback-content {
+  position: relative;
+  height: 100%;
+}
+.sycm-feedback-content .ant-form-item {
+  margin-bottom: 16px;
+}
+.sycm-feedback-content .ant-form-item .ant-form-item-label {
+  margin-bottom: 4px;
+}
+.sycm-feedback-content .ant-form-item-label {
+  position: relative;
+}
+.sycm-feedback-content .ant-form-item-label label {
+  width: 100%;
+  display: block;
+}
+.sycm-feedback-content .ant-form-item .ant-form-item-required:before {
+  display: none;
+}
+.sycm-feedback-content .ant-form-item .sub-title {
+  color: #999;
+}
+.sycm-feedback-content .ant-form-item .snapshot-icon {
+  color: #5980FF;
+  cursor: pointer;
+  position: absolute;
+  right: 0px;
+  display: inline;
+  font-size: 12px;
+}
+.sycm-feedback-content .ant-form-item .snapshot-icon span {
+  vertical-align: middle;
+}
+.sycm-feedback-content .ant-form-item .snapshot-icon img {
+  width: 12px;
+  height: 12px;
+}
+.sycm-feedback-content .ant-form-item .ant-checkbox-wrapper + .ant-checkbox-wrapper {
+  margin: 0px 0px 8px 0px;
+}
+.sycm-feedback-content .btn-control {
+  position: absolute;
+  bottom: 0px;
+  right: 8px;
+}
+.sycm-feedback-content .btn-control button {
+  margin-left: 8px;
+}
+.sycm-feedback-content .ant-upload.ant-upload-select-picture-card {
+  width: 98px;
+  height: 98px;
+  border-radius: 8px;
+}
+.sycm-feedback-content .screenshot-icon::before {
+  display: block;
+  width: 60%;
+  background-color: #5980FF;
+  content: "屏幕截图";
+  position: absolute;
+  z-index: 100;
+  border-bottom-right-radius: 12px;
+  color: #fff;
+  text-align: center;
+  padding: 2px;
+}
+.sycm-feedback-content .ant-upload-list-picture-card .ant-upload-list-item {
+  width: 98px;
+  height: 98px;
+  padding: 0px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.sycm-feedback-content .ant-upload-list-item-info .ant-upload-list-item-uploading-text {
+  margin-top: 24px;
+  padding-left: 12px;
+}
+.sycm-feedback-content .ant-upload-list-item-progress {
+  padding-left: 12px;
+}
+.sycm-feedback-content .ant-upload {
+  background-color: #F9FCFF;
+  overflow: hidden;
+}
+.sycm-feedback-content .ant-upload .upload .anticon-plus {
+  font-size: 16px;
+  margin-bottom: 4px;
+}

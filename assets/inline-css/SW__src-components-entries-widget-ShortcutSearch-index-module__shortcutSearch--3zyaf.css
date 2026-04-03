@@ -1,0 +1,70 @@
+﻿.SW__src-components-entries-widget-ShortcutSearch-index-module__shortcutSearch--3zyaf {
+  display: none;
+  position: fixed;
+  z-index: 2;
+  font-size: 12px;
+  box-sizing: border-box;
+  height: 40px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.12);
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__search--O6oHL {
+  padding: 8px 0 8px 16px;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__search--O6oHL > span {
+  float: left;
+  cursor: pointer;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__search--O6oHL > span > svg {
+  float: left;
+  margin-top: 5px;
+  margin-right: 8px;
+  color: #3d7fff;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__search--O6oHL > span > span {
+  color: #3d7fff;
+  max-width: 140px;
+  min-width: 25px;
+  line-height: 24px;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  float: left;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__search--O6oHL > svg {
+  float: left;
+  margin-top: 5px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__confirm--1i4g7 {
+  padding: 0 16px;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__confirm--1i4g7 span {
+  float: left;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__confirm--1i4g7 .SW__src-components-entries-widget-ShortcutSearch-index-module__btn--2KmNZ {
+  display: inline-block;
+  margin-top: 8px;
+  margin-left: 8px;
+  padding: 0 12px;
+  height: 24px;
+  line-height: 24px;
+  border-style: solid;
+  border-radius: 12px;
+  border-width: 1px;
+  border-color: rgba(0, 0, 0, 0.1);
+  font-size: 12px;
+  color: #666;
+}
+.SW__src-components-entries-widget-ShortcutSearch-index-module__confirm--1i4g7 .SW__src-components-entries-widget-ShortcutSearch-index-module__btn--2KmNZ.SW__src-components-entries-widget-ShortcutSearch-index-module__primary--87dir {
+  color: #3d7fff;
+  border-color: #3d7fff;
+}

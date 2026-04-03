@@ -1,0 +1,60 @@
+﻿.detail-goods-img-wrapper {
+  width: 222px;
+}
+.detail-goods-img-wrapper img {
+  height: 222px;
+  width: 222px;
+  border-radius: 9.6px;
+}
+.detail-goods-img-wrapper p {
+  font-size: 12px;
+  color: #333333;
+  line-height: 18px;
+  margin-top: 16px;
+}
+
+.recommend-items-wrapper {
+  margin-top: 6px;
+}
+.recommend-items-title {
+  font-size: 12px;
+  color: #999999;
+  line-height: 18px;
+}
+.recommend-items-list {
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+}
+.recommend-items-goods {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  margin-right: 6px;
+  border-radius: 2px;
+  overflow: hidden;
+  display: inline-block;
+}
+.recommend-items-goods .goods-img {
+  width: 40px;
+  height: 40px;
+}
+.recommend-items-goods .goods-cornor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  min-width: 29px;
+  height: 13px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background: #ffc159;
+  border-radius: 0 0 4px 0;
+  background-color: #ffc159;
+}
+.recommend-items-goods .goods-cornor span {
+  font-size: 12px;
+  color: #ffffff;
+  transform: scale(0.83);
+  white-space: nowrap;
+}

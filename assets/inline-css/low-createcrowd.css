@@ -1,0 +1,84 @@
+﻿.low-createcrowd {
+  color: #5980FF;
+  text-align: left;
+  font-size: 12px;
+  line-height: 22px;
+  padding-left: 13px;
+  font-weight: 400;
+  cursor: pointer;
+  margin-right: 4px;
+}
+
+.low-createcrowd-modal {
+  top: 120px;
+}
+
+.low-createcrowd-button {
+  margin-left: 20px;
+}
+
+.low-createcrowd-surplus {
+  margin-bottom: 20px;
+}
+.low-createcrowd-surplus::before {
+  content: "*";
+  color: red;
+  position: absolute;
+  left: 15px;
+}
+
+.custom-picker-wrapper {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  border: 1px solid #E4E6ED;
+  border-radius: 6px;
+  align-items: center;
+  padding: 4px 12px;
+}
+.custom-picker-wrapper:hover {
+  border: 1px solid #5980FF;
+}
+.custom-picker-wrapper:hover .custom-picker-text {
+  color: #5980FF;
+}
+.custom-picker-wrapper .custom-picker-text {
+  margin-right: 10px;
+}
+.custom-picker-wrapper .custom-picker-content {
+  position: absolute;
+  top: 2px;
+  display: none;
+}
+.custom-picker-wrapper .open {
+  display: block;
+  animation: ouiSlideUpIn 0.3s;
+}
+.custom-picker-wrapper .custom-calendar {
+  width: fit-content;
+  position: absolute;
+  border: 1px solid #999999;
+  top: 25px;
+}
+.custom-picker-wrapper .calendarContainer {
+  display: flex;
+}
+.custom-picker-wrapper .range-tips {
+  background-color: #ffffff;
+}
+.custom-picker-wrapper .range-operate {
+  background-color: #ffffff;
+}
+
+@keyframes ouiSlideUpIn {
+  0% {
+    opacity: 0;
+    transform-origin: 0 0;
+    transform: scaleY(0.8);
+  }
+  to {
+    opacity: 1;
+    transform-origin: 0 0;
+    transform: scaleY(1);
+  }
+}

@@ -1,0 +1,116 @@
+﻿.low-radio-container {
+  display: flex;
+  align-items: center;
+}
+.low-radio-container .low-radio-title {
+  padding-left: 28px;
+  font-family: PingFangSC;
+  font-weight: 400;
+  font-size: 12px;
+  color: #666666;
+  letter-spacing: 0;
+  line-height: 18px;
+  padding-right: 24px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-wrapper span {
+  vertical-align: middle;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-checked .ant-radio-inner {
+  background-color: #fff;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-checked .ant-radio-inner:after {
+  background-color: #5980ff;
+}
+.low-radio-container.low-radio-container-v2 span.ant-radio + * {
+  padding: 0 4px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-wrapper {
+  margin-right: 20px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-group .ant-radio-inner {
+  width: 14px;
+  height: 14px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-inner:after {
+  left: 1px;
+  top: 1px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper-checked:first-child {
+  border: 1px solid #E4E6ED;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper-checked {
+  border: 1px solid #E4E6ED;
+  border-left: 0;
+  box-shadow: none;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper:first-child {
+  border-radius: 8px 0 0 8px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper:last-child {
+  border-radius: 0 8px 8px 0;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper:not(:first-child)::before {
+  background-color: transparent !important;
+  display: none;
+}
+.low-radio-container {
+  display: flex;
+  align-items: center;
+}
+.low-radio-container .low-radio-title {
+  padding-left: 28px;
+  font-family: PingFangSC;
+  font-weight: 400;
+  font-size: 12px;
+  color: #666666;
+  letter-spacing: 0;
+  line-height: 18px;
+  padding-right: 24px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-wrapper span {
+  vertical-align: middle;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-checked .ant-radio-inner {
+  background-color: #fff;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-checked .ant-radio-inner:after {
+  background-color: #5980ff;
+}
+.low-radio-container.low-radio-container-v2 span.ant-radio + * {
+  padding: 0 4px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-wrapper {
+  margin-right: 20px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-group .ant-radio-inner {
+  width: 14px;
+  height: 14px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-inner:after {
+  left: 1px;
+  top: 1px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper-checked:first-child {
+  border: 1px solid #E4E6ED;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper-checked {
+  border: 1px solid #E4E6ED;
+  border-left: 0;
+  box-shadow: none;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper:first-child {
+  border-radius: 8px 0 0 8px;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper:last-child {
+  border-radius: 0 8px 8px 0;
+}
+.low-radio-container.low-radio-container-v2 .ant-radio-button-wrapper:not(:first-child)::before {
+  background-color: transparent !important;
+  display: none;
+}

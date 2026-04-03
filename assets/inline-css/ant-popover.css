@@ -1,0 +1,572 @@
+﻿.op-ebase-roadmap-double-eleven2-popover .ant-popover {
+  z-index: 999 !important;
+}
+.op-ebase-roadmap-double-eleven2-popover .ant-popover-content {
+  margin-top: -15px;
+}
+.op-ebase-roadmap-double-eleven2-popover .ant-popover-inner {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.op-ebase-roadmap-double-eleven2-popover .ant-popover-arrow {
+  display: none;
+}
+.op-ebase-roadmap-double-eleven2-popover.ant-popover {
+  z-index: 999 !important;
+}
+.ant-modal-body .op-ebase-roadmap-double-eleven2 {
+  margin-bottom: -14px;
+}
+.ant-modal-body .op-ebase-roadmap-double-eleven2 .logo {
+  top: -7px;
+}
+.ant-modal-body .op-ebase-roadmap-double-eleven2 .close-icon {
+  font-size: 22px;
+  top: -5px;
+  right: -25px;
+}
+.ant-modal-body .op-ebase-roadmap-double-eleven2 .has-icon-top-logo .is-taobao img {
+  height: 62px;
+  top: -20px;
+  right: -4px;
+}
+.ant-modal-body .op-ebase-roadmap-double-eleven2 .has-icon-top-logo .is-tmall img {
+  top: -33px;
+  right: 0px;
+}
+.op-ebase-roadmap-double-eleven2 {
+  width: 448px;
+}
+.op-ebase-roadmap-double-eleven2 .close-icon {
+  position: absolute;
+  top: 6px;
+  right: 0px;
+  color: #ccc;
+  font-size: 16px;
+  cursor: pointer;
+}
+.op-ebase-roadmap-double-eleven2 .has-icon-top-logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.op-ebase-roadmap-double-eleven2 .has-icon-top-logo .top-logo-entry {
+  cursor: pointer;
+}
+.op-ebase-roadmap-double-eleven2 .has-icon-top-logo .top-logo-entry img {
+  position: absolute;
+  height: 87px;
+  top: -25px;
+  right: 12px;
+}
+.op-ebase-roadmap-double-eleven2 .has-icon-top-logo .is-taobao img {
+  position: absolute;
+  height: 62px;
+  top: -12px;
+  right: 12px;
+}
+.op-ebase-roadmap-double-eleven2 .top-logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.op-ebase-roadmap-double-eleven2 .top-logo .top-logo-entry {
+  cursor: pointer;
+}
+.op-ebase-roadmap-double-eleven2 .top-logo .top-logo-entry img {
+  position: absolute;
+  height: 80px;
+  top: -22px;
+  right: 0px;
+}
+.op-ebase-roadmap-double-eleven2 .top-logo .is-taobao img {
+  position: absolute;
+  height: 60px;
+  top: -13px;
+  right: 0px;
+}
+.op-ebase-roadmap-double-eleven2 .logo {
+  position: relative;
+  top: -2px;
+  width: 240px;
+  height: 38px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-bottom: 10px;
+}
+.op-ebase-roadmap-double-eleven2 .op-ebase-roadmap-double-eleven2-content {
+  position: relative;
+  z-index: 1;
+}
+.op-ebase-roadmap-double-eleven2 .activity-bottom-tip {
+  padding: 0 12px;
+  margin: 30px 0 16px 0;
+  width: 446px;
+  font-size: 12px;
+  color: #999;
+}
+.op-ebase-roadmap-double-eleven2 .activity-bottom-tip a {
+  color: #FF7852;
+}
+.op-ebase-roadmap-double-eleven2 .permission-wrapper, .op-ebase-roadmap-double-eleven2 .action-wrapper {
+  position: relative;
+  display: block;
+  margin-bottom: 12px;
+  vertical-align: middle;
+  color: #fff;
+  padding: 10px 14px 10px 70px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 4px;
+  height: 60px;
+  width: 100%;
+}
+.op-ebase-roadmap-double-eleven2 .permission-wrapper p:first-child, .op-ebase-roadmap-double-eleven2 .action-wrapper p:first-child {
+  margin-bottom: 2px;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(174, 34, 83, 0.3);
+}
+.op-ebase-roadmap-double-eleven2 .permission-wrapper p:last-child, .op-ebase-roadmap-double-eleven2 .action-wrapper p:last-child {
+  font-size: 12px;
+}
+.op-ebase-roadmap-double-eleven2 .permission-wrapper .btn, .op-ebase-roadmap-double-eleven2 .action-wrapper .btn {
+  position: absolute;
+  top: 16px;
+  right: 14px;
+  height: 28px;
+  line-height: 28px;
+  width: 96px;
+  text-align: center;
+  border-radius: 14.5px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+.op-ebase-roadmap-double-eleven2 .permission-wrapper .btn.grey, .op-ebase-roadmap-double-eleven2 .action-wrapper .btn.grey {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+.op-ebase-roadmap-double-eleven2 .permission-wrapper .btn {
+  background: #fff;
+  color: #F74241;
+}
+.op-ebase-roadmap-double-eleven2 .action-wrapper .btn {
+  background: #fff;
+  color: #F74241;
+}
+.op-ebase-roadmap-double-eleven2 .action-wrapper .btn::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  width: 40px;
+  height: 22px;
+  background-size: 100%;
+  top: -20px;
+  right: -14px;
+}
+.op-ebase-roadmap-double-eleven2 .hasOne .action-wrapper {
+  margin: 0 0 10px;
+  height: 64px;
+  width: 448px;
+  background-image: url("assets/img/O1CN01jU2qRH27sGkSHMne7_!!6000000007852-0-tps-892-120.jpg");
+  background-size: 100%;
+}
+.op-ebase-roadmap-double-eleven2 .hasOne .action-wrapper > p {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 44px;
+}
+.op-ebase-roadmap-double-eleven2 .hasOne .action-wrapper .btn {
+  height: 28px;
+  width: 96px;
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 7px 0 rgba(226, 43, 69, 0.42);
+  border-radius: 14.5px;
+  color: #FB6D83;
+}
+.op-ebase-roadmap-double-eleven2 .hasOne .action-wrapper .btn::before {
+  right: -8px;
+  top: -16px;
+}
+.op-ebase-roadmap-double-eleven2 .hasTwo .permission-wrapper, .op-ebase-roadmap-double-eleven2 .hasTwo .action-wrapper {
+  display: inline-block;
+  width: 220px;
+  height: 60px;
+  padding: 10px 8px;
+}
+.op-ebase-roadmap-double-eleven2 .hasTwo .permission-wrapper .btn, .op-ebase-roadmap-double-eleven2 .hasTwo .action-wrapper .btn {
+  right: 8px;
+  width: 70px;
+}
+.op-ebase-roadmap-double-eleven2 .hasTwo .permission-wrapper:first-child, .op-ebase-roadmap-double-eleven2 .hasTwo .action-wrapper:first-child {
+  margin-right: 6px;
+}
+.op-ebase-roadmap-double-eleven2-content > div:first-child {
+  margin-bottom: 24px;
+}
+.op-ebase-roadmap-double-eleven2-activities {
+  position: relative;
+  margin-bottom: 12px;
+}
+.op-ebase-roadmap-double-eleven2-activities::after {
+  display: inline-block;
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -5px;
+  bottom: 40px;
+  width: 36px;
+  background-image: linear-gradient(180deg, rgba(255, 0, 54, 0.1) 0%, rgba(255, 172, 128, 0.1) 100%);
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity {
+  position: relative;
+  border: 1px solid #FFEDED;
+  border-radius: 4px;
+  margin-left: 43px;
+  margin-bottom: 12px;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity:last-child {
+  margin-bottom: 0;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity::after {
+  display: inline-block;
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: -50px;
+  z-index: 1;
+  width: 38px;
+  height: 38px;
+  background-image: url("assets/img/O1CN01T73Idi1F8TwsMDOo8_!!6000000000442-2-tps-68-68.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity.isGrey {
+  border: 1px solid #F2F2F2;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity.isGrey::after {
+  opacity: 0.5;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity.isGrey .top {
+  background: #f9f9f9;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity.isGrey .top::after {
+  border: 1px solid #F2F2F2;
+  background: #f5f5f5;
+  border-top-color: transparent;
+  border-right-color: transparent;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .start-time {
+  position: absolute;
+  left: -49px;
+  top: 28px;
+  z-index: 10;
+  width: 36px;
+  height: 16px;
+  border-radius: 8px;
+  opacity: 1;
+  background: linear-gradient(87deg, #FE7A5B 0%, #FEA889 98%);
+  font-size: 10px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  line-height: 16px;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .top {
+  position: relative;
+  padding: 0 12px 0 16px;
+  height: 32px;
+  line-height: 32px;
+  background: rgba(255, 75, 0, 0.05);
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .top::after {
+  display: inline-block;
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 11px;
+  left: -6px;
+  width: 14px;
+  height: 14px;
+  transform: rotate(45deg);
+  border-radius: 2px;
+  border: 1px solid #FFEDED;
+  border-top-color: transparent;
+  border-right-color: transparent;
+  background: rgba(255, 75, 0, 0.05);
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .top::before {
+  display: inline-block;
+  content: "";
+  position: absolute;
+  top: 11px;
+  left: -6px;
+  width: 14px;
+  height: 14px;
+  transform: rotate(45deg);
+  border-radius: 2px;
+  border: 1px solid transparent;
+  background: #fff;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .top .title {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .top .time {
+  float: right;
+  font-size: 12px;
+  color: #999;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom {
+  position: relative;
+  padding: 0 12px 0 16px;
+  height: 38px;
+  line-height: 38px;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .left a {
+  font-size: 12px;
+  color: #666;
+  margin-right: 24px;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .left a img {
+  position: relative;
+  top: 0;
+  margin-right: 5px;
+  width: 16px;
+  vertical-align: text-top;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .right {
+  position: absolute;
+  top: 0;
+  right: 12px;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .right .btn {
+  display: inline-block;
+  color: #fff;
+  font-size: 12px;
+  height: 28px;
+  line-height: 28px;
+  width: 100px;
+  white-space: nowrap;
+  text-align: center;
+  background-image: linear-gradient(85deg, #FE7A5B 0%, #FEA889 99%);
+  border-radius: 14.5px;
+  cursor: pointer;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .right .btn.grey {
+  padding: 0 9px;
+  background: #F2F2F2;
+  color: #999;
+  cursor: not-allowed;
+}
+.op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .right .btn.bgGrey {
+  color: #fff;
+  background: #999;
+  cursor: not-allowed;
+}
+.tmList-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  width: 446px;
+  height: 48px;
+  border-radius: 4px;
+  opacity: 1;
+  background: #FFF6F5;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 48px;
+  border-radius: 12px;
+}
+.tmList-wrapper .btn {
+  display: inline-block;
+  color: #fff;
+  font-size: 12px;
+  height: 28px;
+  line-height: 28px;
+  width: 100px;
+  white-space: nowrap;
+  text-align: center;
+  background-image: linear-gradient(85deg, #FE7A5B 0%, #FEA889 99%);
+  border-radius: 14.5px;
+  cursor: pointer;
+}
+.is-tmall.op-ebase-roadmap-double-eleven2 .activity-bottom-tip a {
+  color: #FF335E;
+}
+.is-tmall.op-ebase-roadmap-double-eleven2 .op-ebase-roadmap-double-eleven2-activities::after {
+  background-image: linear-gradient(0deg, rgba(255, 108, 145, 0.1) 0%, rgba(255, 125, 95, 0.1) 100%);
+}
+.is-tmall.op-ebase-roadmap-double-eleven2 .op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity:not(.isGrey) .top {
+  background: rgba(255, 0, 54, 0.05);
+}
+.is-tmall.op-ebase-roadmap-double-eleven2 .op-ebase-roadmap-double-eleven2-activities .op-ebase-roadmap-double-eleven2-activity .bottom .right .btn:not(.grey):not(.bgGrey) {
+  background-image: linear-gradient(90deg, #EA2C65 0%, #FF5757 100%);
+}
+.is-tmall.op-ebase-roadmap-double-eleven2 .tmList-wrapper .btn {
+  background-image: linear-gradient(90deg, #EA2C65 0%, #FF5757 100%);
+}
+.op-ebase-registration-roadmap-double-eleven2-popover .ant-popover {
+  z-index: 999 !important;
+}
+.op-ebase-registration-roadmap-double-eleven2-popover .ant-popover-inner-content {
+  padding: 18px;
+}
+.op-ebase-registration-roadmap-double-eleven2-popover .ant-popover-content {
+  margin-top: -15px;
+}
+.op-ebase-registration-roadmap-double-eleven2-popover .ant-popover-inner {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.op-ebase-registration-roadmap-double-eleven2-popover .ant-popover-arrow {
+  display: none;
+}
+.op-ebase-registration-roadmap-double-eleven2.ant-popover {
+  z-index: 999 !important;
+}
+.ant-modal-body .op-ebase-registration-roadmap-double-eleven2 {
+  margin-bottom: -14px;
+}
+.ant-modal-body .op-ebase-registration-roadmap-double-eleven2 .logo {
+  top: -7px;
+}
+.ant-modal-body .op-ebase-registration-roadmap-double-eleven2 .close-icon {
+  font-size: 22px;
+  top: 20px;
+}
+.op-ebase-registration-roadmap-double-eleven2 {
+  width: 448px;
+}
+.op-ebase-registration-roadmap-double-eleven2 .close-icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  color: #ccc;
+  font-size: 16px;
+  cursor: pointer;
+}
+.op-ebase-registration-roadmap-double-eleven2 .logo {
+  position: relative;
+  top: -2px;
+  width: 240px;
+  height: 38px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-bottom: 10px;
+}
+.op-ebase-registration-roadmap-double-eleven2 .op-ebase-registration-roadmap-double-eleven2-content {
+  position: relative;
+  z-index: 1;
+}
+.op-ebase-registration-roadmap-double-eleven2 .activity-bottom-tip {
+  padding: 0 12px;
+  margin: 30px 0 16px 0;
+  width: 446px;
+  font-size: 12px;
+  color: #999;
+}
+.op-ebase-registration-roadmap-double-eleven2 .activity-bottom-tip a {
+  color: #FF7852;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell, .op-ebase-registration-roadmap-double-eleven2-content-detail {
+  border: 1px solid #E4E6ED;
+  display: flex;
+  flex-direction: column;
+  padding: 0px 0px 12px 0px;
+  gap: 12px;
+  border-radius: 12px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background-size: cover;
+  border-radius: 12px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner-left, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #FFFFFF;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner-left-title, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner-left-title {
+  font-size: 16px;
+  font-weight: 1000;
+  margin-right: 12px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner-left-title img, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner-left-title img {
+  margin-top: -4px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner-right, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner-right {
+  color: #FF0036;
+  background: #FFFFFF;
+  padding: 4px 12px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner-right a, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner-right a {
+  color: #FF0036;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-banner-right a:hover, .op-ebase-registration-roadmap-double-eleven2-content-detail-banner-right a:hover {
+  color: #FF0036;
+  opacity: 0.8;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-time, .op-ebase-registration-roadmap-double-eleven2-content-detail-time {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-time-detail, .op-ebase-registration-roadmap-double-eleven2-content-detail-time-detail {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 8px;
+  color: #666666;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-time-detail h2, .op-ebase-registration-roadmap-double-eleven2-content-detail-time-detail h2 {
+  font-size: 14px;
+  font-weight: 600;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-time-line, .op-ebase-registration-roadmap-double-eleven2-content-detail-time-line {
+  align-items: normal;
+  text-align: right;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-time-line-text, .op-ebase-registration-roadmap-double-eleven2-content-detail-time-line-text {
+  display: flex;
+  justify-content: space-between;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-presell-time-line span, .op-ebase-registration-roadmap-double-eleven2-content-detail-time-line span {
+  margin-left: 8px;
+  color: #FF0036;
+  border-radius: 6px;
+  padding: 3px 6px;
+  background: rgba(255, 0, 54, 0.04);
+}
+.op-ebase-registration-roadmap-double-eleven2-content-detail {
+  margin-top: 16px;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-detail-no-border {
+  border: none;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-status {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 3px 6px;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+.op-ebase-registration-roadmap-double-eleven2-content-status img {
+  margin-right: 2px;
+}

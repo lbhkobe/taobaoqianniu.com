@@ -1,0 +1,65 @@
+﻿.src-opEbase-Notice-RenewBanner-module-root-2zIr9 {
+  height: 76px;
+  width: 100%;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  padding-left: 206px;
+  line-height: 76px;
+}
+
+.renew-banner-text {
+  color: white;
+  font-size: 14px;
+}
+.renew-banner-text-content {
+  margin-left: 12px;
+}
+.render-banner-countdown-day-list {
+  display: inline-block;
+  width: 72px;
+  margin-left: 4px;
+  margin-right: 4px;
+  position: relative;
+}
+.render-banner-countdown-day-list .render-banner-countdown-day-list-item {
+  display: block;
+  width: 36px;
+  height: 40px;
+  position: relative;
+  float: left;
+  top: 36px;
+}
+.render-banner-countdown-day-list .render-banner-countdown-day-list-item-0 {
+  left: 18px;
+}
+.render-banner-countdown-day-list .render-banner-countdown-day-list-item-1 {
+  left: 17px;
+}
+.render-banner-countdown-day-list .render-banner-countdown-day-list-item > svg {
+  transform: translate(-50%, -50%);
+  display: block;
+}
+.renew-banner-notice-link {
+  float: right;
+  width: 98px;
+  height: 26px;
+  line-height: 26px;
+  border-radius: 13px;
+  margin-right: 20px;
+  margin-top: 25px;
+  color: #000;
+  background: #EEC538;
+  text-align: center;
+}
+.renew-banner-notice-link:hover {
+  color: #000;
+}
+.renew-banner-close-icon {
+  float: right;
+  margin-right: 10px;
+  margin-top: 10px;
+  font-size: 12px;
+  height: 12px;
+  line-height: 12px;
+  color: #fff;
+}

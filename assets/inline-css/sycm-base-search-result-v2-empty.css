@@ -1,0 +1,24 @@
+﻿.sycm-base-search-result-v2-empty {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.sycm-base-search-result-v2-empty-img {
+  width: 120px;
+  height: 120px;
+  background: url("assets/img/O1CN01OYWqwq1dnIBAIi6i3_!!6000000003780-2-tps-359-300.png") !important;
+  background-size: cover !important;
+  background-repeat: no-repeat;
+}
+.sycm-base-search-result-v2-empty-message {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 32px;
+  color: #333333;
+}

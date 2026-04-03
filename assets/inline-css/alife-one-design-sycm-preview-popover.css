@@ -1,0 +1,43 @@
+﻿.alife-one-design-sycm-preview-popover {
+  margin: 8px 14px 18px;
+  text-align: center;
+}
+.alife-one-design-sycm-preview-popover-iframe {
+  position: relative;
+  padding: 18px;
+}
+.alife-one-design-sycm-preview-popover-iframe img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+.alife-one-design-sycm-preview-popover-iframe iframe {
+  border: none;
+  outline: none;
+}
+.alife-one-design-sycm-preview-popover-text {
+  margin: 15px 0;
+  color: #999;
+  text-align: left;
+  word-break: break-all;
+}
+.alife-one-design-sycm-preview-popover-target:focus *, .alife-one-design-sycm-preview-popover-target:active *, .alife-one-design-sycm-preview-popover-target.ant-popover-open * {
+  color: #0088FE !important;
+}
+.alife-one-design-sycm-preview-popover-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.alife-one-design-sycm-preview-popover-tooltip.alife-one-design-sycm-preview-popover-tooltip {
+  max-width: none;
+}
+.alife-one-design-sycm-preview-popover-tooltip.alife-one-design-sycm-preview-popover-tooltip .ant-tooltip-content {
+  position: relative;
+}
