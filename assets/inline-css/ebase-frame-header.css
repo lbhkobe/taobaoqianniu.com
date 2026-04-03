@@ -1,7 +1,7 @@
 ﻿@charset "UTF-8";
 @font-face {
   font-family: "AlibabaSans102";
-  src: url("assets/fonts/AlibabaSans102-Bd.ttf") format("truetype");
+  src: url("../fonts/AlibabaSans102-Bd.ttf") format("truetype");
 }
 .double-eleven2-grass-planting .ebase-frame-header, .double-eleven2-preheat-more-than-1d .ebase-frame-header, .double-eleven2-preheat .ebase-frame-header, .double-eleven2-activity .ebase-frame-header, .double-eleven2-activity-home .ebase-frame-header, .double-eleven2-registration-preheat .ebase-frame-header, .double-eleven2-registration-preheat-more-than-1d .ebase-frame-header, .double-eleven2-check .ebase-frame-header {
   background: transparent;

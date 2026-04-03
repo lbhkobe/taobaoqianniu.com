@@ -2329,7 +2329,7 @@
 @font-face {
     font-family: 'oui-canary-iconfont';
     /* Project id 84613 */
-    src: url("assets/fonts/font_84613_uiac8dqu29.woff2") format("woff2"), url("assets/fonts/font_84613_uiac8dqu29.woff") format("woff"), url("assets/fonts/font_84613_uiac8dqu29.ttf") format("truetype");
+    src: url("../fonts/font_84613_uiac8dqu29.woff2") format("woff2"), url("../fonts/font_84613_uiac8dqu29.woff") format("woff"), url("../fonts/font_84613_uiac8dqu29.ttf") format("truetype");
 }
 
 .oui-canary-icon {

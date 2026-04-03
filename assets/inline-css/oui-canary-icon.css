@@ -1,11 +1,11 @@
 ﻿@charset "UTF-8";
 @font-face {
   font-family: "Alibaba-PuHuiTi";
-  src: url("assets/fonts/Alibaba-PuHuiTi-Regular.ttf") format("truetype");
+  src: url("../fonts/Alibaba-PuHuiTi-Regular.ttf") format("truetype");
 }
 @font-face {
   font-family: "Alibaba-PuHuiTi-Heavy";
-  src: url("assets/fonts/Alibaba-PuHuiTi-Heavy.ttf") format("truetype");
+  src: url("../fonts/Alibaba-PuHuiTi-Heavy.ttf") format("truetype");
 }
 body {
   margin: 0;
@@ -20,7 +20,7 @@ body {
   body {
     font-family: "oui-canary-iconfont";
     /* Project id 84613 */
-    src: url("assets/fonts/font_84613_ape6fck18n.woff2") format("woff2"), url("assets/fonts/font_84613_ape6fck18n.woff") format("woff"), url("assets/fonts/font_84613_ape6fck18n.ttf") format("truetype");
+    src: url("../fonts/font_84613_ape6fck18n.woff2") format("woff2"), url("../fonts/font_84613_ape6fck18n.woff") format("woff"), url("../fonts/font_84613_ape6fck18n.ttf") format("truetype");
   }
 }
 body .oui-canary-icon {
