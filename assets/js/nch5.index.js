@@ -260,7 +260,7 @@
                         i = [];
                         for (var o in t)
                             i.push(o + "=" + encodeURIComponent(t[o]));
-                        (new Image).src = "//mock.mmstat.com/fsp.1.1?" + i.join("&")
+                        (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
                     }
                     var h = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (e) {
                         return typeof e
@@ -517,7 +517,7 @@
                         i = [];
                         for (var o in t)
                             i.push(o + "=" + encodeURIComponent(t[o]));
-                        (new Image).src = "//mock.mmstat.com/fsp.1.1?" + i.join("&")
+                        (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
                     }
                     var f = window,
                     d = document,
@@ -726,9 +726,9 @@
                     "use strict";
                     var i = t(2),
                     o = {
-                        log: "//mock.mmstat.com/",
-                        gm: "//mock.mmstat.com/",
-                        gj: "//mock.mmstat.com/"
+                        log: "//log.mmstat.com/",
+                        gm: "//gm.mmstat.com/",
+                        gj: "//gj.mmstat.com/"
                     };
                     n.mmstat_base = o;
                     var r = i.isIEX(8),
@@ -744,7 +744,7 @@
                                 break
                             }
                     var d = "";
-                    d = u.indexOf("g.alicdn.com") != -1 ? "assets/js/awsc.js" : "//assets/js/awsc.js";
+                    // d = u.indexOf("g.alicdn.com") != -1 ? "assets/js/awsc.js" : "//assets/js/awsc.js";
                     var p = {
                         0: {
                             analyze: s ? "//cf2.aliyun.com/nocaptcha/analyze.jsonp" : "//cf.aliyun.com/nocaptcha/analyze.jsonp",
@@ -1245,7 +1245,7 @@
                                 break
                             }
                     var c = "";
-                    c = r.indexOf("g.alicdn.com") != -1 ? "assets/js/awsc.js" : "//assets/js/awsc.js";
+                    // c = r.indexOf("g.alicdn.com") != -1 ? "assets/js/awsc.js" : "//assets/js/awsc.js";
                     var s = {
                         0: {
                             analyze: "//cf.aliyun.com/nocaptcha/analyze.jsonp",

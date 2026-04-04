@@ -16,7 +16,7 @@
   min-width: 1210px;
 }
 .ebase-frame-header-root.has-left-menu-root {
-  background: url("assets/img/O1CN01f0AXSF1uzW0EYAU4i_!!6000000006108-2-tps-4000-900.png");
+  background: url("../img/O1CN01f0AXSF1uzW0EYAU4i_!!6000000006108-2-tps-4000-900.png");
   background-size: cover;
 }
 .ebase-frame-header-root.has-left-menu-root .ebase-frame-header-root-bg {
@@ -169,7 +169,7 @@ a.ebase-frame-header-notification {
   display: none;
 }
 .ebase-frame-header-down.ebase-frame-header-menuStickyActive {
-  background: url("assets/img/O1CN01f0AXSF1uzW0EYAU4i_!!6000000006108-2-tps-4000-900.png");
+  background: url("../img/O1CN01f0AXSF1uzW0EYAU4i_!!6000000006108-2-tps-4000-900.png");
   background-size: cover;
   min-width: 1320px;
 }

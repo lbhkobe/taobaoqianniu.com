@@ -67755,13 +67755,7 @@ window.EW = function (e) {
                                                         return t.call.apply(t, h()(S = [n]).call(S, a()(r))),
                                                         o.abrupt("return", window.EW);
                                                     case 6:
-                                                        if (k = "pre" === V.a.environment ? "dev." : "", $) {
-                                                            o.next = 8;
-                                                            break
-                                                        }
-                                                        return F(w || h()(E = "//".concat(k, "g.alicdn.com/everywhere/everywhere-widget/")).call(E, _, "/index.css"), "link"),
-                                                        o.next = 7,
-                                                        F(x || h()(O = "//".concat(k, "g.alicdn.com/everywhere/everywhere-widget/")).call(O, _, "/index.js"));
+                                                        break;
                                                     case 7:
                                                         $ = !0;
                                                     case 8:

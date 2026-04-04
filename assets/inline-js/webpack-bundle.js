@@ -883,20 +883,21 @@
       n = "attachEvent",
       s = "addEventListener",
       c = a ? n : s;
-    ((t.getIframeUrl = function (o) {
-      var t,
-        e = "//g.alicdn.com";
-      return (
-        (t =
-          goldlog && "function" == typeof goldlog.getCdnPath
-            ? goldlog.getCdnPath() || e
-            : e),
-        (o || "https") +
-          ":" +
-          t +
-          "/alilog/aplus_cplugin/@@APLUS_CPLUGIN_VER/ls.html?t=@@_VERSION_"
-      );
-    }),
+    (
+    //     (t.getIframeUrl = function (o) {
+    //   var t,
+    //     e = "//g.alicdn.com";
+    //   return (
+    //     (t =
+    //       goldlog && "function" == typeof goldlog.getCdnPath
+    //         ? goldlog.getCdnPath() || e
+    //         : e),
+    //     (o || "https") +
+    //       ":" +
+    //       t +
+    //       "/alilog/aplus_cplugin/@@APLUS_CPLUGIN_VER/ls.html?t=@@_VERSION_"
+    //   );
+    // }),
       (t.on = function (o, t, r) {
         o[c](
           (a ? "on" : "") + t,

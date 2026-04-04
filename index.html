@@ -2,6 +2,7 @@
 
 <head>
 
+    <link rel="stylesheet" href="assets/inline-css/pro-layout-page-content.css">
     <link rel="stylesheet" href="assets/inline-css/alife-one-design-sycm-preview-popover.css">
     <link rel="stylesheet" href="assets/inline-css/ant-btn-secondary.css">
     <link rel="stylesheet" href="assets/inline-css/ant-checkbox-inner.css">
@@ -816,7 +817,7 @@
                         oui-card-uid="pc新首页5.1|消息通知">
                         <div class="lce-page lce-/" style="height: 100%;">
                             <div class="pro-layout-page" __id="node_ocm1luxzfu3" __inner__="[object Object]"
-                                style="min-height: 100vh;">
+                                style="min-height: 0;">
                                 <div class="pro-layout-page-min-height-helper"
                                     style="background: rgba(255, 255, 255, 0);">
                                     <section class="pro-layout-page-content">
@@ -909,7 +910,7 @@
                     </div>
                 </section>
                 <div
-                    style="float: none; margin: 0px; padding: 0px; visibility: hidden; display: block; width: 100%; height: 50px;">
+                    style="float: none; margin: 0px; padding: 0px; visibility: hidden; display: none; width: 100%; height: 50px;">
                 </div>
             </div>
             <div class="notice-top-wrapper" style=""></div>
@@ -1139,7 +1140,8 @@
                                                                                                                 class="oui-index-cell-ratioTrendIcon"></span></span>
                                                                                                     </div>
                                                                                                     <div
-                                                                                                        class="oui-index-cell-indexChange ">
+                                                                                                        class="oui-index-cell-indexChange "
+                                                                                                        id="trend-header-comparison">
                                                                                                         <span
                                                                                                             class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                             class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1159,6 +1161,7 @@
                                                                                                                 <div class="recharts-wrapper"
                                                                                                                     style="position: relative; cursor: default; width: 100%; height: 100%; max-height: 84px; max-width: 728px;">
                                                                                                                     <svg class="recharts-surface"
+                                                                                                                        id="trend-chart-payAmt"
                                                                                                                         width="728"
                                                                                                                         height="84"
                                                                                                                         viewBox="0 0 728 84"
@@ -1186,6 +1189,7 @@
                                                                                                                             <g
                                                                                                                                 class="recharts-layer">
                                                                                                                                 <path
+                                                                                                                                    id="trend-area-fill"
                                                                                                                                     name="支付金额"
                                                                                                                                     stroke-width="2"
                                                                                                                                     fill-opacity="1"
@@ -1198,6 +1202,7 @@
                                                                                                                                     d="M0,38.927C8.368,27.761,16.736,16.595,25.103,16.595C33.471,16.595,41.839,34.359,50.207,34.359C58.575,34.359,66.943,24.825,75.31,24.825C83.678,24.825,92.046,26.227,100.414,27.738C108.782,29.249,117.149,32.472,125.517,33.889C133.885,35.307,142.253,34.674,150.621,36.243C158.989,37.813,167.356,44.63,175.724,44.839C184.092,45.049,192.46,44.944,200.828,45.154C209.195,45.364,217.563,51.475,225.931,51.475C234.299,51.475,242.667,45.896,251.034,45.896C259.402,45.896,267.77,51.663,276.138,53.484C284.506,55.305,292.874,56.824,301.241,56.824C309.609,56.824,317.977,56.597,326.345,56.145C334.713,55.692,343.08,38.623,351.448,38.518C359.816,38.413,368.184,38.36,376.552,38.36C384.92,38.36,393.287,58.668,401.655,58.816C410.023,58.964,418.391,58.89,426.759,59.038C435.126,59.186,443.494,61.116,451.862,61.116C460.23,61.116,468.598,13.945,476.966,13.945C485.333,13.945,493.701,24.077,502.069,27.982C510.437,31.887,518.805,33.501,527.172,37.375C535.54,41.248,543.908,51.067,552.276,51.222C560.644,51.377,569.011,51.299,577.379,51.454C585.747,51.609,594.115,60.451,602.483,60.451C610.851,60.451,619.218,56.235,627.586,55.92C635.954,55.605,644.322,55.762,652.69,55.448C661.057,55.133,669.425,41.528,677.793,41.528C686.161,41.528,694.529,56.999,702.897,60.209C711.264,63.419,719.632,64.222,728,65.024L728,84C719.632,84,711.264,84,702.897,84C694.529,84,686.161,84,677.793,84C669.425,84,661.057,84,652.69,84C644.322,84,635.954,84,627.586,84C619.218,84,610.851,84,602.483,84C594.115,84,585.747,84,577.379,84C569.011,84,560.644,84,552.276,84C543.908,84,535.54,84,527.172,84C518.805,84,510.437,84,502.069,84C493.701,84,485.333,84,476.966,84C468.598,84,460.23,84,451.862,84C443.494,84,435.126,84,426.759,84C418.391,84,410.023,84,401.655,84C393.287,84,384.92,84,376.552,84C368.184,84,359.816,84,351.448,84C343.08,84,334.713,84,326.345,84C317.977,84,309.609,84,301.241,84C292.874,84,284.506,84,276.138,84C267.77,84,259.402,84,251.034,84C242.667,84,234.299,84,225.931,84C217.563,84,209.195,84,200.828,84C192.46,84,184.092,84,175.724,84C167.356,84,158.989,84,150.621,84C142.253,84,133.885,84,125.517,84C117.149,84,108.782,84,100.414,84C92.046,84,83.678,84,75.31,84C66.943,84,58.575,84,50.207,84C41.839,84,33.471,84,25.103,84C16.736,84,8.368,84,0,84Z">
                                                                                                                                 </path>
                                                                                                                                 <path
+                                                                                                                                    id="trend-area-line"
                                                                                                                                     name="支付金额"
                                                                                                                                     stroke-width="2"
                                                                                                                                     fill-opacity="1"
@@ -1483,7 +1488,8 @@
                                                                                             <div
                                                                                                 class="multiple-container multiple-container-0">
                                                                                                 <div class="multiple-line-selectable active"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="payAmt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="payAmt"
@@ -1497,11 +1503,14 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="payAmt"
+                                                                                                            data-mock-dec="2">
                                                                                                             84,085.71
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1512,7 +1521,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="activeSkuCnt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="paidItemCnt"
@@ -1524,10 +1534,13 @@
                                                                                                             </div>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="activeSkuCnt"
+                                                                                                            data-mock-dec="0">
                                                                                                             31</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1538,7 +1551,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="payItemCnt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="payItmCnt"
@@ -1552,10 +1566,13 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="payItemCnt"
+                                                                                                            data-mock-dec="0">
                                                                                                             2,338</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1566,7 +1583,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="payBuyerCnt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="payByrCnt"
@@ -1580,10 +1598,13 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="payBuyerCnt"
+                                                                                                            data-mock-dec="0">
                                                                                                             1,820</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1594,7 +1615,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="payConvertRate">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="payRate"
@@ -1608,10 +1630,13 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="payConvertRate"
+                                                                                                            data-mock-dec="2">
                                                                                                             9.04%</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1622,7 +1647,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="avgOrderPrice">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="payPct"
@@ -1636,10 +1662,13 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="avgOrderPrice"
+                                                                                                            data-mock-dec="2">
                                                                                                             46.20</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1653,7 +1682,8 @@
                                                                                             <div
                                                                                                 class="multiple-container multiple-container-1">
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="newBuyerCnt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="newPayByrCnt"
@@ -1667,10 +1697,13 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="newBuyerCnt"
+                                                                                                            data-mock-dec="0">
                                                                                                             1,682</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1681,7 +1714,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="oldBuyerCnt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="payOldByrCnt"
@@ -1695,10 +1729,13 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="oldBuyerCnt"
+                                                                                                            data-mock-dec="0">
                                                                                                             177</div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -1709,7 +1746,8 @@
                                                                                                     </div>
                                                                                                 </div>
                                                                                                 <div class="multiple-line-selectable"
-                                                                                                    style="width: 16.665%;">
+                                                                                                    style="width: 16.665%;"
+                                                                                                    data-chart-field="oldBuyerPayAmt">
                                                                                                     <div class="oui-index-cell"
                                                                                                         data-onetrace-index-type="oneness"
                                                                                                         data-onetrace-index-id="olderPayAmt"
@@ -1723,11 +1761,14 @@
                                                                                                                     class="anticon anticon-doubt-o oui-canary-icon oui-canary-icon-doubt-o sycm-rich-text-desc-new-desc-icon"></i></span>
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexValue oui-num">
+                                                                                                            class="oui-index-cell-indexValue oui-num"
+                                                                                                            data-mock-field="oldBuyerPayAmt"
+                                                                                                            data-mock-dec="2">
                                                                                                             12,896.60
                                                                                                         </div>
                                                                                                         <div
-                                                                                                            class="oui-index-cell-indexChange ">
+                                                                                                            class="oui-index-cell-indexChange "
+                                                                                                            data-compare-range="month">
                                                                                                             <span
                                                                                                                 class="oui-pull-left oui-index-cell-subIndex-text">较前30日</span><span
                                                                                                                 class="oui-pull-right oui-index-cell-subIndex-value"><span
@@ -2882,6 +2923,49 @@
             display: inline;
         }
 
+        /* ── ebase-frame-header-down: NON-sticky state ── */
+        .ebase-frame-header-down .top-menu-list .item {
+            height: 50px !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+        }
+        /* top-name-wrapper is inline-block with line-height:50px by default;
+           reset so it doesn't overflow the 40px item */
+        .ebase-frame-header-down .top-menu-list .item .top-name-wrapper {
+            line-height: normal !important;
+            display: flex !important;
+            align-items: center !important;
+        }
+        /* gap-dom is the thin vertical separator bar; re-center it */
+        .ebase-frame-header-down .top-menu-list .item .gap-dom {
+            height: 16px !important;
+            margin: 0 !important;
+        }
+        .ebase-frame-header-down .ebase-frame-header-inner-v2 {
+            height: 50px !important;
+        }
+
+        /* ── ebase-frame-header-down: STICKY state ── */
+        .ebase-frame-header-down.ebase-frame-header-menuStickyActive .ebase-frame-header-logoWrapper {
+            height: 21px;
+        }
+        .ebase-frame-header-down.ebase-frame-header-menuStickyActive .ebase-frame-header-topMenu {
+            height: 21px;
+            margin-top: 14px;
+            overflow: visible;
+        }
+        .ebase-frame-header-down.ebase-frame-header-menuStickyActive .top-menu-list .item {
+            height: 21px !important;
+        }
+        .ebase-frame-header-down.ebase-frame-header-menuStickyActive .top-menu-list .item .top-name-wrapper {
+            line-height: 21px !important;
+        }
+        .ebase-frame-header-down.ebase-frame-header-menuStickyActive .top-menu-list .item .gap-dom {
+            height: 14px !important;
+            margin: 3px 0 0 !important;
+        }
+
         .mock-cal-anchor {
             position: fixed;
             left: 0;
@@ -3139,9 +3223,13 @@
     <script src="mock_data.js"></script>
     <script>
         (function () {
-            const TODAY = "2026-04-03";
-            const CUR_YEAR = 2026;
-            const CUR_MONTH = 4;
+            // Get actual current date dynamically
+            const now = new Date();
+            const TODAY = now.getFullYear() + '-' + 
+                         String(now.getMonth() + 1).padStart(2, '0') + '-' + 
+                         String(now.getDate()).padStart(2, '0');
+            const CUR_YEAR = now.getFullYear();
+            const CUR_MONTH = now.getMonth() + 1;
 
             const dateDisplay = document.querySelector(".oui-date-picker-current-date");
             const buttons = document.querySelectorAll(".oui-date-picker-particle-button button");
@@ -3175,16 +3263,120 @@
                 const headerInner = headerSection.querySelector(".ebase-frame-header-inner-v2");
                 if (!headerInner) return;
 
+                const leftMenuAside = document.querySelector(".left-menu-aside");
+                const topLogoWrapper = leftMenuAside ? leftMenuAside.querySelector(".topLogoWrapper") : null;
+                const menuList = leftMenuAside ? leftMenuAside.querySelector(".menuList") : null;
+
                 const STICKY_THRESHOLD = 50;
                 const STICKY_TOP = 0;
                 let lastY = window.pageYOffset || document.documentElement.scrollTop || 0;
                 let ticking = false;
                 let isSticky = false;
                 let placeholder = null;
+                let logoPlaceholder = null;
+                let menuPlaceholder = null;
 
                 const syncPlaceholderHeight = () => {
                     if (!placeholder) return;
                     placeholder.style.height = isSticky ? `${headerSection.offsetHeight}px` : "0px";
+                };
+
+                const enableLogoSticky = () => {
+                    if (!topLogoWrapper || !leftMenuAside) return;
+                    const asideRect = leftMenuAside.getBoundingClientRect();
+                    const logoH = topLogoWrapper.offsetHeight;
+                    const logoMarginBottom = parseInt(window.getComputedStyle(topLogoWrapper).marginBottom) || 0;
+                    if (!logoPlaceholder) {
+                        logoPlaceholder = document.createElement("div");
+                        logoPlaceholder.setAttribute("aria-hidden", "true");
+                        logoPlaceholder.style.height = (logoH + logoMarginBottom) + "px";
+                        topLogoWrapper.parentNode.insertBefore(logoPlaceholder, topLogoWrapper);
+                    }
+                    topLogoWrapper.style.position = "fixed";
+                    topLogoWrapper.style.top = headerSection.offsetHeight + "px";
+                    topLogoWrapper.style.left = asideRect.left + "px";
+                    topLogoWrapper.style.width = asideRect.width + "px";
+                    topLogoWrapper.style.backgroundColor = "#fff";
+                    topLogoWrapper.style.zIndex = "998";
+                    topLogoWrapper.style.marginBottom = "0";
+                    topLogoWrapper.style.boxSizing = "border-box";
+                    topLogoWrapper.style.boxShadow = "0 1px 4px rgba(0,0,0,0.08)";
+                };
+
+                const enableMenuSticky = () => {
+                    if (!menuList || !leftMenuAside) return;
+                    const asideRect = leftMenuAside.getBoundingClientRect();
+                    const menuH = menuList.offsetHeight;
+                    const menuMarginTop = parseInt(window.getComputedStyle(menuList).marginTop) || 0;
+                    if (!menuPlaceholder) {
+                        menuPlaceholder = document.createElement("div");
+                        menuPlaceholder.setAttribute("aria-hidden", "true");
+                        menuPlaceholder.style.height = (menuH + menuMarginTop) + "px";
+                        menuList.parentNode.insertBefore(menuPlaceholder, menuList);
+                    }
+                    const topOffset = headerSection.offsetHeight + (topLogoWrapper ? topLogoWrapper.offsetHeight : 0);
+                    menuList.style.position = "fixed";
+                    menuList.style.top = topOffset + "px";
+                    menuList.style.left = asideRect.left + "px";
+                    menuList.style.width = asideRect.width + "px";
+                    menuList.style.backgroundColor = "#fff";
+                    menuList.style.zIndex = "998";
+                    menuList.style.marginTop = "0";
+                    menuList.style.boxSizing = "border-box";
+                    menuList.style.maxHeight = `calc(100vh - ${topOffset}px)`;
+                    menuList.style.overflowY = "auto";
+                };
+
+                const disableLogoSticky = () => {
+                    if (!topLogoWrapper) return;
+                    topLogoWrapper.style.position = "";
+                    topLogoWrapper.style.top = "";
+                    topLogoWrapper.style.left = "";
+                    topLogoWrapper.style.width = "";
+                    topLogoWrapper.style.backgroundColor = "";
+                    topLogoWrapper.style.zIndex = "";
+                    topLogoWrapper.style.marginBottom = "";
+                    topLogoWrapper.style.boxSizing = "";
+                    topLogoWrapper.style.boxShadow = "";
+                    if (logoPlaceholder && logoPlaceholder.parentNode) {
+                        logoPlaceholder.parentNode.removeChild(logoPlaceholder);
+                        logoPlaceholder = null;
+                    }
+                };
+
+                const disableMenuSticky = () => {
+                    if (!menuList) return;
+                    menuList.style.position = "";
+                    menuList.style.top = "";
+                    menuList.style.left = "";
+                    menuList.style.width = "";
+                    menuList.style.backgroundColor = "";
+                    menuList.style.zIndex = "";
+                    menuList.style.marginTop = "";
+                    menuList.style.boxSizing = "";
+                    menuList.style.maxHeight = "";
+                    menuList.style.overflowY = "";
+                    if (menuPlaceholder && menuPlaceholder.parentNode) {
+                        menuPlaceholder.parentNode.removeChild(menuPlaceholder);
+                        menuPlaceholder = null;
+                    }
+                };
+
+                const updateLogoPosition = () => {
+                    if (!isSticky || !topLogoWrapper || !leftMenuAside) return;
+                    const asideRect = leftMenuAside.getBoundingClientRect();
+                    topLogoWrapper.style.top = headerSection.offsetHeight + "px";
+                    topLogoWrapper.style.left = asideRect.left + "px";
+                    topLogoWrapper.style.width = asideRect.width + "px";
+                };
+
+                const updateMenuPosition = () => {
+                    if (!isSticky || !menuList || !leftMenuAside) return;
+                    const asideRect = leftMenuAside.getBoundingClientRect();
+                    const topOffset = headerSection.offsetHeight + (topLogoWrapper ? topLogoWrapper.offsetHeight : 0);
+                    menuList.style.top = topOffset + "px";
+                    menuList.style.left = asideRect.left + "px";
+                    menuList.style.width = asideRect.width + "px";
                 };
 
                 const enableSticky = () => {
@@ -3203,6 +3395,8 @@
                     headerSection.style.left = `${Math.round(rect.left)}px`;
                     headerSection.style.zIndex = "999";
                     syncPlaceholderHeight();
+                    enableLogoSticky();
+                    enableMenuSticky();
                 };
 
                 const disableSticky = () => {
@@ -3215,15 +3409,16 @@
                     headerSection.style.left = "";
                     headerSection.style.zIndex = "";
                     syncPlaceholderHeight();
+                    disableLogoSticky();
+                    disableMenuSticky();
                 };
 
                 const handleScroll = () => {
                     const currentY = window.pageYOffset || document.documentElement.scrollTop || 0;
-                    const isDown = currentY > lastY;
 
-                    if (isDown && currentY > STICKY_THRESHOLD) {
+                    if (currentY > STICKY_THRESHOLD) {
                         enableSticky();
-                    } else if (!isDown || currentY <= STICKY_THRESHOLD) {
+                    } else if (currentY <= STICKY_THRESHOLD) {
                         disableSticky();
                     }
 
@@ -3246,6 +3441,8 @@
                     headerSection.style.width = `${Math.round(rect.width)}px`;
                     headerSection.style.left = `${Math.round(rect.left)}px`;
                     syncPlaceholderHeight();
+                    updateLogoPosition();
+                    updateMenuPosition();
                 }, { passive: true });
             };
 
@@ -3253,6 +3450,12 @@
                 const opts = options || {};
                 endDate = endDate || startDate;
                 if (!window.MOCK || !window.MOCK.getRange) return;
+
+                // Save current state globally for metric card clicks
+                currentStartDate = startDate;
+                currentEndDate = endDate;
+                currentPeriodType = opts.periodType || '30days';
+
                 const agg = window.MOCK.getRange(startDate, endDate);
                 const els = getKpiEls();
                 dateDisplay.textContent = startDate === endDate ? `统计时间 ${startDate}` : `统计时间 ${startDate} ~ ${endDate}`;
@@ -3264,9 +3467,183 @@
                     const dec = parseInt(el.getAttribute("data-mock-dec") || "0");
                     if (agg[field] !== undefined) el.textContent = fmt(agg[field], dec);
                 });
+
+                // ── Dynamic comparison: update subindex-text, subindex-value %, and trend icon ──
+                const periodType = opts.periodType || '30days';
+
+                // Update data-compare-range on all metric cards to match current period type
+                document.querySelectorAll("[data-compare-range]").forEach(changeDiv => {
+                    changeDiv.setAttribute("data-compare-range", periodType);
+                });
+
+                document.querySelectorAll("[data-compare-range]").forEach(changeDiv => {
+                    const compareRangeType = changeDiv.getAttribute("data-compare-range");
+                    const compInfo = window.MOCK.getCompareRange(startDate, endDate, compareRangeType);
+                    const compData = window.MOCK.getRange(compInfo.start, compInfo.end);
+
+                    // Update label text
+                    const labelSpan = changeDiv.querySelector(".oui-index-cell-subIndex-text");
+                    if (labelSpan) labelSpan.textContent = compInfo.label;
+
+                    // Calculate percentage change for each metric in this card
+                    const cell = changeDiv.closest(".oui-index-cell");
+                    const valueSpan = changeDiv.querySelector(".oui-index-cell-subIndex-value .oui-num");
+                    const iconSpan = changeDiv.querySelector(".oui-index-cell-ratioTrendIcon i");
+                    if (!valueSpan || !iconSpan) return;
+
+                    // Find the mock field for this card
+                    const valueEl = cell.querySelector("[data-mock-field]");
+                    if (!valueEl) return;
+                    const field = valueEl.getAttribute("data-mock-field");
+                    const currentVal = agg[field] || 0;
+                    const prevVal = compData[field] || 0;
+
+                    let pct = 0;
+                    if (prevVal === 0) {
+                        pct = currentVal > 0 ? 100 : 0;
+                    } else {
+                        pct = ((currentVal - prevVal) / prevVal) * 100;
+                    }
+
+                    // Special case: realtime defaults to +1%
+                    if (periodType === 'realtime') {
+                        pct = 1.0;
+                    }
+
+                    const absPct = Math.abs(pct).toFixed(2);
+                    valueSpan.textContent = `${absPct}%`;
+
+                    // Update trend icon
+                    iconSpan.className = 'anticon ';
+                    if (pct > 0) {
+                        iconSpan.className += 'anticon-trend-up oui-canary-icon oui-canary-icon-trend-up oui-index-cell-trend-up';
+                    } else if (pct < 0) {
+                        iconSpan.className += 'anticon-trend-down oui-canary-icon oui-canary-icon-trend-down oui-index-cell-trend-down';
+                    } else {
+                        iconSpan.className += 'anticon-caret-certain oui-canary-icon oui-canary-icon-caret-certain oui-index-cell-caret-certain';
+                    }
+                });
+
                 buttons.forEach(b => b.classList.remove("ant-btn-primary"));
                 if (!opts.keepPopupOpen) anchor.classList.remove("open");
+
+                // ── Dynamic trend chart: "商品动销-支付金额" ──
+                updateTrendChart(startDate, endDate, periodType);
             };
+
+            const updateTrendChart = (startDate, endDate, periodType, metricField) => {
+                metricField = metricField || selectedChartField;
+                const chartEl = document.getElementById("trend-chart-payAmt");
+                const fillPath = document.getElementById("trend-area-fill");
+                const linePath = document.getElementById("trend-area-line");
+                if (!chartEl || !fillPath || !linePath || !window.MOCK || !window.MOCK.generateChartPath) {
+                    console.warn('updateTrendChart: missing elements', { chartEl: !!chartEl, fillPath: !!fillPath, linePath: !!linePath, MOCK: !!window.MOCK });
+                    return;
+                }
+
+                let dataPoints = [];
+                console.log(`updateTrendChart: metricField=${metricField}, periodType=${periodType}, start=${startDate}, end=${endDate}`);
+
+                if (periodType === 'month') {
+                    // Selected month + previous 11 months (12 data points)
+                    const start = new Date(startDate);
+                    const year = start.getFullYear();
+                    const month = start.getMonth(); // 0-indexed
+                    for (let i = 11; i >= 0; i--) {
+                        let m = month - i;
+                        let y = year;
+                        while (m < 0) { m += 12; y--; }
+                        const monthStart = `${y}-${pad2(m + 1)}-01`;
+                        const daysInM = daysInMonth(y, m + 1);
+                        const monthEnd = `${y}-${pad2(m + 1)}-${pad2(daysInM)}`;
+                        const agg = window.MOCK.getRange(monthStart, monthEnd);
+                        dataPoints.push(agg[metricField] || 0);
+                    }
+                } else if (periodType === 'week') {
+                    // Selected week + previous 23 weeks (24 data points)
+                    const start = new Date(startDate);
+                    for (let i = 23; i >= 0; i--) {
+                        const weekStart = new Date(start);
+                        weekStart.setDate(weekStart.getDate() - i * 7);
+                        const weekEnd = new Date(weekStart);
+                        weekEnd.setDate(weekEnd.getDate() + 6);
+                        const ws = weekStart.toISOString().slice(0, 10);
+                        const we = weekEnd.toISOString().slice(0, 10);
+                        const agg = window.MOCK.getRange(ws, we);
+                        dataPoints.push(agg[metricField] || 0);
+                    }
+                } else {
+                    // day, 30days, 7days, realtime: 30 daily data points
+                    const end = new Date(endDate);
+                    for (let i = 29; i >= 0; i--) {
+                        const d = new Date(end);
+                        d.setDate(d.getDate() - i);
+                        const key = d.toISOString().slice(0, 10);
+                        const dayData = window.MOCK.DATA[key];
+                        dataPoints.push(dayData ? dayData[metricField] : 0);
+                    }
+                }
+
+                if (dataPoints.length === 0) return;
+
+                console.log(`updateTrendChart: dataPoints=[${dataPoints.slice(0, 3).join(', ')}...], count=${dataPoints.length}`);
+                const paths = window.MOCK.generateChartPath(dataPoints, 728, 84);
+                fillPath.setAttribute("d", paths.fill);
+                linePath.setAttribute("d", paths.line);
+                console.log(`updateTrendChart: path updated, fill d length=${paths.fill.length}, line d length=${paths.line.length}`);
+
+                // ── Update trend header comparison card (same logic as sub-metric cards) ──
+                const headerComp = document.getElementById("trend-header-comparison");
+                if (!headerComp) return;
+                const compInfo = window.MOCK.getCompareRange(startDate, endDate, periodType);
+                const compData = window.MOCK.getRange(compInfo.start, compInfo.end);
+
+                // Current period aggregated data
+                const currentAgg = window.MOCK.getRange(startDate, endDate);
+
+                // Update label text
+                const labelSpan = headerComp.querySelector(".oui-index-cell-subIndex-text");
+                if (labelSpan) labelSpan.textContent = compInfo.label;
+
+                // Calculate percentage change for selected metric field
+                const currentVal = currentAgg[metricField] || 0;
+                const prevVal = compData[metricField] || 0;
+
+                let pct = 0;
+                if (prevVal === 0) {
+                    pct = currentVal > 0 ? 100 : 0;
+                } else {
+                    pct = ((currentVal - prevVal) / prevVal) * 100;
+                }
+
+                // Special case: realtime defaults to +1%
+                if (periodType === 'realtime') {
+                    pct = 1.0;
+                }
+
+                const absPct = Math.abs(pct).toFixed(2);
+                const valueSpan = headerComp.querySelector(".oui-index-cell-subIndex-value .oui-num");
+                const iconSpan = headerComp.querySelector(".oui-index-cell-ratioTrendIcon i");
+                if (valueSpan) valueSpan.textContent = `${absPct}%`;
+                if (iconSpan) {
+                    iconSpan.className = 'anticon ';
+                    if (pct > 0) {
+                        iconSpan.className += 'anticon-trend-up oui-canary-icon oui-canary-icon-trend-up oui-index-cell-trend-up';
+                    } else if (pct < 0) {
+                        iconSpan.className += 'anticon-trend-down oui-canary-icon oui-canary-icon-trend-down oui-index-cell-trend-down';
+                    } else {
+                        iconSpan.className += 'anticon-caret-certain oui-canary-icon oui-canary-icon-caret-certain oui-index-cell-caret-certain';
+                    }
+                }
+            };
+
+            // ── Selected chart metric field ──
+            let selectedChartField = "payAmt"; // default to 支付金额
+
+            // ── Current date range and period type (updated by updateUI) ──
+            let currentStartDate = "";
+            let currentEndDate = "";
+            let currentPeriodType = "30days";
 
             let viewYear = CUR_YEAR, viewMonth = CUR_MONTH;
             let currentPopupType = ""; // day, week, month
@@ -3551,7 +3928,8 @@
                 }
                 renderPopup(type, (s, e) => {
                     const keepPopupOpen = type === "week" || type === "month";
-                    updateUI(s, e, { keepPopupOpen });
+                    const periodType = type === "day" ? "day" : type === "week" ? "week" : "month";
+                    updateUI(s, e, { keepPopupOpen, periodType });
                     if (activePopupButton) activePopupButton.classList.add("ant-btn-primary");
                     if (keepPopupOpen) {
                         renderPopup(type, actPickFn);
@@ -3569,14 +3947,18 @@
                 closePopup();
                 activePopupButton = null;
                 if (text === "日") {
-                    updateUI(TODAY);
+                    updateUI(TODAY, TODAY, { periodType: 'day' });
                 } else if (text === "周") {
                     const [weekStart, weekEnd] = getWeekRange(TODAY);
                     selectedWeekStart = weekStart;
                     selectedWeekEnd = weekEnd;
-                    updateUI(weekStart, weekEnd);
+                    updateUI(weekStart, weekEnd, { periodType: 'week' });
                 } else if (text === "月") {
-                    updateUI(`${TODAY.slice(0, 7)}-01`, TODAY);
+                    // Previous full month
+                    const prevMonth = CUR_MONTH === 1 ? 12 : CUR_MONTH - 1;
+                    const prevYear = CUR_MONTH === 1 ? CUR_YEAR - 1 : CUR_YEAR;
+                    const daysInPrev = daysInMonth(prevYear, prevMonth);
+                    updateUI(`${prevYear}-${pad2(prevMonth)}-01`, `${prevYear}-${pad2(prevMonth)}-${pad2(daysInPrev)}`, { periodType: 'month' });
                 }
                 buttons.forEach(b => b.classList.remove("ant-btn-primary"));
                 btn.classList.add("ant-btn-primary");
@@ -3601,9 +3983,15 @@
                     e.stopPropagation();
                     if (text === "日" || text === "周" || text === "月") return applyPresetRange(btn, text);
                     anchor.classList.remove("open");
-                    if (text === "实时" || text === "日") updateUI(TODAY);
-                    else if (text === "7天") updateUI(fmtDate(TODAY, -6), TODAY);
-                    else if (text === "30天") updateUI(fmtDate(TODAY, -29), TODAY);
+                    if (text === "实时") {
+                        updateUI(TODAY, TODAY, { periodType: 'realtime' });
+                    } else if (text === "日") {
+                        updateUI(TODAY, TODAY, { periodType: 'day' });
+                    } else if (text === "7天") {
+                        updateUI(fmtDate(TODAY, -6), TODAY, { periodType: '7days' });
+                    } else if (text === "30天") {
+                        updateUI(fmtDate(TODAY, -29), TODAY, { periodType: '30days' });
+                    }
                     btn.classList.add("ant-btn-primary");
                     activePopupButton = null;
                 });
@@ -3616,8 +4004,69 @@
                 if (!anchor.contains(e.target) && ![...buttons].some(b => b.contains(e.target))) closePopup();
             });
 
+            // ── Metric card click handlers ──
+            document.querySelectorAll('.multiple-line-selectable[data-chart-field]').forEach(card => {
+                card.addEventListener('click', () => {
+                    console.log('Metric card clicked:', card.getAttribute('data-chart-field'));
+                    // Remove active class from all cards
+                    document.querySelectorAll('.multiple-line-selectable').forEach(c => c.classList.remove('active'));
+                    // Add active class to clicked card
+                    card.classList.add('active');
+                    // Update selected metric field
+                    selectedChartField = card.getAttribute('data-chart-field');
+                    console.log(`selectedChartField updated to: ${selectedChartField}`);
+                    console.log(`Current state: start=${currentStartDate}, end=${currentEndDate}, periodType=${currentPeriodType}`);
+
+                    // Update legend text
+                    const legendText = card.querySelector('.oui-index-cell-indexName');
+                    if (legendText) {
+                        const metricName = legendText.textContent.trim();
+                        const legendEl = document.querySelector('.oui-pro-chart-component-legend-content-text');
+                        if (legendEl) legendEl.textContent = metricName;
+                    }
+
+                    // Re-render the trend chart with the new metric
+                    if (currentStartDate && currentEndDate) {
+                        updateTrendChart(currentStartDate, currentEndDate, currentPeriodType, selectedChartField);
+
+                        // Update header comparison card
+                        const headerComp = document.getElementById("trend-header-comparison");
+                        if (headerComp) {
+                            const compInfo = window.MOCK.getCompareRange(currentStartDate, currentEndDate, currentPeriodType);
+                            const compData = window.MOCK.getRange(compInfo.start, compInfo.end);
+                            const currentAgg = window.MOCK.getRange(currentStartDate, currentEndDate);
+                            const labelSpan = headerComp.querySelector(".oui-index-cell-subIndex-text");
+                            if (labelSpan) labelSpan.textContent = compInfo.label;
+                            const currentVal = currentAgg[selectedChartField] || 0;
+                            const prevVal = compData[selectedChartField] || 0;
+                            let pct = 0;
+                            if (prevVal === 0) {
+                                pct = currentVal > 0 ? 100 : 0;
+                            } else {
+                                pct = ((currentVal - prevVal) / prevVal) * 100;
+                            }
+                            if (currentPeriodType === 'realtime') pct = 1.0;
+                            const absPct = Math.abs(pct).toFixed(2);
+                            const valueSpan = headerComp.querySelector(".oui-index-cell-subIndex-value .oui-num");
+                            const iconSpan = headerComp.querySelector(".oui-index-cell-ratioTrendIcon i");
+                            if (valueSpan) valueSpan.textContent = `${absPct}%`;
+                            if (iconSpan) {
+                                iconSpan.className = 'anticon ';
+                                if (pct > 0) {
+                                    iconSpan.className += 'anticon-trend-up oui-canary-icon oui-canary-icon-trend-up oui-index-cell-trend-up';
+                                } else if (pct < 0) {
+                                    iconSpan.className += 'anticon-trend-down oui-canary-icon oui-canary-icon-trend-down oui-index-cell-trend-down';
+                                } else {
+                                    iconSpan.className += 'anticon-caret-certain oui-canary-icon oui-canary-icon-caret-certain oui-index-cell-caret-certain';
+                                }
+                            }
+                        }
+                    }
+                });
+            });
+
             initStickyHeader();
-            updateUI(fmtDate(TODAY, -29), TODAY);
+            updateUI(fmtDate(TODAY, -29), TODAY, { periodType: '30days' });
             if (buttons[2]) buttons[2].classList.add("ant-btn-primary");
         })();
     </script>
