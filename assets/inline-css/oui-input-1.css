@@ -1,0 +1,71 @@
+/** oui-input */
+        .oui-canary-input:hover,
+        .ant-input:hover {
+            border-color: #4987f2 !important;
+        }
+
+        .oui-canary-input:focus,
+        .ant-input:focus {
+            border-color: #1145bf !important;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }
+
+        .ant-input-affix-wrapper:hover .ant-input:not(.ant-input-disabled) {
+            border-color: #4987f2 !important;
+        }
+
+        .ant-input-search .ant-btn:hover,
+        .ant-input-search .ant-btn-dashed:hover {
+            color: #4987f2;
+            background-color: #ffffff;
+            border-color: #4987f2;
+        }
+
+        .ant-input-search .ant-btn:focus,
+        .ant-input-search .ant-btn-dashed:focus {
+            color: #1145bf;
+            background-color: #ffffff;
+            border-color: #1145bf;
+        }
+
+        .ant-input-search .ant-btn-primary:hover {
+            color: #ffffff;
+            background-color: #4987f2;
+            border-color: #4987f2;
+        }
+
+        .ant-input-search .ant-btn-primary:focus {
+            color: #ffffff;
+            background-color: #1145bf;
+            border-color: #1145bf;
+        }
+
+        .ant-input-search .ant-btn-danger:hover {
+            color: #ffffff;
+            background-color: #F46E65;
+            border-color: #F46E65;
+        }
+
+        .ant-input-search .ant-btn-danger:focus {
+            color: #ffffff;
+            background-color: #D73435;
+            border-color: #D73435;
+        }
+
+        .ant-input-search .ant-btn[disabled]:hover,
+        .ant-input-search .ant-btn[disabled]:focus {
+            color: #cecece;
+            background-color: #F0F0F0;
+            border-color: #e6e6e6;
+        }
+
+        .ant-input-search:hover .ant-input:not(.ant-input-disabled) {
+            border-color: #4987f2 !important;
+        }
+
+        .ant-input-search:focus .ant-input:not(.ant-input-disabled) {
+            border-color: #1145bf !important;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }

@@ -266,24 +266,24 @@
               ((t += n.offsetTop), (n = n.offsetParent));
             return t;
           }
-          function d(e, t) {
-            var n = {
-                code: 13,
-                msg: (t + "").substr(0, 1e3) + ";",
-                pid: "sufeiPunish",
-                page: location.href.split(/[#?]/)[0],
-                query: location.search.substr(1),
-                hash: location.hash,
-                referrer: document.referrer,
-                title: document.title,
-                ua: navigator.userAgent,
-                c1: e.token,
-                c2: e.appkey,
-              },
-              o = [];
-            for (var i in n) o.push(i + "=" + encodeURIComponent(n[i]));
-            new Image().src = "//gm.mmstat.com/fsp.1.1?" + o.join("&");
-          }
+          // function d(e, t) {
+          //   var n = {
+          //       code: 13,
+          //       msg: (t + "").substr(0, 1e3) + ";",
+          //       pid: "sufeiPunish",
+          //       page: location.href.split(/[#?]/)[0],
+          //       query: location.search.substr(1),
+          //       hash: location.hash,
+          //       referrer: document.referrer,
+          //       title: document.title,
+          //       ua: navigator.userAgent,
+          //       c1: e.token,
+          //       c2: e.appkey,
+          //     },
+          //     o = [];
+          //   for (var i in n) o.push(i + "=" + encodeURIComponent(n[i]));
+          //   new Image().src = "//gm.mmstat.com/fsp.1.1?" + o.join("&");
+          // }
           var u = window,
             p = document,
             _ = n(1),

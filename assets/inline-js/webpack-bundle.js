@@ -827,11 +827,11 @@
               (o.uid = encodeURIComponent(c.getCookie("cna"))),
               (o = r.assign(n, o)));
             var u = r.obj2param(o);
-            c.tracker = c.send(
-              s,
-              { cache: r.makeCacheNum(), gokey: u, logtype: "2" },
-              "POST",
-            );
+            // c.tracker = c.send(
+            //   s,
+            //   { cache: r.makeCacheNum(), gokey: u, logtype: "2" },
+            //   "POST",
+            // );
           }
         } catch (o) {
           r.logger({ msg: "tracker.run() exec error: " + o });
@@ -2181,7 +2181,7 @@
   function (t, e, n) {
     "use strict";
     var r = window,
-      o = "ws.mmstat.com",
+      //o = "ws.mmstat.com",
       a = n(22),
       s = n(23),
       i = n(20);
@@ -2257,16 +2257,16 @@
             e.publish("APLUS_WS_EXCEPTION"));
         }
       },
-      readyInitWebSocket: function () {
-        var t = this;
-        i.pushIntoGoldlogQueue("goldlog.aplus_pubsub.subscribe", [
-          "aplusInitContext",
-          function () {
-            var e = t.getWsHandler();
-            (!e || (e && e.readyState > 1)) && t.initWebSocket(o);
-          },
-        ]);
-      },
+      // readyInitWebSocket: function () {
+      //   var t = this;
+      //   i.pushIntoGoldlogQueue("goldlog.aplus_pubsub.subscribe", [
+      //     "aplusInitContext",
+      //     function () {
+      //       var e = t.getWsHandler();
+      //       (!e || (e && e.readyState > 1)) && t.initWebSocket(o);
+      //     },
+      //   ]);
+      // },
       start: function () {
         var t = this.getWsHandler();
         (!t || (t && t.readyState > 1)) &&
@@ -5507,20 +5507,20 @@
   },
   function (t, e, n) {
     "use strict";
-    function o() {
-      var t = i.getGoldlogVal("_$") || {},
-        e = "//gm.mmstat.com/";
-      return (
-        t.is_terminal && (e = "//wgo.mmstat.com/"),
-        {
-          where_to_hjlj: {
-            url: e,
-            ac_atpanel: "//ac.mmstat.com/",
-            tblogUrl: "//log.mmstat.com/",
-          },
-        }
-      );
-    }
+    // function o() {
+    //   var t = i.getGoldlogVal("_$") || {},
+    //     e = "//gm.mmstat.com/";
+    //   return (
+    //     t.is_terminal && (e = "//wgo.mmstat.com/"),
+    //     {
+    //       where_to_hjlj: {
+    //         url: e,
+    //         ac_atpanel: "//ac.mmstat.com/",
+    //         tblogUrl: "//log.mmstat.com/",
+    //       },
+    //     }
+    //   );
+    // }
     function a() {
       return r.assign(new s(), new o());
     }
@@ -5531,30 +5531,30 @@
   },
   function (t, e, n) {
     "use strict";
-    function o() {
-      return {
-        compose: {},
-        basic_params: { cna: a.getCookie("cna") },
-        where_to_hjlj: {
-          url: "//gm.mmstat.com/",
-          ac_atpanel: "//ac.mmstat.com/",
-          tblogUrl: "//log.mmstat.com/",
-        },
-        userdata: {},
-        what_to_hjlj: { logdata: {} },
-        what_to_pvhash: { hash: [] },
-        what_to_hjlj_exinfo: {
-          EXPARAMS_FLAG: "EXPARAMS",
-          exinfo: [],
-          exparams_key_names: ["uidaplus", "pc_i", "pu_i"],
-        },
-        what_to_hjlj_ut: { logdataToUT: {} },
-        what_to_hjlj_ut2: { isSuccess: !1, logdataToUT: {} },
-        where_to_sendlog_ut: { aplusToUT: {}, toUTName: "toUT" },
-        network: { connType: "UNKNOWN" },
-        is_single: !1,
-      };
-    }
+    // function o() {
+    //   return {
+    //     compose: {},
+    //     basic_params: { cna: a.getCookie("cna") },
+    //     where_to_hjlj: {
+    //       url: "//gm.mmstat.com/",
+    //       ac_atpanel: "//ac.mmstat.com/",
+    //       tblogUrl: "//log.mmstat.com/",
+    //     },
+    //     userdata: {},
+    //     what_to_hjlj: { logdata: {} },
+    //     what_to_pvhash: { hash: [] },
+    //     what_to_hjlj_exinfo: {
+    //       EXPARAMS_FLAG: "EXPARAMS",
+    //       exinfo: [],
+    //       exparams_key_names: ["uidaplus", "pc_i", "pu_i"],
+    //     },
+    //     what_to_hjlj_ut: { logdataToUT: {} },
+    //     what_to_hjlj_ut2: { isSuccess: !1, logdataToUT: {} },
+    //     where_to_sendlog_ut: { aplusToUT: {}, toUTName: "toUT" },
+    //     network: { connType: "UNKNOWN" },
+    //     is_single: !1,
+    //   };
+    // }
     var a = n(11);
     t.exports = o;
   },

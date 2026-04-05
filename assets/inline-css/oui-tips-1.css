@@ -1,0 +1,64 @@
+/** oui-tips */
+        @-webkit-keyframes highlight {
+            0% {
+                opacity: .6;
+                -webkit-transform: scale(0.3);
+                transform: scale(0.3);
+            }
+
+            100% {
+                opacity: .05;
+                -webkit-transform: scale(3.8);
+                transform: scale(3.8);
+            }
+        }
+
+        @keyframes highlight {
+            0% {
+                opacity: .6;
+                -webkit-transform: scale(0.3);
+                transform: scale(0.3);
+            }
+
+            100% {
+                opacity: .05;
+                -webkit-transform: scale(3.8);
+                transform: scale(3.8);
+            }
+        }
+
+        .oui-pro-tips {
+            position: absolute;
+            z-index: 1;
+        }
+
+        .oui-pro-tips-highlightPoint {
+            cursor: pointer;
+        }
+
+        .oui-pro-tips-highlightPoint .highlightPointCenter {
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-radius: 100px;
+            -webkit-box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .oui-pro-tips-highlightPoint .highlightPointBackground {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 100px;
+            opacity: 0;
+            -webkit-animation-name: highlight;
+            animation-name: highlight;
+            -webkit-animation-duration: 1.2s;
+            animation-duration: 1.2s;
+            -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+        }

@@ -1,0 +1,423 @@
+/** oui-dt-date-picker */
+        .oui-dt-date-picker-menu {
+            overflow: hidden;
+        }
+
+        .oui-dt-date-picker-menu>ul,
+        .oui-dt-date-picker-menu .calendarWrapper {
+            padding-bottom: 2000px;
+            margin-bottom: -2000px;
+        }
+
+        .oui-dt-date-picker-menu>ul {
+            background: #f5f5f5;
+        }
+
+        .oui-dt-date-picker-menu .calendarWrapper {
+            background: #fff;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content),
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content),
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content),
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) {
+            border: none;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+            position: static;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table {
+            border-bottom: none;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column {
+            background-color: #fff;
+            color: #999;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column th,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column th,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column th,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-day-column th {
+            font-weight: normal;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .next-month {
+            visibility: hidden;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element {
+            color: #ccc;
+            background-color: #fff;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element:hover,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-date-column .disabled-element:hover,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element:hover,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month-column .disabled-element:hover,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element:hover,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-year-column .disabled-element:hover {
+            background-color: #fff;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month .oui-dt-calendar-month-column td,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month .oui-dt-calendar-month-column td,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month .oui-dt-calendar-month-column td,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global :global(.oui-dt-calendar-content) .oui-dt-calendar-table .oui-dt-calendar-month .oui-dt-calendar-month-column td {
+            height: 45px;
+            line-height: 45px;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .week:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .week:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .week:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .week:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .week:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .week:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .week:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .week:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeWeek:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeWeek:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeWeek:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeWeek:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeWeek:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeWeek:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeWeek:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeWeek:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeWeekLeft:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeWeekLeft:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeWeekLeft:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeWeekLeft:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeWeekLeft:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeWeekLeft:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeWeekLeft:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeWeekLeft:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeWeekRight:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeWeekRight:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeWeekRight:global(.oui-dt-calendar-content) .previous-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeWeekRight:global(.oui-dt-calendar-content) .previous-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeWeekRight:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeWeekRight:global(.oui-dt-calendar-content) .next-month,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeWeekRight:global(.oui-dt-calendar-content) .next-month,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeWeekRight:global(.oui-dt-calendar-content) .next-month {
+            visibility: visible !important;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .month:global(.oui-dt-calendar-content) .range-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .month:global(.oui-dt-calendar-content) .range-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .month:global(.oui-dt-calendar-content) .range-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .month:global(.oui-dt-calendar-content) .range-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeMonthLeft:global(.oui-dt-calendar-content) .range-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeMonthLeft:global(.oui-dt-calendar-content) .range-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeMonthLeft:global(.oui-dt-calendar-content) .range-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeMonthLeft:global(.oui-dt-calendar-content) .range-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeMonthRight:global(.oui-dt-calendar-content) .range-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeMonthRight:global(.oui-dt-calendar-content) .range-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeMonthRight:global(.oui-dt-calendar-content) .range-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeMonthRight:global(.oui-dt-calendar-content) .range-element {
+            background: #bde0f7;
+        }
+
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .month:global(.oui-dt-calendar-content) .focused-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .month:global(.oui-dt-calendar-content) .focused-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .month:global(.oui-dt-calendar-content) .focused-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .month:global(.oui-dt-calendar-content) .focused-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeMonthLeft:global(.oui-dt-calendar-content) .focused-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeMonthLeft:global(.oui-dt-calendar-content) .focused-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeMonthLeft:global(.oui-dt-calendar-content) .focused-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeMonthLeft:global(.oui-dt-calendar-content) .focused-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper .rangeMonthRight:global(.oui-dt-calendar-content) .focused-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper :global .rangeMonthRight:global(.oui-dt-calendar-content) .focused-element,
+        :global .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper .rangeMonthRight:global(.oui-dt-calendar-content) .focused-element,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper :global .rangeMonthRight:global(.oui-dt-calendar-content) .focused-element {
+            background: #2062e6;
+        }
+
+        .oui-dt-date-picker {
+            display: inline-block;
+            position: relative;
+            padding: 0 !important;
+        }
+
+        .oui-dt-date-picker .pageRealTime {
+            padding-right: 10px;
+        }
+
+        .oui-dt-date-picker .main {
+            padding: 0 10px;
+            cursor: pointer;
+            display: inline-block;
+            min-width: 100px;
+        }
+
+        .oui-dt-date-picker .main:hover {
+            background-color: rgba(0, 0, 0, 0.06);
+        }
+
+        .oui-dt-date-picker .main:active {
+            background-color: rgba(0, 0, 0, 0.1);
+        }
+
+        .oui-dt-date-picker .main .mainText {
+            display: inline-block;
+            text-align: right;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu {
+            width: 342px;
+            position: absolute;
+            border: 1px solid #cccccc;
+            display: none;
+            background-color: white;
+            z-index: 1050;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul {
+            float: left;
+            width: 340px;
+            list-style: none;
+            text-align: left;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li {
+            line-height: 40px;
+            background: #f5f5f5;
+            padding: 0 14px;
+            position: relative;
+            border-bottom: 1px solid #e6e6e6;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li:hover,
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li.activeItem {
+            cursor: pointer;
+            background: #ffffff;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li:hover:before,
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li.activeItem:before {
+            content: '';
+            background: #2062e6;
+            position: absolute;
+            left: -1px;
+            width: 3px;
+            height: 40px;
+            display: block;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li .rangeText {
+            color: #666666;
+            font-weight: bold;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li .dateText {
+            display: none;
+            float: right;
+            color: #666666;
+            margin-right: 38px;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li.activeItem .dateText {
+            display: block;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu>ul>li :global(.icon-angle-disabled-right) {
+            float: right;
+            margin-top: 15px;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper {
+            width: 232px;
+            float: left;
+            background-color: #fff;
+            display: none;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper:before,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper:after,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper:before,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu .calendarWrapper:after,
+        .oui-dt-date-picker .oui-dt-date-picker-menu .rangeWrapper:after {
+            clear: both;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu-fl>ul>li {
+            padding: 0px 4px;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu-position-right {
+            right: 0;
+        }
+
+        .oui-dt-date-picker .oui-dt-date-picker-menu-position-left {
+            left: 0;
+        }
+
+        .oui-dt-date-picker .rangeWrapper {
+            width: 462px !important;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeLeft,
+        .oui-dt-date-picker .rangeWrapper .rangeRight {
+            float: left;
+            width: 229px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeLeft {
+            margin-right: 4px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper :global .oui-dt-calendar .oui-dt-calendar-table {
+            border: none;
+        }
+
+        .oui-dt-date-picker .rangeWrapper :global .btn-group-switch .oui-switch-menu .oui-switch-item {
+            min-width: 30px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate {
+            position: absolute;
+            bottom: 6px;
+            left: 114px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate:before,
+        .oui-dt-date-picker .rangeWrapper .rangeOperate:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate:after {
+            clear: both;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate .rangeOpTitle {
+            float: left;
+            color: #999;
+            line-height: 27px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate .rangeSwitch {
+            float: left;
+            margin-right: 20px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate .rangeValueInput {
+            float: left;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate .rangeValueInput>input {
+            line-height: 27px;
+            height: 27px;
+            width: 90px;
+            padding: 0 6px;
+            border: 1px #e5e5e5 solid;
+            border-radius: 2px;
+            margin: 0 4px;
+        }
+
+        .oui-dt-date-picker .rangeWrapper .rangeOperate .rangeConfirmBtn {
+            padding: 4px;
+            color: #2062e6;
+        }
+
+        .oui-dt-date-picker-open .oui-dt-date-picker-menu {
+            display: block;
+            overflow: hidden;
+        }
+
+        .oui-dt-date-picker-show .dateText {
+            display: none !important;
+        }
+
+        .oui-dt-date-picker-show .calendarWrapper,
+        .oui-dt-date-picker-show .rangeWrapper {
+            display: block !important;
+        }
+
+        .oui-dt-date-picker-show .oui-dt-date-picker-menu>ul {
+            width: 108px !important;
+        }
+
+        .oui-dt-date-picker-range .oui-dt-date-picker-menu {
+            left: 0;
+        }
+
+        .oui-dt-date-picker-range .oui-dt-date-picker-menu .oui-dt-calendar-pannel {
+            height: 41px;
+            line-height: 41px;
+        }
+
+        .oui-dt-date-picker-range .oui-dt-date-picker-menu .rangeWrapper {
+            height: 300px;
+        }
+
+        .oui-dt-date-picker-rangeView .oui-dt-date-picker-menu {
+            width: 572px;
+        }
+
+        .oui-dt-date-picker-triangle {
+            -webkit-transition: -webkit-transform .2s;
+            transition: -webkit-transform .2s;
+            transition: transform .2s;
+            transition: transform .2s, -webkit-transform .2s;
+            color: #B4C8D8;
+        }
+
+        .oui-dt-date-picker-triangle.open {
+            -webkit-transform: rotate(-180deg);
+            transform: rotate(-180deg);
+        }

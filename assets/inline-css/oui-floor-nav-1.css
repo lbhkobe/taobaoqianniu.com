@@ -1,0 +1,168 @@
+/** oui-floor-nav */
+        @-webkit-keyframes feedbackfadeinout {
+            50% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes feedbackfadeinout {
+            50% {
+                opacity: 1;
+            }
+        }
+
+        .oui-floor-nav {
+            position: fixed;
+            top: 33%;
+            z-index: 999;
+            right: 50%;
+            width: 42px;
+        }
+
+        .oui-floor-nav-goBack {
+            width: 42px;
+            height: 42px;
+            background-color: #fff;
+            border: 1px solid #e1e1e1;
+            text-align: center;
+            margin-bottom: 10px;
+            padding: 0px 3px;
+            font-size: 12px;
+        }
+
+        .oui-floor-nav ul li {
+            border: 1px solid #E1E1E1;
+            border-top: none;
+        }
+
+        .oui-floor-nav ul li:first-child {
+            border-top: 1px solid #E1E1E1;
+            border-bottom: 1px solid #E1E1E1;
+        }
+
+        .oui-floor-nav-floor0 {
+            margin-top: 10px;
+            border-top: 1px solid #E1E1E1;
+        }
+
+        .oui-floor-nav-feedback {
+            position: relative;
+            width: 42px;
+            height: 42px;
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+        }
+
+        .oui-floor-nav-feedback .flip {
+            position: relative;
+            -webkit-transition: 0.6s;
+            transition: 0.6s;
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+        }
+
+        .oui-floor-nav-feedback .feedbackTxt {
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            text-align: center;
+            background: #fff;
+            color: #666;
+            font-size: 12px;
+            cursor: pointer;
+            z-index: 100;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+        }
+
+        .oui-floor-nav-feedback .feedbackLink {
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            background: #2062E6;
+            color: #fff;
+            font-size: 14px;
+            cursor: pointer;
+            -webkit-transform: rotateY(-180deg);
+            transform: rotateY(-180deg);
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+        }
+
+        .oui-floor-nav-feedback .feedbackNum0 {
+            display: none;
+        }
+
+        .oui-floor-nav-feedback .feedbackNum1,
+        .oui-floor-nav-feedback .feedbackNum2 {
+            position: absolute;
+            display: inline-block;
+            right: -8px;
+            top: -8px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #F3D024;
+            line-height: 16px;
+            text-align: center;
+        }
+
+        .oui-floor-nav-feedback .feedbackNum1 .num,
+        .oui-floor-nav-feedback .feedbackNum2 .num {
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .oui-floor-nav-feedback .feedbackNum2 {
+            right: -12px;
+            top: -8px;
+            width: 22px;
+            height: 16px;
+            border-radius: 15px;
+        }
+
+        .oui-floor-nav-feedback:hover .flip {
+            -webkit-transform: rotateY(180deg);
+            transform: rotateY(180deg);
+        }
+
+        .oui-floor-nav-item {
+            width: 40px;
+            height: 40px;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            background: #fff;
+            color: #666;
+            font-size: 12px;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 3px;
+        }
+
+        .oui-floor-nav-item:hover,
+        .oui-floor-nav-item:focus {
+            color: #2062e6;
+        }
+
+        .oui-floor-nav-item:active,
+        .oui-floor-nav-item.item-active {
+            background: #2062e6;
+            color: #fff;
+        }

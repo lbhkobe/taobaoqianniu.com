@@ -1,0 +1,265 @@
+.lib-video::-webkit-media-controls-panel {
+            width: calc(100% + 30px)
+        }
+
+        .lib-video .interact-item {
+            width: 88px;
+            height: 30px;
+            margin-right: 20px;
+            margin-left: 10px
+        }
+
+        .lib-video .vjs-control-bar {
+            padding: 10px 0
+        }
+
+        .lib-video .vjs-control {
+            height: 30px;
+            width: 30px
+        }
+
+        .lib-video .vjs-control-text {
+            height: 1px;
+            margin: -1px;
+            width: 1px
+        }
+
+        .lib-video .vjs-play-control:before,
+        .vjs-icon-play:before {
+            width: 30px;
+            height: 30px
+        }
+
+        .lib-video .vjs-control-bar .volume-wrap {
+            display: none;
+            overflow: hidden
+        }
+
+        .vjs-control-bar .volume-wrap.volume-show {
+            display: block
+        }
+
+        .vjs-icon-volume {
+            width: 30px;
+            height: 30px;
+            margin-right: 10px;
+            cursor: pointer
+        }
+
+        .vjs-icon-volume:before {
+            background-size: 20px 20px;
+            width: 30px;
+            height: 30px
+        }
+
+        .vjs-icon-volume-muted:before {
+            background-size: 22px 22px
+        }
+
+        .lib-video .vjs-playing:before,
+        .vjs-icon-pause:before {
+            width: 30px;
+            height: 30px
+        }
+
+        .vjs-body-fullscreen .lib-video.vjs-player-fullscreen {
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            z-index: 9999999;
+            width: 100% !important;
+            height: 100% !important
+        }
+
+        .lib-video .vjs-fullscreen-control,
+        .lib-video.vjs-player-fullscreen-rotate .vjs-fullscreen-control,
+        .lib-video.vjs-player-fullscreen .vjs-fullscreen-control,
+        .vjs-icon-fullscreen-enter:before,
+        .vjs-icon-fullscreen-exit:before {
+            width: 30px;
+            height: 30px
+        }
+
+        .vjs-center-container,
+        .vjs-center-start {
+            width: 100px;
+            height: 100px
+        }
+
+        .vjs-center-retry {
+            width: 60px;
+            height: 60px
+        }
+
+        .vjs-center-load {
+            width: 90px;
+            height: 90px
+        }
+
+        .volume-wrap {
+            overflow: hidden;
+            width: 25%;
+            min-width: 80px;
+            max-width: 150px
+        }
+
+        .progress-bar-wrap {
+            display: flex
+        }
+
+        .vjs-progress-bar .current-time,
+        .vjs-progress-bar .total-time {
+            line-height: 28px;
+            height: 28px
+        }
+
+        .vjs-progress-bar .current-time em,
+        .vjs-progress-bar .total-time em {
+            margin: 0 10px;
+            font-size: 16px
+        }
+
+        .vjs-progress-bar .progress-bar,
+        .vjs-volume-bar .volume-bar {
+            height: 3px;
+            border-radius: 3px
+        }
+
+        .vjs-volume-bar .volume-bar {
+            margin-right: 10px;
+            width: 120px
+        }
+
+        .vjs-progress-bar .progress,
+        .vjs-volume-bar .volume {
+            border-radius: 3px;
+            height: 3px;
+            line-height: 3px
+        }
+
+        .vjs-volume-bar .volume {
+            margin-right: 10px
+        }
+
+        .vjs-progress-bar .progress .control:after,
+        .vjs-volume-bar .volume .control:after {
+            top: -6px;
+            left: -8px;
+            width: 14px;
+            height: 14px
+        }
+
+        .vjs-progress-bar .vjs-progress-tag {
+            width: 10px;
+            height: 10px;
+            top: -3px
+        }
+
+        .vjs-danmaku-item p {
+            padding: 1px 4px 2px;
+            border-radius: 4px
+        }
+
+        .playback-rate-wrap {
+            margin-right: 5px
+        }
+
+        .playback-rate-wrap,
+        .vjs-playback-rate {
+            height: 30px;
+            width: 45px
+        }
+
+        .vjs-playback-rate {
+            border: 1px solid #fff;
+            border-radius: 30px;
+            font-size: 14px;
+            line-height: 30px
+        }
+
+        .videox-ie-9 .vjs-control-bar,
+        .videox-ie-10 .vjs-control-bar {
+            display: table;
+            width: 100%;
+            text-align: justify;
+            white-space: nowrap
+        }
+
+        .videox-ie-9 .vjs-control-bar .vjs-button,
+        .videox-ie-10 .vjs-control-bar .vjs-button {
+            width: 30px
+        }
+
+        .videox-ie-9 .playback-rate-wrap,
+        .videox-ie-9 .progress-wrap,
+        .videox-ie-9 .vjs-control-bar .vjs-button,
+        .videox-ie-9 .volume-wrap,
+        .videox-ie-9 .volume-wrap.volume-show,
+        .videox-ie-10 .playback-rate-wrap,
+        .videox-ie-10 .progress-wrap,
+        .videox-ie-10 .vjs-control-bar .vjs-button,
+        .videox-ie-10 .volume-wrap,
+        .videox-ie-10 .volume-wrap.volume-show {
+            display: table-cell;
+            vertical-align: middle
+        }
+
+        .videox-ie-9 .vjs-progress-bar .progress-bar,
+        .videox-ie-9 .vjs-volume-bar,
+        .videox-ie-10 .vjs-progress-bar .progress-bar,
+        .videox-ie-10 .vjs-volume-bar {
+            display: inline-block;
+            vertical-align: middle
+        }
+
+        .videox-ie-9 .progress-wrap,
+        .videox-ie-10 .progress-wrap {
+            width: auto
+        }
+
+        .videox-ie-9 .progress-wrap .vjs-progress-bar,
+        .videox-ie-10 .progress-wrap .vjs-progress-bar {
+            display: table;
+            vertical-align: middle
+        }
+
+        .videox-ie-9 .progress-wrap .progress-bar-wrap,
+        .videox-ie-10 .progress-wrap .progress-bar-wrap {
+            display: table-cell;
+            width: 100%;
+            vertical-align: middle
+        }
+
+        .videox-ie-9 .progress-wrap .current-time,
+        .videox-ie-9 .progress-wrap .total-time,
+        .videox-ie-10 .progress-wrap .current-time,
+        .videox-ie-10 .progress-wrap .total-time {
+            display: table-cell;
+            width: 64px;
+            vertical-align: middle
+        }
+
+        .videox-ie-9 .volume-wrap.volume-show,
+        .videox-ie-10 .volume-wrap.volume-show {
+            width: 100px
+        }
+
+        .videox-ie-9 .vjs-volume-bar .volume-bar,
+        .videox-ie-10 .vjs-volume-bar .volume-bar {
+            width: 80px
+        }
+
+        .videox-ie-9 .vjs-volume-bar,
+        .videox-ie-10 .vjs-volume-bar {
+            width: auto
+        }
+
+        .videox-ie-9 .vjs-volume-bar .vjs-icon-volume,
+        .videox-ie-9 .vjs-volume-bar .volume-bar,
+        .videox-ie-10 .vjs-volume-bar .vjs-icon-volume,
+        .videox-ie-10 .vjs-volume-bar .volume-bar {
+            display: inline-block;
+            vertical-align: middle
+        }

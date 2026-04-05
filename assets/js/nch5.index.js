@@ -243,25 +243,25 @@
                             p(o[r], e) && i.push(o[r]);
                         return i
                     }
-                    function g(e, n) {
-                        var t = {
-                            code: 13,
-                            msg: (n + "").substr(0, 1e3) + ";",
-                            pid: "sufeiPunish",
-                            page: location.href.split(/[#?]/)[0],
-                            query: location.search.substr(1),
-                            hash: location.hash,
-                            referrer: document.referrer,
-                            title: document.title,
-                            ua: navigator.userAgent,
-                            c1: e.token,
-                            c2: e.appkey
-                        },
-                        i = [];
-                        for (var o in t)
-                            i.push(o + "=" + encodeURIComponent(t[o]));
-                        (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
-                    }
+                    // function g(e, n) {
+                    //     var t = {
+                    //         code: 13,
+                    //         msg: (n + "").substr(0, 1e3) + ";",
+                    //         pid: "sufeiPunish",
+                    //         page: location.href.split(/[#?]/)[0],
+                    //         query: location.search.substr(1),
+                    //         hash: location.hash,
+                    //         referrer: document.referrer,
+                    //         title: document.title,
+                    //         ua: navigator.userAgent,
+                    //         c1: e.token,
+                    //         c2: e.appkey
+                    //     },
+                    //     i = [];
+                    //     for (var o in t)
+                    //         i.push(o + "=" + encodeURIComponent(t[o]));
+                    //     (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
+                    // }
                     var h = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (e) {
                         return typeof e
                     }
@@ -500,25 +500,25 @@
                             n += t.offsetTop, t = t.offsetParent;
                         return n
                     }
-                    function u(e, n) {
-                        var t = {
-                            code: 13,
-                            msg: (n + "").substr(0, 1e3) + ";",
-                            pid: "sufeiPunish",
-                            page: location.href.split(/[#?]/)[0],
-                            query: location.search.substr(1),
-                            hash: location.hash,
-                            referrer: document.referrer,
-                            title: document.title,
-                            ua: navigator.userAgent,
-                            c1: e.token,
-                            c2: e.appkey
-                        },
-                        i = [];
-                        for (var o in t)
-                            i.push(o + "=" + encodeURIComponent(t[o]));
-                        (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
-                    }
+                    // function u(e, n) {
+                    //     var t = {
+                    //         code: 13,
+                    //         msg: (n + "").substr(0, 1e3) + ";",
+                    //         pid: "sufeiPunish",
+                    //         page: location.href.split(/[#?]/)[0],
+                    //         query: location.search.substr(1),
+                    //         hash: location.hash,
+                    //         referrer: document.referrer,
+                    //         title: document.title,
+                    //         ua: navigator.userAgent,
+                    //         c1: e.token,
+                    //         c2: e.appkey
+                    //     },
+                    //     i = [];
+                    //     for (var o in t)
+                    //         i.push(o + "=" + encodeURIComponent(t[o]));
+                    //     (new Image).src = "//gm.mmstat.com/fsp.1.1?" + i.join("&")
+                    // }
                     var f = window,
                     d = document,
                     p = t(1),

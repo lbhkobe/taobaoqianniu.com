@@ -1,2 +1,82 @@
-﻿/** oui-rate *//* stylelint-disable at-rule-empty-line-before,at-rule-name-space-after,at-rule-no-unknown *//* stylelint-disable no-duplicate-selectors *//* stylelint-disable declaration-bang-space-before,no-duplicate-selectors *//* stylelint-disable declaration-bang-space-before,no-duplicate-selectors,string-no-newline */.ant-rate {  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'SimHei', 'WenQuanYi Micro Hei', sans-serif;  font-size: 12px;  font-variant: tabular-nums;  line-height: 1.5;  color: #333333;  box-sizing: border-box;  line-height: unset;  margin: 0;  padding: 0;  list-style: none;  font-size: 20px;  display: inline-block;  color: #FFBF00;  outline: none;}.ant-rate-disabled .ant-rate-star {  cursor: default;}.ant-rate-disabled .ant-rate-star:hover {  transform: scale(1);}.ant-rate-star {  margin: 0;  padding: 0;  display: inline-block;  margin-right: 8px;  position: relative;  transition: all .3s;  color: inherit;  cursor: pointer;}.ant-rate-star:focus {  outline: 0;}.ant-rate-star-first,.ant-rate-star-second {  user-select: none;  transition: all .3s;  color: #e6e6e6;}.ant-rate-star:hover,.ant-rate-star:focus {  transform: scale(1.1);}.ant-rate-star-first {  position: absolute;  left: 0;  top: 0;  width: 50%;  height: 100%;  overflow: hidden;  opacity: 0;}.ant-rate-star-half .ant-rate-star-first,.ant-rate-star-half .ant-rate-star-second {  opacity: 1;}.ant-rate-star-half .ant-rate-star-first,.ant-rate-star-full .ant-rate-star-second {  color: inherit;}.ant-rate-text {  margin-left: 8px;  display: inline-block;  font-size: 12px;}
 /** oui-rate */
+        /* stylelint-disable at-rule-empty-line-before,at-rule-name-space-after,at-rule-no-unknown */
+        /* stylelint-disable no-duplicate-selectors */
+        /* stylelint-disable declaration-bang-space-before,no-duplicate-selectors */
+        /* stylelint-disable declaration-bang-space-before,no-duplicate-selectors,string-no-newline */
+        .ant-rate {
+            font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'SimHei', 'WenQuanYi Micro Hei', sans-serif;
+            font-size: 12px;
+            font-variant: tabular-nums;
+            line-height: 1.5;
+            color: #333333;
+            box-sizing: border-box;
+            line-height: unset;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            font-size: 20px;
+            display: inline-block;
+            color: #FFBF00;
+            outline: none;
+        }
+
+        .ant-rate-disabled .ant-rate-star {
+            cursor: default;
+        }
+
+        .ant-rate-disabled .ant-rate-star:hover {
+            transform: scale(1);
+        }
+
+        .ant-rate-star {
+            margin: 0;
+            padding: 0;
+            display: inline-block;
+            margin-right: 8px;
+            position: relative;
+            transition: all .3s;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .ant-rate-star:focus {
+            outline: 0;
+        }
+
+        .ant-rate-star-first,
+        .ant-rate-star-second {
+            user-select: none;
+            transition: all .3s;
+            color: #e6e6e6;
+        }
+
+        .ant-rate-star:hover,
+        .ant-rate-star:focus {
+            transform: scale(1.1);
+        }
+
+        .ant-rate-star-first {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            overflow: hidden;
+            opacity: 0;
+        }
+
+        .ant-rate-star-half .ant-rate-star-first,
+        .ant-rate-star-half .ant-rate-star-second {
+            opacity: 1;
+        }
+
+        .ant-rate-star-half .ant-rate-star-first,
+        .ant-rate-star-full .ant-rate-star-second {
+            color: inherit;
+        }
+
+        .ant-rate-text {
+            margin-left: 8px;
+            display: inline-block;
+            font-size: 12px;
+        }

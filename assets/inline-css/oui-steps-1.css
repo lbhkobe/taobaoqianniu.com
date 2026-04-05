@@ -1,0 +1,250 @@
+/** oui-steps */
+        .oui-steps-hexagon .ant-steps-small {
+            min-height: 28px;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-process .ant-steps-item-icon,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon {
+            margin-top: 7px;
+            line-height: unset;
+            border: none;
+            border-radius: unset;
+            -webkit-transition: 0s;
+            transition: 0s;
+            width: 24px;
+            height: 14px;
+            background-color: #2062e6;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-process .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-process .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon::after {
+            display: block;
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 0;
+            height: 0;
+            border: 7px dashed transparent;
+            border-left-width: 12px;
+            border-right-width: 12px;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-process .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon::before {
+            top: -7px;
+            border-bottom-color: #2062e6;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-process .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon::after {
+            top: 21px;
+            border-top-color: #2062e6;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon {
+            background-color: #00c49F;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon::before {
+            border-bottom-color: #00c49F;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon::after {
+            border-top-color: #00c49F;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon:hover {
+            background-color: #76D0A3;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon:hover:before {
+            border-bottom-color: #76D0A3;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-finish .ant-steps-item-icon:hover:after {
+            border-top-color: #76D0A3;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon {
+            background-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon::before {
+            border-bottom-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon .ant-steps-small .ant-steps-item-wait .ant-steps-item-icon::after {
+            border-top-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process,
+        .oui-steps-hexagon .ant-steps-item-finish,
+        .oui-steps-hexagon .ant-steps-item-wait {
+            min-height: 36px;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon,
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon,
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon {
+            margin-top: 9px;
+            line-height: unset;
+            border: none;
+            border-radius: unset;
+            -webkit-transition: 0s;
+            transition: 0s;
+            width: 32px;
+            height: 18px;
+            background-color: #2062e6;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon .ant-steps-icon,
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon .ant-steps-icon,
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon .ant-steps-icon {
+            color: #ffffff;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon::after {
+            display: block;
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 0;
+            height: 0;
+            border: 9px dashed transparent;
+            border-left-width: 16px;
+            border-right-width: 16px;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon::before {
+            top: -9px;
+            border-bottom-color: #2062e6;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon::after,
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon::after {
+            top: 27px;
+            border-top-color: #2062e6;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon:hover {
+            background-color: #4987f2;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon:hover:before {
+            border-bottom-color: #4987f2;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-process .ant-steps-item-icon:hover:after {
+            border-top-color: #4987f2;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon {
+            background-color: #00c49F;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon::before {
+            border-bottom-color: #00c49F;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon::after {
+            border-top-color: #00c49F;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon:hover {
+            background-color: #76D0A3;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon:hover:before {
+            border-bottom-color: #76D0A3;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-finish .ant-steps-item-icon:hover:after {
+            border-top-color: #76D0A3;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon {
+            background-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon::before {
+            border-bottom-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon .ant-steps-item-wait .ant-steps-item-icon::after {
+            border-top-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon-text-below {
+            padding: 0 20px;
+        }
+
+        .oui-steps-hexagon-text-below .ant-steps-horizontal .ant-steps-item .ant-steps-item-content {
+            display: block;
+            margin-top: 8px;
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        .oui-steps-hexagon-text-below .ant-steps-horizontal .ant-steps-item .ant-steps-item-content .ant-steps-item-title {
+            display: block;
+        }
+
+        .oui-steps-hexagon-text-below .ant-steps-horizontal .ant-steps-item .ant-steps-item-content .ant-steps-item-title:after {
+            height: 3px;
+            top: -18px;
+            width: calc(100% - 50px);
+            left: 48px;
+            background-color: #b4c8d8;
+        }
+
+        .oui-steps-hexagon-text-below .ant-steps-horizontal .ant-steps-item.ant-steps-item-process .ant-steps-item-title {
+            color: #2062e6;
+        }
+
+        .oui-steps-hexagon-text-below .ant-steps-horizontal .ant-steps-item.ant-steps-item-wait .ant-steps-item-title {
+            color: #333333;
+        }
+
+        .oui-steps-hexagon-text-below .ant-steps-horizontal.ant-steps-small .ant-steps-item .ant-steps-item-title:after {
+            top: -16px;
+            left: 42px;
+        }
+
+        .oui-steps-hexagon .ant-steps-dot .ant-steps-item-tail {
+            width: calc(100% - 100px);
+            margin-left: 110px;
+            top: 16px;
+        }
+
+        .oui-steps-hexagon .ant-steps-dot .ant-steps-item .ant-steps-item-icon {
+            margin-left: 56px;
+        }
+
+        .oui-steps-hexagon .ant-steps-dot .ant-steps-item .ant-steps-item-icon .ant-steps-icon-dot {
+            display: none;
+            border-radius: 0;
+        }
+
+        .oui-steps-hexagon .ant-steps-dot .ant-steps-item-icon::before,
+        .oui-steps-hexagon .ant-steps-dot .ant-steps-item-icon::after {
+            left: 56px;
+        }
+
+        .oui-steps-hexagon .ant-steps-dot.ant-steps-label-vertical .ant-steps-item-content {
+            margin-top: 16px;
+        }

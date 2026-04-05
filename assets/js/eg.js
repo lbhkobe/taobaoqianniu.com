@@ -1,0 +1,1 @@
+window.goldlog=(window.goldlog||{});goldlog.Etag="tZ1YIpyHHRsCAd9O4GvW0rEM";goldlog.stag=2;

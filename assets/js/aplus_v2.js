@@ -191,60 +191,60 @@ var loadAplusJsAFunc = (function () {
             e.callback.call(this, { from: "oldCode" }));
       });
     }
-    function b(e, n, a) {
-      var o = window,
-        r = o.XDomainRequest,
-        i = o.XMLHttpRequest && "withCredentials" in new o.XMLHttpRequest(),
-        l = n.after;
-      if (!n.isDebug && c() && (i || r)) {
-        var g = (function (t) {
-            var e;
-            try {
-              var n = u(t.LS_KEY_CLUSTER);
-              if (n) {
-                var a = JSON.parse(n);
-                e = u(a[0]);
-              }
-            } catch (t) {}
-            return e;
-          })(n),
-          p = n.LS_KEY + t.hash(e),
-          f = u(p);
-        f
-          ? (m(p, n.LS_KEY_CLUSTER, n.LS_PREFIX),
-            d(n, f),
-            t.isFunction(l) && l.call(this, { from: "local" }))
-          : t.requestJS(
-              e,
-              navigator.userAgent,
-              function (o) {
-                !(function (e, n) {
-                  var a,
-                    o = "cors",
-                    r = n.code,
-                    i = n.key,
-                    u = r ? r.split("\n").length : 0;
-                  (u >= n.size &&
-                    (d(e, r),
-                    h(i, e.LS_KEY_CLUSTER, e.LS_PREFIX),
-                    s(e.LS_KEY_CLUSTER, JSON.stringify([i])),
-                    s(i, r),
-                    (a = !0)),
-                    u < n.size &&
-                      n.oldCode &&
-                      ((o = "oldCode"), d(e, n.oldCode), (a = !0)),
-                    a || _(e, n),
-                    m(i, e.LS_KEY_CLUSTER, e.LS_PREFIX),
-                    t.isFunction(e.callback) &&
-                      e.callback.call(this, { from: o }));
-                })(n, { key: p, code: o, oldCode: g, size: a, url: e });
-              },
-              function () {
-                _(n, { url: e, oldCode: g });
-              },
-            );
-      } else t.addScript(e, l);
-    }
+    // function b(e, n, a) {
+    //   var o = window,
+    //     r = o.XDomainRequest,
+    //     i = o.XMLHttpRequest && "withCredentials" in new o.XMLHttpRequest(),
+    //     l = n.after;
+    //   if (!n.isDebug && c() && (i || r)) {
+    //     var g = (function (t) {
+    //         var e;
+    //         try {
+    //           var n = u(t.LS_KEY_CLUSTER);
+    //           if (n) {
+    //             var a = JSON.parse(n);
+    //             e = u(a[0]);
+    //           }
+    //         } catch (t) {}
+    //         return e;
+    //       })(n),
+    //       p = n.LS_KEY + t.hash(e),
+    //       f = u(p);
+    //     f
+    //       ? (m(p, n.LS_KEY_CLUSTER, n.LS_PREFIX),
+    //         d(n, f),
+    //         t.isFunction(l) && l.call(this, { from: "local" }))
+    //       : t.requestJS(
+    //           e,
+    //           navigator.userAgent,
+    //           function (o) {
+    //             !(function (e, n) {
+    //               var a,
+    //                 o = "cors",
+    //                 r = n.code,
+    //                 i = n.key,
+    //                 u = r ? r.split("\n").length : 0;
+    //               (u >= n.size &&
+    //                 (d(e, r),
+    //                 h(i, e.LS_KEY_CLUSTER, e.LS_PREFIX),
+    //                 s(e.LS_KEY_CLUSTER, JSON.stringify([i])),
+    //                 s(i, r),
+    //                 (a = !0)),
+    //                 u < n.size &&
+    //                   n.oldCode &&
+    //                   ((o = "oldCode"), d(e, n.oldCode), (a = !0)),
+    //                 a || _(e, n),
+    //                 m(i, e.LS_KEY_CLUSTER, e.LS_PREFIX),
+    //                 t.isFunction(e.callback) &&
+    //                   e.callback.call(this, { from: o }));
+    //             })(n, { key: p, code: o, oldCode: g, size: a, url: e });
+    //           },
+    //           function () {
+    //             _(n, { url: e, oldCode: g });
+    //           },
+    //         );
+    //   } else t.addScript(e, l);
+    // }
     return (
       (f.load = function (e) {
         var n;

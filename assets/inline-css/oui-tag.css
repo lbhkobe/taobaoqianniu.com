@@ -1,2 +1,272 @@
-﻿/** oui-tag *//* stylelint-disable at-rule-empty-line-before,at-rule-name-space-after,at-rule-no-unknown *//* stylelint-disable no-duplicate-selectors *//* stylelint-disable declaration-bang-space-before,no-duplicate-selectors *//* stylelint-disable declaration-bang-space-before,no-duplicate-selectors,string-no-newline */.ant-tag {  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'SimHei', 'WenQuanYi Micro Hei', sans-serif;  font-size: 12px;  font-variant: tabular-nums;  line-height: 1.5;  color: #333333;  box-sizing: border-box;  margin: 0;  padding: 0;  list-style: none;  display: inline-block;  line-height: 20px;  height: 22px;  padding: 0 7px;  border-radius: 2px;  border: 1px solid #e6e6e6;  background: #f4f4f4;  font-size: 10px;  transition: all 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);  opacity: 1;  margin-right: 8px;  cursor: pointer;  white-space: nowrap;}.ant-tag:hover {  opacity: 0.85;}.ant-tag,.ant-tag a,.ant-tag a:hover {  color: #333333;}.ant-tag > a:first-child:last-child {  display: inline-block;  margin: 0 -8px;  padding: 0 8px;}.ant-tag .anticon-cross {  display: inline-block;  font-size: 12px;  font-size: 10px \9;  transform: scale(0.83333333) rotate(0deg);  cursor: pointer;  margin-left: 3px;  transition: all .3s;  color: #999999;  font-weight: bold;}:root .ant-tag .anticon-cross {  font-size: 10px;}.ant-tag .anticon-cross:hover {  color: #333333;}.ant-tag-has-color {  border-color: transparent;}.ant-tag-has-color,.ant-tag-has-color a,.ant-tag-has-color a:hover,.ant-tag-has-color .anticon-cross,.ant-tag-has-color .anticon-cross:hover {  color: #fff;}.ant-tag-checkable {  background-color: transparent;  border-color: transparent;}.ant-tag-checkable:not(.ant-tag-checkable-checked):hover {  color: #2062e6;}.ant-tag-checkable:active,.ant-tag-checkable-checked {  color: #fff;}.ant-tag-checkable-checked {  background-color: #2062e6;}.ant-tag-checkable:active {  background-color: #1145bf;}.ant-tag-close {  width: 0 !important;  padding: 0;  margin: 0;}.ant-tag-zoom-enter,.ant-tag-zoom-appear {  animation: antFadeIn 0.2s cubic-bezier(0.78, 0.14, 0.15, 0.86);  animation-fill-mode: both;}.ant-tag-zoom-leave {  animation: antZoomOut 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);  animation-fill-mode: both;}.ant-tag-pink {  color: #F5317F;  background: #FEEFF5;  border-color: #FCB8D3;}.ant-tag-pink-inverse {  background: #F5317F;  border-color: #F5317F;  color: #fff;}.ant-tag-magenta {  color: #eb2f96;  background: #fff0f6;  border-color: #ffadd2;}.ant-tag-magenta-inverse {  background: #eb2f96;  border-color: #eb2f96;  color: #fff;}.ant-tag-red {  color: #F04134;  background: #FEF0EF;  border-color: #FABEB9;}.ant-tag-red-inverse {  background: #F04134;  border-color: #F04134;  color: #fff;}.ant-tag-volcano {  color: #fa541c;  background: #fff2e8;  border-color: #ffbb96;}.ant-tag-volcano-inverse {  background: #fa541c;  border-color: #fa541c;  color: #fff;}.ant-tag-orange {  color: #F56A00;  background: #FEF3EB;  border-color: #FCCCA7;}.ant-tag-orange-inverse {  background: #F56A00;  border-color: #F56A00;  color: #fff;}.ant-tag-yellow {  color: #FFBF00;  background: #FFFAEB;  border-color: #FFE9A7;}.ant-tag-yellow-inverse {  background: #FFBF00;  border-color: #FFBF00;  color: #fff;}.ant-tag-gold {  color: #faad14;  background: #fffbe6;  border-color: #ffe58f;}.ant-tag-gold-inverse {  background: #faad14;  border-color: #faad14;  color: #fff;}.ant-tag-cyan {  color: #00A2AE;  background: #EBF8F9;  border-color: #A7DFE3;}.ant-tag-cyan-inverse {  background: #00A2AE;  border-color: #00A2AE;  color: #fff;}.ant-tag-lime {  color: #a0d911;  background: #fcffe6;  border-color: #eaff8f;}.ant-tag-lime-inverse {  background: #a0d911;  border-color: #a0d911;  color: #fff;}.ant-tag-green {  color: #00A854;  background: #EBF8F2;  border-color: #A7E1C4;}.ant-tag-green-inverse {  background: #00A854;  border-color: #00A854;  color: #fff;}.ant-tag-blue {  color: #108EE9;  background: #ECF6FD;  border-color: #ADD8F7;}.ant-tag-blue-inverse {  background: #108EE9;  border-color: #108EE9;  color: #fff;}.ant-tag-geekblue {  color: #2f54eb;  background: #f0f5ff;  border-color: #adc6ff;}.ant-tag-geekblue-inverse {  background: #2f54eb;  border-color: #2f54eb;  color: #fff;}.ant-tag-purple {  color: #7265E6;  background: #F4F3FD;  border-color: #CFCAF6;}.ant-tag-purple-inverse {  background: #7265E6;  border-color: #7265E6;  color: #fff;}
-/** oui-tag */.custom-close {  display: inline-block;  background: #f4f4f4;  -webkit-box-sizing: border-box;          box-sizing: border-box;  height: 22px;  line-height: 20px;  margin-right: 8px;  border-radius: 2px;  border: 1px solid #e6e6e6;  cursor: pointer;  position: relative;  padding: 0; }  .custom-close .ant-tag {    border: none; }  .custom-close .close-icon {    position: absolute;    right: 0;    top: 0;    font-size: 10px;    -webkit-transform: scale(0.83333) rotate(0deg);            transform: scale(0.83333) rotate(0deg);    color: #999999; }
+/** oui-tag */
+        /* stylelint-disable at-rule-empty-line-before,at-rule-name-space-after,at-rule-no-unknown */
+        /* stylelint-disable no-duplicate-selectors */
+        /* stylelint-disable declaration-bang-space-before,no-duplicate-selectors */
+        /* stylelint-disable declaration-bang-space-before,no-duplicate-selectors,string-no-newline */
+        .ant-tag {
+            font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'SimHei', 'WenQuanYi Micro Hei', sans-serif;
+            font-size: 12px;
+            font-variant: tabular-nums;
+            line-height: 1.5;
+            color: #333333;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: inline-block;
+            line-height: 20px;
+            height: 22px;
+            padding: 0 7px;
+            border-radius: 2px;
+            border: 1px solid #e6e6e6;
+            background: #f4f4f4;
+            font-size: 10px;
+            transition: all 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);
+            opacity: 1;
+            margin-right: 8px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .ant-tag:hover {
+            opacity: 0.85;
+        }
+
+        .ant-tag,
+        .ant-tag a,
+        .ant-tag a:hover {
+            color: #333333;
+        }
+
+        .ant-tag>a:first-child:last-child {
+            display: inline-block;
+            margin: 0 -8px;
+            padding: 0 8px;
+        }
+
+        .ant-tag .anticon-cross {
+            display: inline-block;
+            font-size: 12px;
+            font-size: 10px \9;
+            transform: scale(0.83333333) rotate(0deg);
+            cursor: pointer;
+            margin-left: 3px;
+            transition: all .3s;
+            color: #999999;
+            font-weight: bold;
+        }
+
+        :root .ant-tag .anticon-cross {
+            font-size: 10px;
+        }
+
+        .ant-tag .anticon-cross:hover {
+            color: #333333;
+        }
+
+        .ant-tag-has-color {
+            border-color: transparent;
+        }
+
+        .ant-tag-has-color,
+        .ant-tag-has-color a,
+        .ant-tag-has-color a:hover,
+        .ant-tag-has-color .anticon-cross,
+        .ant-tag-has-color .anticon-cross:hover {
+            color: #fff;
+        }
+
+        .ant-tag-checkable {
+            background-color: transparent;
+            border-color: transparent;
+        }
+
+        .ant-tag-checkable:not(.ant-tag-checkable-checked):hover {
+            color: #2062e6;
+        }
+
+        .ant-tag-checkable:active,
+        .ant-tag-checkable-checked {
+            color: #fff;
+        }
+
+        .ant-tag-checkable-checked {
+            background-color: #2062e6;
+        }
+
+        .ant-tag-checkable:active {
+            background-color: #1145bf;
+        }
+
+        .ant-tag-close {
+            width: 0 !important;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ant-tag-zoom-enter,
+        .ant-tag-zoom-appear {
+            animation: antFadeIn 0.2s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+            animation-fill-mode: both;
+        }
+
+        .ant-tag-zoom-leave {
+            animation: antZoomOut 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+            animation-fill-mode: both;
+        }
+
+        .ant-tag-pink {
+            color: #F5317F;
+            background: #FEEFF5;
+            border-color: #FCB8D3;
+        }
+
+        .ant-tag-pink-inverse {
+            background: #F5317F;
+            border-color: #F5317F;
+            color: #fff;
+        }
+
+        .ant-tag-magenta {
+            color: #eb2f96;
+            background: #fff0f6;
+            border-color: #ffadd2;
+        }
+
+        .ant-tag-magenta-inverse {
+            background: #eb2f96;
+            border-color: #eb2f96;
+            color: #fff;
+        }
+
+        .ant-tag-red {
+            color: #F04134;
+            background: #FEF0EF;
+            border-color: #FABEB9;
+        }
+
+        .ant-tag-red-inverse {
+            background: #F04134;
+            border-color: #F04134;
+            color: #fff;
+        }
+
+        .ant-tag-volcano {
+            color: #fa541c;
+            background: #fff2e8;
+            border-color: #ffbb96;
+        }
+
+        .ant-tag-volcano-inverse {
+            background: #fa541c;
+            border-color: #fa541c;
+            color: #fff;
+        }
+
+        .ant-tag-orange {
+            color: #F56A00;
+            background: #FEF3EB;
+            border-color: #FCCCA7;
+        }
+
+        .ant-tag-orange-inverse {
+            background: #F56A00;
+            border-color: #F56A00;
+            color: #fff;
+        }
+
+        .ant-tag-yellow {
+            color: #FFBF00;
+            background: #FFFAEB;
+            border-color: #FFE9A7;
+        }
+
+        .ant-tag-yellow-inverse {
+            background: #FFBF00;
+            border-color: #FFBF00;
+            color: #fff;
+        }
+
+        .ant-tag-gold {
+            color: #faad14;
+            background: #fffbe6;
+            border-color: #ffe58f;
+        }
+
+        .ant-tag-gold-inverse {
+            background: #faad14;
+            border-color: #faad14;
+            color: #fff;
+        }
+
+        .ant-tag-cyan {
+            color: #00A2AE;
+            background: #EBF8F9;
+            border-color: #A7DFE3;
+        }
+
+        .ant-tag-cyan-inverse {
+            background: #00A2AE;
+            border-color: #00A2AE;
+            color: #fff;
+        }
+
+        .ant-tag-lime {
+            color: #a0d911;
+            background: #fcffe6;
+            border-color: #eaff8f;
+        }
+
+        .ant-tag-lime-inverse {
+            background: #a0d911;
+            border-color: #a0d911;
+            color: #fff;
+        }
+
+        .ant-tag-green {
+            color: #00A854;
+            background: #EBF8F2;
+            border-color: #A7E1C4;
+        }
+
+        .ant-tag-green-inverse {
+            background: #00A854;
+            border-color: #00A854;
+            color: #fff;
+        }
+
+        .ant-tag-blue {
+            color: #108EE9;
+            background: #ECF6FD;
+            border-color: #ADD8F7;
+        }
+
+        .ant-tag-blue-inverse {
+            background: #108EE9;
+            border-color: #108EE9;
+            color: #fff;
+        }
+
+        .ant-tag-geekblue {
+            color: #2f54eb;
+            background: #f0f5ff;
+            border-color: #adc6ff;
+        }
+
+        .ant-tag-geekblue-inverse {
+            background: #2f54eb;
+            border-color: #2f54eb;
+            color: #fff;
+        }
+
+        .ant-tag-purple {
+            color: #7265E6;
+            background: #F4F3FD;
+            border-color: #CFCAF6;
+        }
+
+        .ant-tag-purple-inverse {
+            background: #7265E6;
+            border-color: #7265E6;
+            color: #fff;
+        }

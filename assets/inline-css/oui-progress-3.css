@@ -1,0 +1,85 @@
+/** oui-progress */
+        .oui-progress-wrapper {
+            position: relative;
+        }
+
+        .oui-progress-wrapper .oui-progress-exceed .ant-progress-inner {
+            width: calc(100% + 40px);
+            background-color: #FF8533;
+        }
+
+        .oui-progress-wrapper .oui-progress-exceed .ant-progress-bg {
+            width: calc(100% - 40px) !important;
+            border-radius: 0px 5px 5px 0px !important;
+            -webkit-box-shadow: 2px 0px 2px #979797;
+            box-shadow: 2px 0px 2px #979797;
+            border-right: 1px solid #979797;
+        }
+
+        .oui-progress-wrapper .oui-progress-inner-text-left,
+        .oui-progress-wrapper .oui-progress-inner-text-right {
+            position: absolute;
+            bottom: -18px;
+        }
+
+        .oui-progress-wrapper .oui-progress-inner-text-left {
+            left: 0px;
+        }
+
+        .oui-progress-wrapper .oui-progress-inner-text-right {
+            right: 0px;
+        }
+
+        .oui-progress-wrapper .oui-progress-tips {
+            position: absolute;
+            border-radius: 2px;
+            -webkit-box-shadow: 0px 1px 2px 0px rgba(180, 200, 216, 0.4);
+            box-shadow: 0px 1px 2px 0px rgba(180, 200, 216, 0.4);
+            bottom: 15px;
+            border: 1px solid rgba(180, 200, 216, 0.4);
+            background: #fff;
+            color: #333;
+            -webkit-transition: all 0.4s cubic-bezier(0.08, 0.82, 0.17, 1) 0s;
+            transition: all 0.4s cubic-bezier(0.08, 0.82, 0.17, 1) 0s;
+        }
+
+        .oui-progress-wrapper .oui-progress-tips .oui-progress-tips-content {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            padding: 2px 8px;
+        }
+
+        .oui-progress-wrapper .oui-progress-tips .oui-progress-tips-arrow {
+            width: 10px;
+            height: 6px;
+            position: absolute;
+            left: 50%;
+            bottom: -6px;
+            -webkit-transform: translateX(-50%);
+            transform: translateX(-50%);
+            overflow: hidden;
+        }
+
+        .oui-progress-wrapper .oui-progress-tips .oui-progress-tips-arrow::after {
+            content: "";
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: white;
+            -webkit-transform: translateX(-50%) translateY(-50%) rotate(45deg);
+            transform: translateX(-50%) translateY(-50%) rotate(45deg);
+            top: 0;
+            left: 50%;
+            -webkit-box-shadow: 1px 1px 2px 0px rgba(180, 200, 216, 0.6);
+            box-shadow: 1px 1px 2px 0px rgba(180, 200, 216, 0.6);
+        }
+
+        .oui-progress-square .oui-progress .ant-progress-inner,
+        .oui-progress-square .oui-progress .ant-progress-bg {
+            border-radius: 0px;
+        }
+
+        .oui-progress-square .oui-progress .ant-progress-circle-path {
+            stroke-linecap: square !important;
+        }

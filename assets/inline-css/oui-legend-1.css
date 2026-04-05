@@ -1,0 +1,140 @@
+/** oui-legend */
+        .oui-legend {
+            font-size: 12px;
+        }
+
+        .oui-legend:before,
+        .oui-legend:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-legend:after {
+            clear: both;
+        }
+
+        .oui-legend-item-vertical {
+            width: 100%;
+            display: block;
+        }
+
+        .oui-legend-item-vertical:before,
+        .oui-legend-item-vertical:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-legend-item-vertical:after {
+            clear: both;
+        }
+
+        .oui-legend-item {
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            float: left;
+        }
+
+        .oui-legend-item-enableClick {
+            cursor: pointer;
+        }
+
+        .oui-legend-item-content {
+            display: inline-block;
+            font-size: 12px;
+        }
+
+        .oui-legend-item-inactive .oui-legend-item-badge {
+            background-color: #999999;
+        }
+
+        .oui-legend-item-badge {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #2062e6;
+        }
+
+        .oui-legend-item-badge-square {
+            width: 12px;
+            height: 12px;
+        }
+
+        .oui-legend-item-badge-circle {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .oui-legend-item-badge-rect,
+        .oui-legend-item-badge-roundRect {
+            width: 20px;
+            height: 12px;
+        }
+
+        .oui-legend-item-badge-roundRect {
+            border-radius: 4px;
+        }
+
+        .oui-legend-item-badge-line {
+            width: 20px;
+            height: 2px;
+            vertical-align: middle;
+        }
+
+        .oui-legend-item-badge-line-dash {
+            width: 20px;
+            height: 0px;
+            background-color: transparent;
+            border-bottom: 2px dashed #2062e6;
+        }
+
+        .oui-legend-type {
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+        }
+
+        .oui-legend-type:before,
+        .oui-legend-type:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-legend-type:after {
+            clear: both;
+        }
+
+        .oui-legend-type-label,
+        .oui-legend-type-prefix {
+            margin-right: 10px;
+        }
+
+        .oui-legend-type-suffix {
+            margin-left: 10px;
+        }
+
+        .oui-legend-scatter-wrapper {
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+        }

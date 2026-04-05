@@ -1,0 +1,1643 @@
+/** oui-styles */
+        @font-face {
+            font-family: 'oui-canary-iconfont';
+            /* Project id 84613 */
+            src: url("assets\fonts\font_84613_atzwlvxz7fh.woff2") format("woff2"), url("assets\fonts\font_84613_atzwlvxz7fh.woff") format("woff"), url("assets\fonts\font_84613_atzwlvxz7fh.ttf") format("truetype");
+        }
+
+        .oui-canary-icon {
+            font-family: 'oui-canary-iconfont';
+            font-size: 1em;
+            font-style: normal;
+            display: inline-block;
+            -webkit-font-smoothing: antialiased;
+            -webkit-text-stroke-width: 0.2px;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .oui-canary-icon:before {
+            display: block;
+            font-family: 'oui-canary-iconfont' !important;
+        }
+
+        .oui-canary-icon-lg {
+            font-size: 1.33333333em;
+            line-height: 0.75em;
+            vertical-align: -15%;
+        }
+
+        .oui-canary-icon-2x {
+            font-size: 2em;
+        }
+
+        .oui-canary-icon-3x {
+            font-size: 3em;
+        }
+
+        .oui-canary-icon-4x {
+            font-size: 4em;
+        }
+
+        .oui-canary-icon-5x {
+            font-size: 5em;
+        }
+
+        .oui-canary-icon-spin {
+            -webkit-animation: oui-canary-icon-spin 2s infinite linear;
+            animation: oui-canary-icon-spin 2s infinite linear;
+        }
+
+        .oui-canary-icon-pulse {
+            -webkit-animation: oui-canary-icon-spin 1s infinite steps(8);
+            animation: oui-canary-icon-spin 1s infinite steps(8);
+        }
+
+        @-webkit-keyframes oui-canary-icon-spin {
+            0% {
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+            }
+
+            100% {
+                -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+            }
+        }
+
+        @keyframes oui-canary-icon-spin {
+            0% {
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+            }
+
+            100% {
+                -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+            }
+        }
+
+        .oui-canary-icon-rotate-90 {
+            filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=1);
+            -webkit-transform: rotate(90deg);
+            transform: rotate(90deg);
+        }
+
+        .oui-canary-icon-rotate-180 {
+            filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2);
+            -webkit-transform: rotate(180deg);
+            transform: rotate(180deg);
+        }
+
+        .oui-canary-icon-rotate-270 {
+            filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=3);
+            -webkit-transform: rotate(270deg);
+            transform: rotate(270deg);
+        }
+
+        .oui-canary-icon-flip-horizontal {
+            filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=0, mirror=1);
+            -webkit-transform: scale(-1, 1);
+            transform: scale(-1, 1);
+        }
+
+        .oui-canary-icon-flip-vertical {
+            filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2, mirror=1);
+            -webkit-transform: scale(1, -1);
+            transform: scale(1, -1);
+        }
+
+        :root .oui-canary-icon-rotate-90,
+        :root .oui-canary-icon-rotate-180,
+        :root .oui-canary-icon-rotate-270,
+        :root .oui-canary-icon-flip-horizontal,
+        :root .oui-canary-icon-flip-vertical {
+            -webkit-filter: none;
+            filter: none;
+        }
+
+        .oui-canary-icon-videoplay:before {
+            content: "\e853";
+        }
+
+        .oui-canary-icon-dengji:before {
+            content: "\e852";
+        }
+
+        .oui-canary-icon-application:before {
+            content: "\e851";
+        }
+
+        .oui-canary-icon-shangpinpaihang:before {
+            content: "\e84b";
+        }
+
+        .oui-canary-icon-caixiang:before {
+            content: "\e84c";
+        }
+
+        .oui-canary-icon-lishijilu:before {
+            content: "\e84d";
+        }
+
+        .oui-canary-icon-shuju:before {
+            content: "\e84e";
+        }
+
+        .oui-canary-icon-fankui:before {
+            content: "\e84f";
+        }
+
+        .oui-canary-icon-gongneng:before {
+            content: "\e850";
+        }
+
+        .oui-canary-icon-vip:before {
+            content: "\e84a";
+        }
+
+        .oui-canary-icon-xiaoliangyuce:before {
+            content: "\e6e5";
+        }
+
+        .oui-canary-icon-swap:before {
+            content: "\e66e";
+        }
+
+        .oui-canary-icon-denghao:before {
+            content: "\e841";
+        }
+
+        .oui-canary-icon-chenghao:before {
+            content: "\e842";
+        }
+
+        .oui-canary-icon-gou:before {
+            content: "\e840";
+        }
+
+        .oui-canary-icon-zhineng:before {
+            content: "\e83f";
+        }
+
+        .oui-canary-icon-xin-a:before {
+            content: "\e83e";
+        }
+
+        .oui-canary-icon-xin:before {
+            content: "\e83d";
+        }
+
+        .oui-canary-icon-tishi:before {
+            content: "\e83c";
+        }
+
+        .oui-canary-icon-zichan:before {
+            content: "\e83b";
+        }
+
+        .oui-canary-icon-shuaxin:before {
+            content: "\e83a";
+        }
+
+        .oui-canary-icon-shouye-a:before {
+            content: "\e839";
+        }
+
+        .oui-canary-icon-shanchu-a:before {
+            content: "\e838";
+        }
+
+        .oui-canary-icon-fuzhi:before {
+            content: "\e837";
+        }
+
+        .oui-canary-icon-shangdian-mianxing:before {
+            content: "\e835";
+        }
+
+        .oui-canary-icon-tao:before {
+            content: "\e759";
+        }
+
+        .oui-canary-icon-train:before {
+            content: "\e757";
+        }
+
+        .oui-canary-icon-e-diamond:before {
+            content: "\e758";
+        }
+
+        .oui-canary-icon-dataing-list:before {
+            content: "\e834";
+        }
+
+        .oui-canary-icon-dataing-preview:before {
+            content: "\e833";
+        }
+
+        .oui-canary-icon-dataing-fengchaotu:before {
+            content: "\e832";
+        }
+
+        .oui-canary-icon-dataing-cutu:before {
+            content: "\e831";
+        }
+
+        .oui-canary-icon-dataing-leida:before {
+            content: "\e830";
+        }
+
+        .oui-canary-icon-dataing-xiangxian:before {
+            content: "\e82f";
+        }
+
+        .oui-canary-icon-dataing-pie:before {
+            content: "\e82e";
+        }
+
+        .oui-canary-icon-dataing-funnel:before {
+            content: "\e82d";
+        }
+
+        .oui-canary-icon-dataing-picker:before {
+            content: "\e82c";
+        }
+
+        .oui-canary-icon-dataing-date:before {
+            content: "\e82b";
+        }
+
+        .oui-canary-icon-dataing-basic:before {
+            content: "\e82a";
+        }
+
+        .oui-canary-icon-dataing-table:before {
+            content: "\e829";
+        }
+
+        .oui-canary-icon-dataing-user-a:before {
+            content: "\e828";
+        }
+
+        .oui-canary-icon-dataing-user-b:before {
+            content: "\e827";
+        }
+
+        .oui-canary-icon-dataing-user-c:before {
+            content: "\e826";
+        }
+
+        .oui-canary-icon-gxt-shouye:before {
+            content: "\e825";
+        }
+
+        .oui-canary-icon-gxt-xiaofeizhe:before {
+            content: "\e824";
+        }
+
+        .oui-canary-icon-gxt-qudao:before {
+            content: "\e823";
+        }
+
+        .oui-canary-icon-gxt-pingpai:before {
+            content: "\e822";
+        }
+
+        .oui-canary-icon-gxt-dianpu:before {
+            content: "\e812";
+        }
+
+        .oui-canary-icon-fbi-changjiantou:before {
+            content: "\e821";
+        }
+
+        .oui-canary-icon-fbi-lvxia:before {
+            content: "\e820";
+        }
+
+        .oui-canary-icon-fbi-lvshang:before {
+            content: "\e81f";
+        }
+
+        .oui-canary-icon-fbi-hongshang:before {
+            content: "\e81e";
+        }
+
+        .oui-canary-icon-fbi-hongxia:before {
+            content: "\e81d";
+        }
+
+        .oui-canary-icon-fbi-yuandenglv:before {
+            content: "\e81c";
+        }
+
+        .oui-canary-icon-fbi-yuandenghuang:before {
+            content: "\e81b";
+        }
+
+        .oui-canary-icon-fbi-yuandenghong:before {
+            content: "\e81a";
+        }
+
+        .oui-canary-icon-fbi-fangdenglv:before {
+            content: "\e819";
+        }
+
+        .oui-canary-icon-fbi-fangdenghuang:before {
+            content: "\e818";
+        }
+
+        .oui-canary-icon-fbi-fangdenghong:before {
+            content: "\e816";
+        }
+
+        .oui-canary-icon-fbi-tuisong:before {
+            content: "\e815";
+        }
+
+        .oui-canary-icon-fbi-wenzi:before {
+            content: "\e814";
+        }
+
+        .oui-canary-icon-fbi-pdf:before {
+            content: "\e813";
+        }
+
+        .oui-canary-icon-fbi-guanlian:before {
+            content: "\e811";
+        }
+
+        .oui-canary-icon-fbi-jixifenxi:before {
+            content: "\e80e";
+        }
+
+        .oui-canary-icon-yunying:before {
+            content: "\e947";
+        }
+
+        .oui-canary-icon-reception-panel:before {
+            content: "\e79b";
+        }
+
+        .oui-canary-icon-guanlizhe:before {
+            content: "\e93b";
+        }
+
+        .oui-canary-icon-zhengti:before {
+            content: "\e948";
+        }
+
+        .oui-canary-icon-caiwu-a:before {
+            content: "\e93f";
+        }
+
+        .oui-canary-icon-zhuanhua:before {
+            content: "\e949";
+        }
+
+        .oui-canary-icon-kedan:before {
+            content: "\e93e";
+        }
+
+        .oui-canary-icon-pingjia-a:before {
+            content: "\e772";
+        }
+
+        .oui-canary-icon-jingzheng-a:before {
+            content: "\e914";
+        }
+
+        .oui-canary-icon-hangye:before {
+            content: "\e946";
+        }
+
+        .oui-canary-icon-liuliang-b:before {
+            content: "\e93d";
+        }
+
+        .oui-canary-icon-tuikuan-a:before {
+            content: "\e942";
+        }
+
+        .oui-canary-icon-shujuzuozhanshi:before {
+            content: "\e944";
+        }
+
+        .oui-canary-icon-zhifujine:before {
+            content: "\e752";
+        }
+
+        .oui-canary-icon-zhifuzidingdanshu:before {
+            content: "\e751";
+        }
+
+        .oui-canary-icon-liulanliang:before {
+            content: "\e750";
+        }
+
+        .oui-canary-icon-fangkeshu:before {
+            content: "\e74f";
+        }
+
+        .oui-canary-icon-zhifumaijiashu:before {
+            content: "\e74e";
+        }
+
+        .oui-canary-icon-receipt:before {
+            content: "\e716";
+        }
+
+        .oui-canary-icon-audit:before {
+            content: "\e713";
+        }
+
+        .oui-canary-icon-classify:before {
+            content: "\e70e";
+        }
+
+        .oui-canary-icon-voucher:before {
+            content: "\e714";
+        }
+
+        .oui-canary-icon-account-setting:before {
+            content: "\e712";
+        }
+
+        .oui-canary-icon-wheel:before {
+            content: "\e970";
+        }
+
+        .oui-canary-icon-setup:before {
+            content: "\e96f";
+        }
+
+        .oui-canary-icon-setup-a:before {
+            content: "\e96e";
+        }
+
+        .oui-canary-icon-bag-b:before {
+            content: "\e96d";
+        }
+
+        .oui-canary-icon-cate:before {
+            content: "\e96c";
+        }
+
+        .oui-canary-icon-loading-a:before {
+            content: "\e80f";
+        }
+
+        .oui-canary-icon-zhexian:before {
+            content: "\e6ab";
+        }
+
+        .oui-canary-icon-corp:before {
+            content: "\e968";
+        }
+
+        .oui-canary-icon-reset:before {
+            content: "\e685";
+        }
+
+        .oui-canary-icon-upload:before {
+            content: "\e673";
+        }
+
+        .oui-canary-icon-zan:before {
+            content: "\e96a";
+        }
+
+        .oui-canary-icon-go:before {
+            content: "\e969";
+        }
+
+        .oui-canary-icon-people-a:before {
+            content: "\e96b";
+        }
+
+        .oui-canary-icon-jinggao:before {
+            content: "\e7fa";
+        }
+
+        .oui-canary-icon-fbi-fuwubaogao:before {
+            content: "\e7be";
+        }
+
+        .oui-canary-icon-fbi-tezhengfenxi:before {
+            content: "\e7e2";
+        }
+
+        .oui-canary-icon-fbi-kpifenxi:before {
+            content: "\e7e1";
+        }
+
+        .oui-canary-icon-fbi-sql:before {
+            content: "\e7ca";
+        }
+
+        .oui-canary-icon-fbi-kpigailan:before {
+            content: "\e7c8";
+        }
+
+        .oui-canary-icon-fbi-jiankong:before {
+            content: "\e7c7";
+        }
+
+        .oui-canary-icon-fbi-info:before {
+            content: "\e95a";
+        }
+
+        .oui-canary-icon-fbi-querengou-b:before {
+            content: "\e959";
+        }
+
+        .oui-canary-icon-fbi-move:before {
+            content: "\e7bf";
+        }
+
+        .oui-canary-icon-fbi-wenjianjia:before {
+            content: "\e7a4";
+        }
+
+        .oui-canary-icon-fbi-appxiugaiicon-a:before {
+            content: "\e7a5";
+        }
+
+        .oui-canary-icon-fbi-wenjianjia-a:before {
+            content: "\e7a6";
+        }
+
+        .oui-canary-icon-fbi-guanbi:before {
+            content: "\e7a7";
+        }
+
+        .oui-canary-icon-fbi-sousuo:before {
+            content: "\e7a8";
+        }
+
+        .oui-canary-icon-fbi-fuzhi:before {
+            content: "\e7a9";
+        }
+
+        .oui-canary-icon-fbi-more:before {
+            content: "\e7aa";
+        }
+
+        .oui-canary-icon-fbi-loudoutu:before {
+            content: "\e7ab";
+        }
+
+        .oui-canary-icon-fbi-changgui:before {
+            content: "\e7ac";
+        }
+
+        .oui-canary-icon-fbi-shuzi:before {
+            content: "\e7ad";
+        }
+
+        .oui-canary-icon-fbi-wenben:before {
+            content: "\e7ae";
+        }
+
+        .oui-canary-icon-fbi-quxiaodongjie:before {
+            content: "\e7af";
+        }
+
+        .oui-canary-icon-fbi-dongjielie:before {
+            content: "\e7b0";
+        }
+
+        .oui-canary-icon-fbi-dongjiexing:before {
+            content: "\e7b1";
+        }
+
+        .oui-canary-icon-fbi-fenzu:before {
+            content: "\e7b2";
+        }
+
+        .oui-canary-icon-fbi-quxiaofenzu:before {
+            content: "\e7b3";
+        }
+
+        .oui-canary-icon-fbi-wenbenkuang:before {
+            content: "\e7b4";
+        }
+
+        .oui-canary-icon-fbi-xialakuang:before {
+            content: "\e7b5";
+        }
+
+        .oui-canary-icon-fbi-zhuzhuangtu:before {
+            content: "\e7b6";
+        }
+
+        .oui-canary-icon-fbi-bingzhuangtu:before {
+            content: "\e7b7";
+        }
+
+        .oui-canary-icon-fbi-leidatu:before {
+            content: "\e7b8";
+        }
+
+        .oui-canary-icon-fbi-qipaotu:before {
+            content: "\e7b9";
+        }
+
+        .oui-canary-icon-fbi-sandiantu:before {
+            content: "\e7ba";
+        }
+
+        .oui-canary-icon-fbi-zhexiantu:before {
+            content: "\e7bb";
+        }
+
+        .oui-canary-icon-fbi-jiantouyou:before {
+            content: "\e7bc";
+        }
+
+        .oui-canary-icon-fbi-jiantouzuo:before {
+            content: "\e7bd";
+        }
+
+        .oui-canary-icon-fbi-lajitongshanchu:before {
+            content: "\e7c0";
+        }
+
+        .oui-canary-icon-fbi-paixujiantoushang:before {
+            content: "\e7c1";
+        }
+
+        .oui-canary-icon-fbi-paixujiantouxia:before {
+            content: "\e7c2";
+        }
+
+        .oui-canary-icon-fbi-querengou-a:before {
+            content: "\e7c3";
+        }
+
+        .oui-canary-icon-fbi-querengou:before {
+            content: "\e7c4";
+        }
+
+        .oui-canary-icon-fbi-riliriqi:before {
+            content: "\e7c5";
+        }
+
+        .oui-canary-icon-fbi-riliriqi-a:before {
+            content: "\e7c6";
+        }
+
+        .oui-canary-icon-fbi-shouqi:before {
+            content: "\e7c9";
+        }
+
+        .oui-canary-icon-fbi-xiala:before {
+            content: "\e7cb";
+        }
+
+        .oui-canary-icon-fbi-zhushibiaozhui-a:before {
+            content: "\e7cc";
+        }
+
+        .oui-canary-icon-fbi-zhushibiaozhui:before {
+            content: "\e7cd";
+        }
+
+        .oui-canary-icon-fbi-bianjibi:before {
+            content: "\e7ce";
+        }
+
+        .oui-canary-icon-fbi-dengchutuichuguanbi:before {
+            content: "\e7cf";
+        }
+
+        .oui-canary-icon-fbi-houtaiguanli:before {
+            content: "\e7d0";
+        }
+
+        .oui-canary-icon-fbi-huabuwenjian:before {
+            content: "\e7d1";
+        }
+
+        .oui-canary-icon-fbi-liulanmoshi:before {
+            content: "\e7d2";
+        }
+
+        .oui-canary-icon-fbi-pingtaiguanli:before {
+            content: "\e7d3";
+        }
+
+        .oui-canary-icon-fbi-quanxianmiyao:before {
+            content: "\e7d4";
+        }
+
+        .oui-canary-icon-fbi-shishi:before {
+            content: "\e7d5";
+        }
+
+        .oui-canary-icon-fbi-shujubao:before {
+            content: "\e7d6";
+        }
+
+        .oui-canary-icon-fbi-shujuji:before {
+            content: "\e7d7";
+        }
+
+        .oui-canary-icon-fbi-yonghutouxiang:before {
+            content: "\e7d8";
+        }
+
+        .oui-canary-icon-fbi-yulan:before {
+            content: "\e7d9";
+        }
+
+        .oui-canary-icon-fbi-zhuanrang:before {
+            content: "\e7da";
+        }
+
+        .oui-canary-icon-fbi-excelwenjian:before {
+            content: "\e7db";
+        }
+
+        .oui-canary-icon-fbi-shujuwenjian:before {
+            content: "\e7dc";
+        }
+
+        .oui-canary-icon-fbi-xinjianshujutianjia:before {
+            content: "\e7dd";
+        }
+
+        .oui-canary-icon-fbi-lisimoshicaidandaohang:before {
+            content: "\e7de";
+        }
+
+        .oui-canary-icon-fbi-shipin:before {
+            content: "\e7df";
+        }
+
+        .oui-canary-icon-fbi-paixujiantouzuoce:before {
+            content: "\e7e0";
+        }
+
+        .oui-canary-icon-fbi-excel:before {
+            content: "\e7e3";
+        }
+
+        .oui-canary-icon-fbi-shouquan:before {
+            content: "\e7e4";
+        }
+
+        .oui-canary-icon-fbi-qingchuhuancun:before {
+            content: "\e7e5";
+        }
+
+        .oui-canary-icon-fbi-yaoqing:before {
+            content: "\e7e6";
+        }
+
+        .oui-canary-icon-fbi-zhuanjiao:before {
+            content: "\e7e7";
+        }
+
+        .oui-canary-icon-fbi-shujuji-a:before {
+            content: "\e7e8";
+        }
+
+        .oui-canary-icon-fbi-zhandian:before {
+            content: "\e7e9";
+        }
+
+        .oui-canary-icon-fbi-morenleixing:before {
+            content: "\e7ea";
+        }
+
+        .oui-canary-icon-fbi-youjianpeizhi:before {
+            content: "\e7eb";
+        }
+
+        .oui-canary-icon-fbi-gengduo:before {
+            content: "\e7ec";
+        }
+
+        .oui-canary-icon-fbi-xiaxian:before {
+            content: "\e7ed";
+        }
+
+        .oui-canary-icon-fbi-zhuanxiangmukongjian:before {
+            content: "\e7ee";
+        }
+
+        .oui-canary-icon-fbi-jiasupeizhi-a:before {
+            content: "\e7ef";
+        }
+
+        .oui-canary-icon-fbi-xiaozhan:before {
+            content: "\e7f0";
+        }
+
+        .oui-canary-icon-fbi-zuijinshiyong:before {
+            content: "\e7f1";
+        }
+
+        .oui-canary-icon-fbi-baobiao:before {
+            content: "\e7f2";
+        }
+
+        .oui-canary-icon-fbi-quanbuyingyong:before {
+            content: "\e7f3";
+        }
+
+        .oui-canary-icon-fbi-shujuyuan:before {
+            content: "\e7f4";
+        }
+
+        .oui-canary-icon-fbi-shoucangjia:before {
+            content: "\e7f5";
+        }
+
+        .oui-canary-icon-fbi-shujuji-b:before {
+            content: "\e7f6";
+        }
+
+        .oui-canary-icon-fbi-wuxianbaobiao:before {
+            content: "\e7f7";
+        }
+
+        .oui-canary-icon-fbi-pcbaobiao:before {
+            content: "\e7f8";
+        }
+
+        .oui-canary-icon-fbi-yingxiaoribao:before {
+            content: "\e7f9";
+        }
+
+        .oui-canary-icon-jianqu:before {
+            content: "\e746";
+        }
+
+        .oui-canary-icon-vs:before {
+            content: "\e635";
+        }
+
+        .oui-canary-icon-tm:before {
+            content: "\e6c2";
+        }
+
+        .oui-canary-icon-three:before {
+            content: "\e7a0";
+        }
+
+        .oui-canary-icon-two:before {
+            content: "\e7a1";
+        }
+
+        .oui-canary-icon-one:before {
+            content: "\e79f";
+        }
+
+        .oui-canary-icon-nv:before {
+            content: "\e7a3";
+        }
+
+        .oui-canary-icon-nan:before {
+            content: "\e7a2";
+        }
+
+        .oui-canary-icon-pingjia:before {
+            content: "\e79e";
+        }
+
+        .oui-canary-icon-mubiao:before {
+            content: "\e79d";
+        }
+
+        .oui-canary-icon-tuikuan:before {
+            content: "\e79c";
+        }
+
+        .oui-canary-icon-erji:before {
+            content: "\e79b";
+        }
+
+        .oui-canary-icon-jiaohuan:before {
+            content: "\e79a";
+        }
+
+        .oui-canary-icon-tixuqiu:before {
+            content: "\e799";
+        }
+
+        .oui-canary-icon-tiyandingyi:before {
+            content: "\e798";
+        }
+
+        .oui-canary-icon-page:before {
+            content: "\e64b";
+        }
+
+        .oui-canary-icon-live:before {
+            content: "\e795";
+        }
+
+        .oui-canary-icon-camera:before {
+            content: "\e796";
+        }
+
+        .oui-canary-icon-camera-l:before {
+            content: "\e797";
+        }
+
+        .oui-canary-icon-shouyizhuanhua:before {
+            content: "\e74c";
+        }
+
+        .oui-canary-icon-lock:before {
+            content: "\e6db";
+        }
+
+        .oui-canary-icon-unlock:before {
+            content: "\e6eb";
+        }
+
+        .oui-canary-icon-menu-enterprise:before {
+            content: "\e646";
+        }
+
+        .oui-canary-icon-cart:before {
+            content: "\e66a";
+        }
+
+        .oui-canary-icon-menu-property:before {
+            content: "\e64a";
+        }
+
+        .oui-canary-icon-menu-category:before {
+            content: "\e60f";
+        }
+
+        .oui-canary-icon-menu-category-o:before {
+            content: "\e643";
+        }
+
+        .oui-canary-icon-menu-market:before {
+            content: "\e686";
+        }
+
+        .oui-canary-icon-menu-trade:before {
+            content: "\e66a";
+        }
+
+        .oui-canary-icon-menu-product:before {
+            content: "\e69d";
+        }
+
+        .oui-canary-icon-menu-flow:before {
+            content: "\e6bf";
+        }
+
+        .oui-canary-icon-menu-brand:before {
+            content: "\e640";
+        }
+
+        .oui-canary-icon-menu-finical:before {
+            content: "\e63c";
+        }
+
+        .oui-canary-icon-shop:before {
+            content: "\e669";
+        }
+
+        .oui-canary-icon-vs-hollow:before {
+            content: "\e675";
+        }
+
+        .oui-canary-icon-person:before {
+            content: "\e674";
+        }
+
+        .oui-canary-icon-message:before {
+            content: "\e625";
+        }
+
+        .oui-canary-icon-message-o:before {
+            content: "\e65b";
+        }
+
+        .oui-canary-icon-old:before {
+            content: "\e627";
+            color: #FF8441;
+        }
+
+        .oui-canary-icon-old-o:before {
+            content: "\e65d";
+            color: #FF8441;
+        }
+
+        .oui-canary-icon-info-o:before {
+            content: "\e656";
+        }
+
+        .oui-canary-icon-info:before {
+            content: "\e621";
+        }
+
+        .oui-canary-icon-error:before {
+            content: "\e601";
+        }
+
+        .oui-canary-icon-error-o:before {
+            content: "\e638";
+        }
+
+        .oui-canary-icon-loading:before {
+            content: "\e67b";
+            color: #2062e6;
+        }
+
+        .oui-canary-icon-caret-up:before {
+            content: "\e60a";
+        }
+
+        .oui-canary-icon-caret-down:before {
+            content: "\e609";
+        }
+
+        .oui-canary-icon-caret-certain:before {
+            content: "\e678";
+        }
+
+        .oui-canary-icon-radio-border:before {
+            content: "\e645";
+        }
+
+        .oui-canary-icon-radio-dot:before {
+            content: "\e617";
+        }
+
+        .oui-canary-icon-radio-shadow:before {
+            content: "\e616";
+        }
+
+        .oui-canary-icon-checkbox-border:before {
+            content: "\e644";
+        }
+
+        .oui-canary-icon-checkbox-dot:before {
+            content: "\e67a";
+        }
+
+        .oui-canary-icon-checkbox-shadow:before {
+            content: "\e682";
+        }
+
+        .oui-canary-icon-angle-down:before {
+            content: "\e662";
+        }
+
+        .oui-canary-icon-angle-up:before {
+            content: "\e65e";
+        }
+
+        .oui-canary-icon-angle-left:before {
+            content: "\e660";
+        }
+
+        .oui-canary-icon-angle-right:before {
+            content: "\e679";
+        }
+
+        .oui-canary-icon-trend-up:before {
+            content: "\e62a";
+        }
+
+        .oui-canary-icon-trend-down:before {
+            content: "\e61a";
+        }
+
+        .oui-canary-icon-minus:before {
+            content: "\e678";
+        }
+
+        .oui-canary-icon-search:before {
+            content: "\e664";
+        }
+
+        .oui-canary-icon-doubt:before {
+            content: "\e602";
+        }
+
+        .oui-canary-icon-doubt-o:before {
+            content: "\e639";
+        }
+
+        .oui-canary-icon-share:before {
+            content: "\e62c";
+        }
+
+        .oui-canary-icon-share-o:before {
+            content: "\e665";
+        }
+
+        .oui-canary-icon-book:before {
+            content: "\e60b";
+        }
+
+        .oui-canary-icon-book-o:before {
+            content: "\e63f";
+        }
+
+        .oui-canary-icon-official-o:before {
+            content: "\e65c";
+            color: #FF8441;
+        }
+
+        .oui-canary-icon-official:before {
+            content: "\e626";
+            color: #FF8441;
+        }
+
+        .oui-canary-icon-heart:before {
+            content: "\e61f";
+            color: #EE3B61;
+        }
+
+        .oui-canary-icon-heart-o:before {
+            content: "\e653";
+            color: #EE3B61;
+        }
+
+        .oui-canary-icon-crown:before {
+            content: "\e612";
+            color: #2062e6;
+        }
+
+        .oui-canary-icon-crown-o:before {
+            content: "\e647";
+            color: #2062e6;
+        }
+
+        .oui-canary-icon-golden:before {
+            content: "\e612";
+            color: #FFBB28;
+        }
+
+        .oui-canary-icon-golden-o:before {
+            content: "\e647";
+            color: #FFBB28;
+        }
+
+        .oui-canary-icon-diamond:before {
+            content: "\e615";
+            color: #2062e6;
+        }
+
+        .oui-canary-icon-diamond-o:before {
+            content: "\e64c";
+            color: #2062e6;
+        }
+
+        .oui-canary-icon-tmall:before {
+            content: "\e6ce";
+            color: #dd2727;
+        }
+
+        .oui-canary-icon-taobao:before {
+            content: "\e6ec";
+            color: #ff4400;
+        }
+
+        .oui-canary-icon-refresh:before {
+            content: "\e6a6";
+        }
+
+        .oui-canary-icon-phone:before {
+            content: "\e6a5";
+        }
+
+        .oui-canary-icon-times-o:before {
+            content: "\e642";
+        }
+
+        .oui-canary-icon-times:before {
+            content: "\e676";
+        }
+
+        .oui-canary-icon-del:before {
+            content: "\e676";
+        }
+
+        .oui-canary-icon-edit:before {
+            content: "\e64f";
+        }
+
+        .oui-canary-icon-edit-solid:before {
+            content: "\e61b";
+        }
+
+        .oui-canary-icon-logistics:before {
+            content: "\e67f";
+        }
+
+        .oui-canary-icon-logistics-o:before {
+            content: "\e67e";
+        }
+
+        .oui-canary-icon-service:before {
+            content: "\e67c";
+        }
+
+        .oui-canary-icon-service-o:before {
+            content: "\e67d";
+        }
+
+        .oui-canary-icon-new:before {
+            content: "\e624";
+        }
+
+        .oui-canary-icon-new-o:before {
+            content: "\e65a";
+        }
+
+        .oui-canary-icon-new-small:before {
+            content: "\e623";
+        }
+
+        .oui-canary-icon-new-small-o:before {
+            content: "\e659";
+        }
+
+        .oui-canary-icon-qr-code:before {
+            content: "\e663";
+        }
+
+        .oui-canary-icon-to-top:before {
+            content: "\e672";
+        }
+
+        .oui-canary-icon-yes:before {
+            content: "\e677";
+        }
+
+        .oui-canary-icon-jzqb:before {
+            content: "\e6e1";
+        }
+
+        .oui-canary-icon-jzqb-jzjk:before {
+            content: "\e700";
+        }
+
+        .oui-canary-icon-jzqb-jzfx:before {
+            content: "\e6ff";
+        }
+
+        .oui-canary-icon-jzqb-pzgl:before {
+            content: "\e701";
+        }
+
+        .oui-canary-icon-zxfx:before {
+            content: "\e6f1";
+        }
+
+        .oui-canary-icon-schq-zyb:before {
+            content: "\e6f3";
+        }
+
+        .oui-canary-icon-schq-bzb:before {
+            content: "\e6f4";
+        }
+
+        .oui-canary-icon-sjzzs-ddb:before {
+            content: "\e6f2";
+        }
+
+        .oui-canary-icon-sjzzs-zdb:before {
+            content: "\e6e4";
+        }
+
+        .oui-canary-icon-lyfx:before {
+            content: "\e69a";
+        }
+
+        .oui-canary-icon-calendar:before {
+            content: "\e641";
+        }
+
+        .oui-canary-icon-aliww:before {
+            content: "\e668";
+        }
+
+        .oui-canary-icon-prev-o:before {
+            content: "\e6cf";
+        }
+
+        .oui-canary-icon-next-o:before {
+            content: "\e6d0";
+        }
+
+        .oui-canary-icon-favor:before {
+            content: "\e6d1";
+        }
+
+        .oui-canary-icon-favor-o:before {
+            content: "\e6d2";
+        }
+
+        .oui-canary-icon-doc:before {
+            content: "\e606";
+        }
+
+        .oui-canary-icon-video:before {
+            content: "\e6a3";
+        }
+
+        .oui-canary-icon-video-o:before {
+            content: "\e6a4";
+        }
+
+        .oui-canary-icon-faq:before {
+            content: "\e6bd";
+        }
+
+        .oui-canary-icon-faq-o:before {
+            content: "\e6be";
+        }
+
+        .oui-canary-icon-people:before {
+            content: "\e6dc";
+        }
+
+        .oui-canary-icon-money:before {
+            content: "\e6d4";
+        }
+
+        .oui-canary-icon-foot:before {
+            content: "\e6da";
+        }
+
+        .oui-canary-icon-eye:before {
+            content: "\e61c";
+        }
+
+        .oui-canary-icon-report:before {
+            content: "\e6ac";
+        }
+
+        .oui-canary-icon-bag-o:before {
+            content: "\e69d";
+        }
+
+        .oui-canary-icon-bag:before {
+            content: "\e69e";
+        }
+
+        .oui-canary-icon-warning-o:before {
+            content: "\e638";
+        }
+
+        .oui-canary-icon-download:before {
+            content: "\e64e";
+        }
+
+        .oui-canary-icon-del-col:before {
+            content: "\e6ef";
+        }
+
+        .oui-canary-icon-add-col:before {
+            content: "\e6ee";
+        }
+
+        .oui-canary-icon-attachment:before {
+            content: "\e6fd";
+        }
+
+        .oui-canary-icon-old-version:before {
+            content: "\e6f5";
+        }
+
+        .oui-canary-icon-new-version:before {
+            content: "\e6f0";
+        }
+
+        .oui-canary-icon-arrow-up:before {
+            content: "\e60a";
+        }
+
+        .oui-canary-icon-arrow-down:before {
+            content: "\e609";
+        }
+
+        .oui-canary-icon-customize:before {
+            content: "\e703";
+        }
+
+        .oui-canary-icon-realtime:before {
+            content: "\e702";
+        }
+
+        .oui-canary-icon-plus:before {
+            content: "\e63a";
+        }
+
+        .oui-canary-icon-plus2:before {
+            content: "\e628";
+        }
+
+        .oui-canary-icon-minus2:before {
+            content: "\e622";
+        }
+
+        .oui-canary-icon-offical:before {
+            content: "\e65c";
+        }
+
+        .oui-canary-icon-male:before {
+            content: "\e704";
+        }
+
+        .oui-canary-icon-female:before {
+            content: "\e705";
+        }
+
+        .oui-canary-icon-cancel:before {
+            content: "\e60e";
+        }
+
+        .oui-canary-icon-customized-act:before {
+            content: "\e70d";
+        }
+
+        .oui-canary-icon-tm-act:before {
+            content: "\e70c";
+        }
+
+        .oui-canary-icon-tb-act:before {
+            content: "\e70a";
+        }
+
+        .oui-canary-icon-ju-act:before {
+            content: "\e708";
+        }
+
+        .oui-canary-icon-tqg-act:before {
+            content: "\e70b";
+        }
+
+        .oui-canary-icon-shop-act:before {
+            content: "\e709";
+        }
+
+        .oui-canary-icon-flag:before {
+            content: "\e68f";
+        }
+
+        .oui-canary-icon-rr:before {
+            content: "\e71d";
+        }
+
+        .oui-canary-icon-ll:before {
+            content: "\e71c";
+        }
+
+        .oui-canary-icon-gerenzhongxin:before {
+            content: "\e75f";
+        }
+
+        .oui-canary-icon-clock:before {
+            content: "\e760";
+        }
+
+        .oui-canary-icon-zuozhanshi:before {
+            content: "\e957";
+        }
+
+        .oui-canary-icon-yingxiao:before {
+            content: "\e955";
+        }
+
+        .oui-canary-icon-wuliu:before {
+            content: "\e951";
+        }
+
+        .oui-canary-icon-liuliang:before {
+            content: "\e94e";
+        }
+
+        .oui-canary-icon-liuliang-a:before {
+            content: "\e93c";
+        }
+
+        .oui-canary-icon-shangpin:before {
+            content: "\e950";
+        }
+
+        .oui-canary-icon-jiaoyi:before {
+            content: "\e94a";
+        }
+
+        .oui-canary-icon-caiwu:before {
+            content: "\e94b";
+        }
+
+        .oui-canary-icon-shichang:before {
+            content: "\e953";
+        }
+
+        .oui-canary-icon-jingzheng:before {
+            content: "\e94d";
+        }
+
+        .oui-canary-icon-yewu:before {
+            content: "\e956";
+        }
+
+        .oui-canary-icon-qushu:before {
+            content: "\e954";
+        }
+
+        .oui-canary-icon-xueyuan:before {
+            content: "\e952";
+        }
+
+        .oui-canary-icon-shishi:before {
+            content: "\e94f";
+        }
+
+        .oui-canary-icon-fuwu:before {
+            content: "\e94c";
+        }
+
+        .oui-canary-icon-more:before {
+            content: "\e773";
+        }
+
+        .oui-canary-icon-nongcuntaobao:before {
+            content: "\e75d";
+        }
+
+        .oui-canary-icon-tianmaohaiwai:before {
+            content: "\e75c";
+        }
+
+        .oui-canary-icon-shenghuoyanjiusuo:before {
+            content: "\e75b";
+        }
+
+        .oui-canary-icon-neirongfenxi:before {
+            content: "\e755";
+        }
+
+        .oui-canary-icon-dianshitaobao:before {
+            content: "\e754";
+        }
+
+        .oui-canary-icon-tianmaoguoji:before {
+            content: "\e749";
+        }
+
+        .oui-canary-icon-shangjiaduanshipin:before {
+            content: "\e791";
+        }
+
+        .oui-canary-icon-taobaohaiwai:before {
+            content: "\e771";
+        }
+
+        .oui-canary-icon-llzh-lljk:before {
+            content: "\e710";
+        }
+
+        .oui-canary-icon-llzh-zdjh:before {
+            content: "\e711";
+        }
+
+        .oui-canary-icon-fa-report:before {
+            content: "\e6b3";
+        }
+
+        .oui-canary-icon-fa-book:before {
+            content: "\e715";
+        }
+
+        .oui-canary-icon-fa-tools:before {
+            content: "\e717";
+        }
+
+        .oui-canary-icon-fa-config:before {
+            content: "\e701";
+        }
+
+        .oui-canary-icon-fen-qi-mian-xi:before {
+            content: "\e849";
+        }
+
+        .oui-canary-icon-ren-qun-tui-jian:before {
+            content: "\e848";
+        }
+
+        .oui-canary-icon-tui-guang:before {
+            content: "\e847";
+        }
+
+        .oui-canary-icon-xin-ke-zhe-kou:before {
+            content: "\e846";
+        }

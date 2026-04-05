@@ -1,0 +1,178 @@
+/** oui-date-picker */
+        .oui-date-picker {
+            line-height: 28px;
+        }
+
+        .oui-date-picker.cycle-to-right {
+            text-align: right;
+        }
+
+        .oui-date-picker-current-date {
+            display: inline-block;
+            margin-right: 25px;
+        }
+
+        .oui-date-picker-particle-button {
+            display: inline-block;
+            float: right;
+        }
+
+        .oui-date-picker-particle-button button {
+            height: 26px;
+            border-radius: 0;
+        }
+
+        .oui-date-picker-particle-button button.ant-btn-primary {
+            background-color: #2062e6;
+            border-color: #2062e6;
+        }
+
+        .oui-date-picker-particle-button button.arrow[disabled] {
+            color: #cecece;
+            background-color: #fff;
+        }
+
+        .oui-date-picker-menu {
+            position: absolute;
+            display: none;
+            margin-top: 5px;
+            background-color: white;
+            border: 1px solid #cccccc;
+            z-index: 1050;
+        }
+
+        .oui-date-picker-menu.open {
+            display: block;
+            -webkit-animation: ouiSlideUpIn 0.3s;
+            animation: ouiSlideUpIn 0.3s;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .calendarContainer {
+            display: table;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .oui-dt-calendar-content {
+            display: table-cell;
+            height: 100%;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate {
+            padding: 0 22px 0 10px;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate.hasCountLimition {
+            padding-top: 20px;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeSwitch,
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeValue {
+            display: inline-block;
+            vertical-align: middle;
+            line-height: 42px;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeSwitch span {
+            display: inline-block;
+            padding: 0 10px;
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeSwitch span.active {
+            color: #2062e6;
+            border-bottom-color: #2062e6;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeValue {
+            float: right;
+            position: relative;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeValue .rangeUnmatchedMessage {
+            position: absolute;
+            color: #cecece;
+            left: 0;
+            top: -24px;
+        }
+
+        .oui-date-picker-menu .rangeWrapper .rangeOperate .rangeValue .rangeConfirmBtn {
+            margin-left: 30px;
+        }
+
+        .oui-date-picker-period-panel-message {
+            margin: 5px 0 10px;
+            color: #cecece;
+            text-align: center;
+        }
+
+        @-webkit-keyframes ouiSlideUpIn {
+            0% {
+                opacity: 0;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(0.8);
+                transform: scaleY(0.8);
+            }
+
+            to {
+                opacity: 1;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(1);
+                transform: scaleY(1);
+            }
+        }
+
+        @keyframes ouiSlideUpIn {
+            0% {
+                opacity: 0;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(0.8);
+                transform: scaleY(0.8);
+            }
+
+            to {
+                opacity: 1;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(1);
+                transform: scaleY(1);
+            }
+        }
+
+        @-webkit-keyframes ouiSlideUpOut {
+            0% {
+                opacity: 1;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(1);
+                transform: scaleY(1);
+            }
+
+            to {
+                opacity: 0;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(0.8);
+                transform: scaleY(0.8);
+            }
+        }
+
+        @keyframes ouiSlideUpOut {
+            0% {
+                opacity: 1;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(1);
+                transform: scaleY(1);
+            }
+
+            to {
+                opacity: 0;
+                -webkit-transform-origin: 0 0;
+                transform-origin: 0 0;
+                -webkit-transform: scaleY(0.8);
+                transform: scaleY(0.8);
+            }
+        }

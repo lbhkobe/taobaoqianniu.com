@@ -1,0 +1,36 @@
+/** oui-auto-complete */
+        .oui-auto-complete.search-popup {
+            -webkit-transition: width 0.3s, margin-left 0.3s;
+            transition: width 0.3s, margin-left 0.3s;
+            width: 0;
+            background: transparent;
+            border-radius: 0;
+        }
+
+        .oui-auto-complete.search-popup .ant-select-selection {
+            background: transparent;
+        }
+
+        .oui-auto-complete.search-popup input {
+            border: 0;
+            padding-left: 0;
+            padding-right: 0;
+            -webkit-box-shadow: none !important;
+            box-shadow: none !important;
+        }
+
+        .oui-auto-complete.search-popup,
+        .oui-auto-complete.search-popup:hover,
+        .oui-auto-complete.search-popup:focus {
+            border-bottom: 1px solid #e6e6e6;
+        }
+
+        .oui-auto-complete.search-popup.show {
+            width: 210px;
+            margin-left: 8px;
+        }
+
+        .search-popup-icon-wrapper .search-popup-icon {
+            cursor: pointer;
+            font-size: 16px;
+        }

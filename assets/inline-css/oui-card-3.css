@@ -1,0 +1,176 @@
+/** oui-card */
+        .oui-card {
+            background: #ffffff;
+            margin-bottom: 10px;
+            -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .oui-card-hoverable {
+            border: 1px solid #e6e6e6;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+            -webkit-transition: all .3s;
+            transition: all .3s;
+        }
+
+        .oui-card-hoverable:hover {
+            -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .oui-card-header-wrapper {
+            position: relative;
+            padding: 0 30px;
+            line-height: 50px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+
+        .oui-card-header-wrapper:before,
+        .oui-card-header-wrapper:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-card-header-wrapper:after {
+            clear: both;
+        }
+
+        .oui-card-title {
+            float: left;
+            font-size: 16px;
+            color: #333333;
+            margin: 0;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .oui-card-sub-title {
+            float: left;
+            font-size: 12px;
+            color: #999999;
+            margin: 0;
+            margin-right: 5px;
+        }
+
+        .oui-card-explanation-icon {
+            float: left;
+            margin-top: 20px;
+        }
+
+        .oui-card-notice {
+            position: relative;
+            clear: both;
+        }
+
+        .oui-card-notice .ant-message {
+            position: absolute;
+        }
+
+        .oui-card-content {
+            position: relative;
+            width: 100%;
+            padding: 0 30px 30px 30px;
+            min-height: 100px;
+        }
+
+        .oui-card-content:before,
+        .oui-card-content:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-card-content:after {
+            clear: both;
+        }
+
+        .oui-card-header {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .oui-card-header:before,
+        .oui-card-header:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-card-header:after {
+            clear: both;
+        }
+
+        .oui-card-header-msg-fixed .oui-card-message-content {
+            position: fixed;
+            top: 30px;
+            z-index: 1000;
+            -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            margin-left: 100px;
+        }
+
+        .oui-card-header .msg-enter .oui-card-message-content {
+            -webkit-transform: translate(-50%, 0%);
+            transform: translate(-50%, 0%);
+            opacity: 0.5;
+        }
+
+        .oui-card-header .msg-enter-active .oui-card-message-content,
+        .oui-card-header .msg-leave .oui-card-message-content {
+            -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            opacity: 1;
+            -webkit-transition: opacity .4s ease-out, -webkit-transform .4s ease-out;
+            transition: opacity .4s ease-out, -webkit-transform .4s ease-out;
+            transition: transform .4s ease-out, opacity .4s ease-out;
+            transition: transform .4s ease-out, opacity .4s ease-out, -webkit-transform .4s ease-out;
+        }
+
+        .oui-card-header .msg-leave-active .oui-card-message-content {
+            -webkit-transform: translate(-50%, -100%);
+            transform: translate(-50%, -100%);
+            opacity: 0.5;
+            -webkit-transition: opacity .4s ease-out, -webkit-transform .4s ease-out;
+            transition: opacity .4s ease-out, -webkit-transform .4s ease-out;
+            transition: transform .4s ease-out, opacity .4s ease-out;
+            transition: transform .4s ease-out, opacity .4s ease-out, -webkit-transform .4s ease-out;
+        }
+
+        .oui-card-header-pull-right {
+            float: right;
+        }
+
+        .oui-card-header-item-pull-left {
+            float: left;
+        }
+
+        .oui-card-header-item-pull-right {
+            float: right;
+        }
+
+        .oui-card-link {
+            color: #999999;
+            margin-left: 20px;
+        }
+
+        .oui-card-link i {
+            font-weight: 14px;
+            margin-left: 5px;
+        }
+
+        .oui-card-switch {
+            cursor: pointer;
+        }
+
+        .oui-card-switch-item-active {
+            color: #2062e6;
+        }
+
+        .oui-card-switch-item-separator {
+            margin: 0 5px;
+            color: #999999;
+        }
+
+        .oui-card-cover>* {
+            width: 100%;
+            display: block;
+        }

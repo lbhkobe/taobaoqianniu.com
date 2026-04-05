@@ -1,0 +1,242 @@
+/** oui-calendar-select */
+        .oui-calendar-select {
+            display: inline-block;
+        }
+
+        .oui-calendar-select-view {
+            cursor: pointer;
+        }
+
+        .oui-calendar-select-view-icon {
+            cursor: pointer;
+        }
+
+        .oui-calendar-select-view-icon-calendar {
+            padding-right: 8px;
+        }
+
+        .oui-calendar-select-view-icon-angle {
+            -webkit-transition: -webkit-transform .2s;
+            transition: -webkit-transform .2s;
+            transition: transform .2s;
+            transition: transform .2s, -webkit-transform .2s;
+        }
+
+        .oui-calendar-select-view-icon-angle-active {
+            -webkit-transform: rotate(-180deg);
+            transform: rotate(-180deg);
+        }
+
+        .oui-calendar-select-view-icon-btn {
+            display: inline-block;
+            width: 36px;
+        }
+
+        .oui-calendar-select-view-icon-btn:hover {
+            color: #2062e6;
+        }
+
+        .oui-calendar-select-view-value {
+            padding-right: 6px;
+        }
+
+        .oui-calendar-select-popup {
+            background: #ffffff;
+            text-align: center;
+            border: 1px solid #e6e6e6;
+            -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .oui-calendar-select-popup-range {
+            -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .oui-calendar-select-popup-range:before,
+        .oui-calendar-select-popup-range:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-calendar-select-popup-range:after {
+            clear: both;
+        }
+
+        .oui-calendar-select-popup-range-calendar:before,
+        .oui-calendar-select-popup-range-calendar:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-calendar-select-popup-range-calendar:after {
+            clear: both;
+        }
+
+        .oui-calendar-select-popup-range-item {
+            float: left;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }
+
+        .oui-calendar-select-popup-range-item-left {
+            border-right: none;
+        }
+
+        .oui-calendar-select-popup-range-item-right {
+            border-left: none;
+        }
+
+        .oui-calendar-select-popup-footer {
+            background: #ffffff;
+            padding: 4px 10px;
+            border: 1px solid #e6e6e6;
+            border-top: none;
+        }
+
+        .oui-calendar-select-popup-footer:before,
+        .oui-calendar-select-popup-footer:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-calendar-select-popup-footer:after {
+            clear: both;
+        }
+
+        .oui-calendar-select-popup-footer-button {
+            margin-left: 20px;
+            padding: 8px 14px;
+        }
+
+        .oui-calendar-select-popup-header {
+            font-weight: bold;
+            padding: 0 10px;
+            height: 45px;
+            line-height: 45px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+
+        .oui-calendar-select-popup-header-left,
+        .oui-calendar-select-popup-header-right {
+            color: #999999;
+            display: inline-block;
+            width: 72px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .oui-calendar-select-popup-header-center {
+            display: inline-block;
+            width: 54px;
+            cursor: pointer;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .oui-calendar-select-popup-header-center:hover {
+            color: #2062e6;
+        }
+
+        .oui-calendar-select-popup-header-arrow-placeholder {
+            width: 36px;
+            display: inline-block;
+        }
+
+        .oui-calendar-select-popup-content {
+            padding: 6px 10px 10px 10px;
+        }
+
+        .oui-calendar-select-popup-content-title {
+            padding-bottom: 2px;
+            color: #999999;
+        }
+
+        .oui-calendar-select-popup-content-title:before,
+        .oui-calendar-select-popup-content-title:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-calendar-select-popup-content-title:after {
+            clear: both;
+        }
+
+        .oui-calendar-select-popup-content-container {
+            width: 252px;
+        }
+
+        .oui-calendar-select-popup-content-container:before,
+        .oui-calendar-select-popup-content-container:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-calendar-select-popup-content-container:after {
+            clear: both;
+        }
+
+        .oui-calendar-select-popup-content-week:before,
+        .oui-calendar-select-popup-content-week:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-calendar-select-popup-content-week:after {
+            clear: both;
+        }
+
+        .oui-calendar-select-popup-content-week-isWeek:hover {
+            color: #2062e6;
+        }
+
+        .oui-calendar-select-popup-content-item {
+            float: left;
+            cursor: pointer;
+            height: 36px;
+            line-height: 36px;
+        }
+
+        .oui-calendar-select-popup-content-item-day {
+            width: 36px;
+        }
+
+        .oui-calendar-select-popup-content-item-month {
+            width: 72px;
+            margin: 6px 6px;
+        }
+
+        .oui-calendar-select-popup-content-item-quarter {
+            width: 86px;
+            margin: 13.5px 20px;
+        }
+
+        .oui-calendar-select-popup-content-item-year {
+            width: 60px;
+            margin: 6px 12px;
+        }
+
+        .oui-calendar-select-popup-content-item-current {
+            color: #ffffff;
+            background: #2062e6;
+            border-radius: 2px;
+        }
+
+        .oui-calendar-select-popup-content-item-hidden {
+            cursor: default;
+            background-color: #ffffff;
+        }
+
+        .oui-calendar-select-popup-content-item-hover {
+            color: #2062e6;
+        }
+
+        .oui-calendar-select-popup-content-item-disabled {
+            cursor: not-allowed !important;
+            color: #cecece !important;
+        }
+
+        .oui-calendar-select-popup-content-item-range {
+            color: #ffffff;
+            background: #2062e6;
+        }

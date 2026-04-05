@@ -1,0 +1,635 @@
+.lib-video,
+        .lib-video .vjs-center-poster {
+            z-index: 2
+        }
+
+        .lib-video video {
+            z-index: 1
+        }
+
+        .lib-video::-internal-media-controls-download-button {
+            display: none
+        }
+
+        .lib-video .interact-item {
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            background-image: url("assets\img\TB1_qhcPVXXXXcNXpXXXXXXXXXX-88-40.png");
+            background-size: contain;
+            background-repeat: no-repeat;
+            border: none;
+            background-color: transparent
+        }
+
+        .lib-video .vjs-control-bar {
+            width: 100%;
+            position: absolute;
+            z-index: 2;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-image: url("assets\img\TB1xK4uPVXXXXcRXXXXXXXXXXXX-750-80.png");
+            background-size: cover;
+            -webkit-transition: all .3s ease;
+            transition: all .3s ease;
+            opacity: 1;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: horizontal;
+            -webkit-flex-direction: row;
+            -moz-flex-direction: row;
+            -ms-flex-direction: row;
+            -o-flex-direction: row;
+            flex-direction: row;
+            display: -moz-box;
+            display: -webkit-box;
+            display: box;
+            -webkit-box-pack: space-between;
+            -moz-justify-content: space-between;
+            -ms-justify-content: space-between;
+            -o-justify-content: space-between;
+            -webkit-justify-content: space-between;
+            -ms-flex-pack: justify;
+            justify-content: space-between;
+            -webkit-box-align: center;
+            -moz-align-items: center;
+            -ms-align-items: center;
+            -o-align-items: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            text-align: justify
+        }
+
+        .vjs-control-bar .interact-item,
+        .vjs-control-bar .progress-wrap,
+        .vjs-control-bar .vjs-fullscreen-control,
+        .vjs-control-bar .vjs-play-control,
+        .vjs-control-bar .volume-wrap {
+            display: -moz-flex;
+            display: -webkit-flex;
+            display: -moz-flexbox;
+            display: -webkit-flexbox;
+            display: -ms-flexbox;
+            display: flex;
+            display: flexbox;
+            display: -moz-box;
+            display: -webkit-box;
+            display: box
+        }
+
+        .lib-video .vjs-control {
+            outline: none;
+            position: relative;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            -webkit-box-flex: none;
+            -webkit-flex: none;
+            -ms-flex: none;
+            flex: none
+        }
+
+        .lib-video .vjs-play-control,
+        .vjs-icon-play {
+            background-image: url("assets\img\TB1..XoPVXXXXX2XpXXXXXXXXXX-60-60.png");
+            background-size: cover;
+            content: ""
+        }
+
+        .vjs-icon-volume:before {
+            background-image: url("assets\img\TB1fdLdSFXXXXXAaXXXXXXXXXXX-80-80.png");
+            background-repeat: no-repeat;
+            background-position: 50%;
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            text-align: center
+        }
+
+        .vjs-icon-volume-muted:before {
+            background-image: url("assets\img\TB1A2bRSFXXXXahXXXXXXXXXXXX-80-80.png")
+        }
+
+        .lib-video .vjs-playing,
+        .vjs-icon-pause {
+            background-image: url("assets\img\TB1gkQVPFXXXXcwXVXXXXXXXXXX-60-60.png");
+            background-size: cover;
+            content: ""
+        }
+
+        .lib-video .vjs-fullscreen-control,
+        .vjs-icon-fullscreen-enter {
+            background-image: url("assets\img\TB1pIhEPVXXXXayXXXXXXXXXXXX-60-60.png");
+            background-size: cover;
+            content: ""
+        }
+
+        .lib-video.vjs-player-fullscreen-rotate .vjs-fullscreen-control,
+        .lib-video.vjs-player-fullscreen .vjs-fullscreen-control,
+        .vjs-icon-fullscreen-exit {
+            background-image: url("assets\img\TB1l9n5PVXXXXahXXXXXXXXXXXX-60-60.png");
+            background-size: cover;
+            content: ""
+        }
+
+        .lib-video .vjs-control-text {
+            border: 0;
+            clip: rect(0 0 0 0);
+            height: 1px;
+            margin: -1px;
+            overflow: hidden;
+            padding: 0;
+            position: absolute;
+            width: 1px
+        }
+
+        .vjs-center-container {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            top: 0;
+            text-align: center;
+            margin: auto;
+            z-index: 2
+        }
+
+        .vjs-center-start {
+            background-image: url("assets\img\TB1exduPVXXXXcIXpXXXXXXXXXX-136-136.png")
+        }
+
+        .vjs-center-retry,
+        .vjs-center-start {
+            background-size: contain;
+            border: none;
+            background-repeat: no-repeat;
+            cursor: pointer
+        }
+
+        .vjs-center-retry {
+            background-image: url("assets\img\TB1U1JfXMfHK1Jjy1zbXXahRFXa-200-200.png")
+        }
+
+        .vjs-center-container.error {
+            color: #fff;
+            width: 100%
+        }
+
+        .error-content {
+            opacity: 0;
+            display: none
+        }
+
+        .vjs-center-container.error .error-content {
+            opacity: 1;
+            display: inline-block
+        }
+
+        .vjs-center-container.error.loading .vjs-center-load,
+        .vjs-center-container.error .vjs-center-start {
+            opacity: 0;
+            display: none
+        }
+
+        .vjs-center-container .vjs-center-load {
+            opacity: 0;
+            display: none;
+            border-radius: 100%;
+            -webkit-animation-fill-mode: both;
+            animation-fill-mode: both;
+            border-color: #fff;
+            border-style: solid;
+            border-bottom-color: transparent;
+            background: transparent !important;
+            -webkit-animation: rotate .75s 0s linear infinite;
+            animation: rotate .75s 0s linear infinite
+        }
+
+        .vjs-progress-bar .current-time,
+        .vjs-progress-bar .total-time {
+            color: #fff;
+            text-align: center;
+            display: inline-block;
+            vertical-align: middle;
+            font-weight: 400 !important
+        }
+
+        .vjs-progress-bar .current-time em,
+        .vjs-progress-bar .total-time em {
+            display: inline-block;
+            font-weight: 400 !important;
+            float: left;
+            color: #fff;
+            vertical-align: middle;
+            font-style: normal
+        }
+
+        .vjs-progress-bar .progress-bar {
+            position: relative;
+            display: block;
+            width: 100%;
+            background-color: hsla(0, 0%, 100%, .4)
+        }
+
+        .vjs-progress-bar .progress-bar-wrap,
+        .vjs-volume-bar .volume-bar {
+            position: relative;
+            -moz-box-flex: 1;
+            -webkit-box-flex: 1;
+            width: 20%;
+            -webkit-flex: 1;
+            -ms-flex: 1;
+            flex: 1;
+            background-color: hsla(0, 0%, 100%, .4)
+        }
+
+        .vjs-progress-bar .progress,
+        .vjs-volume-bar .volume {
+            width: 0;
+            top: 0;
+            left: 0;
+            background: #ff5000;
+            position: absolute
+        }
+
+        .vjs-progress-bar .progress .control:after,
+        .vjs-volume-bar .volume .control:after {
+            position: absolute;
+            content: "";
+            border-radius: 100%;
+            background: #fff
+        }
+
+        .vjs-progress-bar .vjs-progress-tag {
+            border-radius: 100%;
+            background: #fff;
+            position: absolute
+        }
+
+        .vjs-danmaku-container {
+            position: absolute;
+            left: 0;
+            top: 0;
+            overflow: "hidden";
+            width: 100%;
+            height: 100%
+        }
+
+        .vjs-danmaku-item p {
+            vertical-align: middle
+        }
+
+        .lib-video::-webkit-media-controls-enclosure {
+            overflow: hidden
+        }
+
+        .lib-video {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden
+        }
+
+        .lib-video::-webkit-media-controls-start-playback-button {
+            display: none
+        }
+
+        .lib-video video {
+            background: #000;
+            width: 100%;
+            height: 100%
+        }
+
+        .vjs-hidden {
+            display: none !important
+        }
+
+        .vjs-opacity-hidden {
+            opacity: 0 !important
+        }
+
+        .lib-video .vjs-big-play-button:before,
+        .lib-video .vjs-control:before {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            text-align: center
+        }
+
+        .vjs-body-fullscreen {
+            overflow-x: hidden;
+            overflow-y: hidden;
+            overflow: hidden;
+            max-width: 100%
+        }
+
+        .vjs-body-fullscreen .lib-video.vjs-player-fullscreen,
+        .vjs-body-fullscreen .lib-video.vjs-player-fullscreen-rotate {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 9999;
+            width: 100%;
+            height: 100%
+        }
+
+        .vjs-body-fullscreen .vjs-android-bg-mask {
+            width: 100%;
+            height: 100%;
+            position: fixed;
+            background: #000;
+            z-index: 1;
+            left: 0;
+            top: 0
+        }
+
+        .vjs-button {
+            background-color: transparent;
+            border: none;
+            color: #fff;
+            outline: none
+        }
+
+        .vjs-has-started.vjs-user-inactive.vjs-playing .vjs-control-bar {
+            visibility: hidden;
+            opacity: 0;
+            -webkit-transition: visibility 1s, opacity 1s;
+            transition: visibility 1s, opacity 1s
+        }
+
+        .vjs-audio.vjs-has-started.vjs-user-inactive.vjs-playing .vjs-control-bar {
+            opacity: 1;
+            visibility: visible
+        }
+
+        .lib-video .vjs-play-control,
+        .vjs-icon-play {
+            left: 0
+        }
+
+        .vjs-icon-play-circle {
+            font-family: VideoJS;
+            font-weight: 400;
+            font-style: normal
+        }
+
+        .vjs-icon-play-circle:before {
+            content: "\F102"
+        }
+
+        .lib-video,
+        .lib-video .vjs-fullscreen-control,
+        .lib-video.vjs-player-fullscreen .vjs-fullscreen-control,
+        .vjs-icon-fullscreen-enter,
+        .vjs-icon-fullscreen-exit {
+            font-family: VideoJS;
+            font-weight: 400;
+            font-style: normal
+        }
+
+        .lib-video .vjs-control:focus,
+        .lib-video .vjs-control:focus:before,
+        .lib-video .vjs-control:hover:before {
+            text-shadow: 0 0 1em #fff
+        }
+
+        .vjs-no-flex .vjs-control {
+            display: table-cell;
+            vertical-align: middle
+        }
+
+        .vjs-center-container.loading .vjs-center-load {
+            opacity: 1;
+            display: inline-block
+        }
+
+        @-webkit-keyframes rotate {
+            0% {
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg)
+            }
+
+            50% {
+                -webkit-transform: rotate(180deg);
+                transform: rotate(180deg)
+            }
+
+            to {
+                -webkit-transform: rotate(1turn);
+                transform: rotate(1turn)
+            }
+        }
+
+        @keyframes rotate {
+            0% {
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg)
+            }
+
+            50% {
+                -webkit-transform: rotate(180deg);
+                transform: rotate(180deg)
+            }
+
+            to {
+                -webkit-transform: rotate(1turn);
+                transform: rotate(1turn)
+            }
+        }
+
+        .vjs-center-container.loading .vjs-center-start {
+            display: none
+        }
+
+        .vjs-center-poster,
+        .vjs-mock-mask {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            z-index: 1;
+            background: #000
+        }
+
+        .vjs-center-poster {
+            opacity: 1;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            overflow: hidden;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: 50%
+        }
+
+        .vjs-has-started .vjs-center-container .vjs-center-start,
+        .vjs-has-started .vjs-center-poster,
+        .vjs-has-started .vjs-mock-mask {
+            display: none
+        }
+
+        .vjs-flash {
+            width: 100%;
+            height: 100%
+        }
+
+        .progress-wrap {
+            display: inline-block\9\0;
+            -moz-box-flex: 1;
+            -webkit-box-flex: 1;
+            width: 20%;
+            -webkit-flex: 1;
+            -ms-flex: 1;
+            flex: 1;
+            overflow: hidden
+        }
+
+        .vjs-progress-bar,
+        .vjs-volume-bar {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            vertical-align: top;
+            display: -ms-flexbox;
+            display: -moz-box;
+            display: -webkit-box;
+            display: box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-orient: horizontal;
+            -moz-flex-direction: row;
+            -ms-flex-direction: row;
+            -o-flex-direction: row;
+            -webkit-flex-direction: row;
+            flex-direction: row;
+            -webkit-box-pack: space-between;
+            -moz-justify-content: space-between;
+            -ms-justify-content: space-between;
+            -o-justify-content: space-between;
+            -webkit-justify-content: space-between;
+            -ms-flex-pack: justify;
+            justify-content: space-between;
+            -webkit-box-align: center;
+            -moz-align-items: center;
+            -ms-align-items: center;
+            -o-align-items: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center
+        }
+
+        .vjs-progress-bar .progress .control,
+        .vjs-volume-bar .volume .control {
+            position: absolute;
+            background: 0 0;
+            right: 0;
+            top: 0
+        }
+
+        .vjs-danmaku-item {
+            -webkit-transition: all 4s linear;
+            transition: all 4s linear;
+            overflow: hidden;
+            vertical-align: middle
+        }
+
+        .playback-rate-wrap {
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: horizontal;
+            -webkit-flex-direction: row;
+            -moz-flex-direction: row;
+            -ms-flex-direction: row;
+            -o-flex-direction: row;
+            flex-direction: row;
+            display: -moz-box;
+            display: -webkit-box;
+            display: box;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            cursor: pointer;
+            box-sizing: border-box
+        }
+
+        .vjs-playback-rate {
+            text-align: center;
+            color: #fff
+        }
+
+        .vjs-context-popup {
+            display: none;
+            width: 120px;
+            height: auto;
+            position: absolute;
+            z-index: 99999;
+            overflow: hidden
+        }
+
+        .vjs-context-popup.show {
+            display: block
+        }
+
+        .vjs-context-menu {
+            padding: 5px 0;
+            width: 120px;
+            height: auto;
+            color: #fff;
+            border-radius: 2px;
+            background: rgba(28, 28, 28, .9);
+            text-shadow: 0 0 2px rgba(0, 0, 0, .5);
+            margin: 0;
+            list-style: none;
+            display: block
+        }
+
+        .vjs-context-menu.fadeIn {
+            -webkit-animation-name: qm-player_line-popup-fadeIn;
+            animation-name: qm-player_line-popup-fadeIn;
+            -webkit-animation-duration: .4s;
+            animation-duration: .4s;
+            -webkit-animation-fill-mode: both;
+            animation-fill-mode: both
+        }
+
+        .vjs-context-menu-item {
+            -webkit-transition: all .3s linear;
+            transition: all .3s linear;
+            line-height: 28px;
+            padding: 0 17px;
+            color: #ddd;
+            cursor: pointer
+        }
+
+        .vjs-context-menu-item:hover {
+            background: #555
+        }
+
+        .vjs-context-menu-item-log-input {
+            position: absolute;
+            left: -9999px
+        }

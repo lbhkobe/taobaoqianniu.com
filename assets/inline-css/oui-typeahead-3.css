@@ -1,0 +1,62 @@
+/** oui-typeahead */
+        .oui-typeahead .oui-typeahead-del-icon {
+            cursor: pointer;
+        }
+
+        .oui-typeahead-dropdown-wrapper {
+            background: #ffffff;
+            border: 1px solid #e6e6e6;
+            overflow: hidden;
+            border-top: none;
+        }
+
+        .oui-typeahead-dropdown {
+            overflow: scroll;
+        }
+
+        .oui-typeahead-dropdown-item {
+            padding: 8px 10px;
+            cursor: pointer;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+
+        .oui-typeahead-dropdown-item-current {
+            color: #2062e6;
+            background-color: #f0f7ff;
+        }
+
+        .oui-typeahead-dropdown-item-active {
+            color: #2062e6;
+        }
+
+        .oui-typeahead-extra {
+            border-top: 1px solid #e6e6e6;
+        }
+
+        .oui-typeahead-dropdown-empty {
+            width: 100%;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+            font-size: 14px;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+        }
+
+        .oui-typeahead-dropdown-info-icon {
+            color: #2062e6;
+            font-size: 1.5em !important;
+            margin-right: 10px;
+        }

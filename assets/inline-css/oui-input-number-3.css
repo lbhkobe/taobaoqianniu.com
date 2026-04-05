@@ -1,0 +1,14 @@
+/** oui-input-number */
+        .ant-input-number:hover {
+            border-color: #4987f2;
+        }
+
+        .ant-input-number:focus {
+            border-color: #1145bf;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }
+
+        .ant-input-number-disabled:hover {
+            border-color: #e6e6e6;
+        }

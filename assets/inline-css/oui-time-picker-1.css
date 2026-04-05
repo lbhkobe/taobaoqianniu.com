@@ -1,0 +1,15 @@
+/** oui-time-picker */
+        .oui-time-picker .ant-time-picker-input:hover {
+            border-color: #4987f2;
+        }
+
+        .oui-time-picker .ant-time-picker-input:focus,
+        .oui-time-picker .ant-time-picker-input:active {
+            border-color: #1145bf;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }
+
+        .oui-time-picker .ant-time-picker-input[disabled]:hover {
+            border-color: #e6e6e6;
+        }

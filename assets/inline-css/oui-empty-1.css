@@ -1,0 +1,42 @@
+/** oui-empty */
+        .oui-empty {
+            margin: 0 8px;
+            font-size: 14px;
+            line-height: 22px;
+            text-align: center;
+        }
+
+        .oui-empty-image {
+            height: 100px;
+            margin-bottom: 8px;
+        }
+
+        .oui-empty-image img {
+            height: 100%;
+        }
+
+        .oui-empty-description {
+            margin: 0;
+        }
+
+        .oui-empty-footer {
+            margin-top: 16px;
+        }
+
+        .oui-empty-normal {
+            margin: 32px 0;
+            color: rgba(0, 0, 0, 0.25);
+        }
+
+        .oui-empty-normal .oui-empty-image {
+            height: 40px;
+        }
+
+        .oui-empty-small {
+            margin: 8px 0;
+            color: rgba(0, 0, 0, 0.25);
+        }
+
+        .oui-empty-small .oui-empty-image {
+            height: 35px;
+        }

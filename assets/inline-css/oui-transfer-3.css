@@ -1,0 +1,8 @@
+/** oui-transfer */
+        .oui-transfer .ant-input:hover {
+            border-color: #4987f2;
+        }
+
+        .oui-transfer .ant-input-disabled:hover {
+            border-color: #e6e6e6;
+        }

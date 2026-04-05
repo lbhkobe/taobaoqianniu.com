@@ -1,0 +1,93 @@
+/** oui-index-cell */
+        .oui-pull-left {
+            float: left !important;
+        }
+
+        .oui-pull-right {
+            float: right !important;
+        }
+
+        .oui-index-cell {
+            line-height: initial;
+            padding: 20px 40px 20px 0;
+        }
+
+        .oui-index-cell-indexName {
+            color: #333333;
+            font-size: 14px;
+            display: inline-block;
+        }
+
+        .oui-index-cell-indexName .oui-n-icon {
+            margin-left: 10px;
+        }
+
+        .oui-index-cell-sub-indexName {
+            color: #999999;
+            font-size: 12px;
+            display: inline-block;
+            margin-left: 10px;
+        }
+
+        .oui-index-cell-unit {
+            font-size: 12px;
+            color: #333333;
+        }
+
+        .oui-index-cell-indexValue {
+            color: #333333;
+            font-size: 24px;
+            margin-bottom: 11px;
+        }
+
+        .oui-index-cell-descIcon {
+            font-size: 14px;
+            margin-left: 4px;
+            color: #D8D8D8;
+        }
+
+        .oui-index-cell-indexChange {
+            color: #999999;
+            font-size: 12px;
+            max-width: 150px;
+        }
+
+        .oui-index-cell-indexChange:before,
+        .oui-index-cell-indexChange:after {
+            content: " ";
+            display: table;
+        }
+
+        .oui-index-cell-indexChange:after {
+            clear: both;
+        }
+
+        .oui-index-cell-less-warning,
+        .oui-index-cell-trend-down {
+            color: #00A854;
+        }
+
+        .oui-index-cell-greater-warning,
+        .oui-index-cell-trend-up {
+            color: #F04134;
+        }
+
+        .oui-index-cell-ratioTrendIcon {
+            margin-left: 5px;
+            display: inline-block;
+            width: 12px;
+            position: relative;
+            bottom: 0px;
+        }
+
+        .oui-index-cell-errorIcon {
+            color: #F04134;
+            position: absolute;
+            right: -16px;
+            bottom: 1px;
+        }
+
+        .oui-index-cell-value-error-desc {
+            color: #F04134;
+            font-size: 12px;
+        }

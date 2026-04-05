@@ -169,27 +169,27 @@
         r(t);
       }, 1);
     }
-    function r(n) {
-      var t = u._sufei_log;
-      if ((null == t && (t = 0.001), !(i.random() > t))) {
-        c(
-          {
-            code: 1,
-            msg: (n + "").substr(0, 1e3),
-            pid: "sufeidata",
-            page: l.href.split(/[#?]/)[0],
-            query: l.search.substr(1),
-            hash: l.hash,
-            referrer: u.referrer,
-            title: u.title,
-            ua: f.userAgent,
-            rel: d,
-            c1: e(),
-          },
-          "//gm.mmstat.com/fsp.1.1?",
-        );
-      }
-    }
+    // function r(n) {
+    //   var t = u._sufei_log;
+    //   if ((null == t && (t = 0.001), !(i.random() > t))) {
+    //     c(
+    //       {
+    //         code: 1,
+    //         msg: (n + "").substr(0, 1e3),
+    //         pid: "sufeidata",
+    //         page: l.href.split(/[#?]/)[0],
+    //         query: l.search.substr(1),
+    //         hash: l.hash,
+    //         referrer: u.referrer,
+    //         title: u.title,
+    //         ua: f.userAgent,
+    //         rel: d,
+    //         c1: e(),
+    //       },
+    //       "//gm.mmstat.com/fsp.1.1?",
+    //     );
+    //   }
+    // }
     // function a(n, t, r) {
     //   if (!(_.indexOf("XueXi") >= 0)) {
     //     n = (n || "").substr(0, 2e3);

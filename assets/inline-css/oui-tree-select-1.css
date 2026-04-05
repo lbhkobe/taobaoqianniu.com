@@ -1,0 +1,63 @@
+/** oui-tree-select */
+        .oui-tree-select .ant-select-selection:hover {
+            border-color: #4987f2;
+        }
+
+        .oui-tree-select .ant-select-selection:focus,
+        .oui-tree-select .ant-select-selection:active {
+            border-color: #1145bf;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }
+
+        .ant-select-tree:focus {
+            outline: none;
+        }
+
+        .ant-select-tree .ant-select-tree-checkbox-inner {
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+        }
+
+        .ant-select-tree .ant-select-tree-checkbox-inner:after {
+            left: 3px;
+            top: -1px;
+            border-width: 1px;
+        }
+
+        .ant-select-tree .ant-select-tree-checkbox-indeterminate .ant-select-tree-checkbox-inner {
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+            background-color: #2062e6;
+            border-color: #2062e6;
+        }
+
+        .ant-select-tree .ant-select-tree-checkbox-indeterminate .ant-select-tree-checkbox-inner:after {
+            left: 1px;
+            top: 4px;
+            border: 1px solid #fff;
+            border-width: 1px;
+            background-color: transparent;
+            -webkit-transform: scaleY(0.6);
+            transform: scaleY(0.6);
+            width: 9px;
+            height: 1px;
+        }
+
+        .ant-select-tree-dropdown [role=listbox]:focus {
+            outline: none;
+        }
+
+        .ant-select-open .ant-select-selection,
+        .ant-select-focused .ant-select-selection {
+            -webkit-box-shadow: none;
+            box-shadow: none;
+        }
+
+        .ant-select-disabled .ant-select-selection:hover,
+        .ant-select-disabled .ant-select-selection:focus,
+        .ant-select-disabled .ant-select-selection:active {
+            border-color: #e6e6e6;
+        }

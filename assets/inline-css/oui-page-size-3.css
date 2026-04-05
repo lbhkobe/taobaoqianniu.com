@@ -1,0 +1,13 @@
+/** oui-page-size */
+        .oui-page-size .oui-page-size-left,
+        .oui-page-size .oui-page-size-right {
+            display: inline-block;
+        }
+
+        .oui-page-size .oui-page-size-left {
+            margin-right: 5px;
+        }
+
+        .oui-page-size .oui-page-size-right {
+            margin-left: 5px;
+        }
