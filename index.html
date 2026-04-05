@@ -1816,7 +1816,7 @@
                                                                                                                 <g
                                                                                                                     class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis">
                                                                                                                     <g
-                                                                                                                        class="recharts-cartesian-axis-ticks">
+                                                                                                                        id="main-chart-xaxis" class="recharts-cartesian-axis-ticks">
                                                                                                                         <g
                                                                                                                             class="recharts-layer recharts-cartesian-axis-tick">
                                                                                                                             <text
@@ -2392,7 +2392,7 @@
                                                                                                                 <g
                                                                                                                     class="recharts-layer recharts-cartesian-axis recharts-yAxis yAxis">
                                                                                                                     <g
-                                                                                                                        class="recharts-cartesian-axis-ticks">
+                                                                                                                        id="main-chart-yaxis" class="recharts-cartesian-axis-ticks">
                                                                                                                         <g
                                                                                                                             class="recharts-layer recharts-cartesian-axis-tick">
                                                                                                                             <text
@@ -2514,6 +2514,7 @@
                                                                                                                 <g
                                                                                                                     class="recharts-layer recharts-line">
                                                                                                                     <path
+                                                                                                                        id="main-chart-line"
                                                                                                                         name="支付金额"
                                                                                                                         stroke-width="2"
                                                                                                                         fill-opacity="1"
@@ -2567,7 +2568,7 @@
                                                                                                                                 fill="#2062E6">
                                                                                                                             </rect>
                                                                                                                         </svg><span
-                                                                                                                            class="oui-pro-chart-component-legend-content-text">支付金额</span>
+                                                                                                                            id="main-chart-legend-text" class="oui-pro-chart-component-legend-content-text">支付金额</span>
                                                                                                                     </li>
                                                                                                                 </ul>
                                                                                                             </div>
@@ -3529,6 +3530,7 @@
 
                 // ── Dynamic trend chart: "商品动销-支付金额" ──
                 updateTrendChart(startDate, endDate, periodType);
+                updateMainChart(startDate, endDate, periodType);
             };
 
             const updateTrendChart = (startDate, endDate, periodType, metricField) => {
@@ -3634,6 +3636,144 @@
                     } else {
                         iconSpan.className += 'anticon-caret-certain oui-canary-icon oui-canary-icon-caret-certain oui-index-cell-caret-certain';
                     }
+                }
+            };
+
+            // ── Main trend chart (large 2308×300) helper functions ──
+            const niceYMax = (max) => {
+                if (max <= 0) return 4;
+                const roughStep = max / 4;
+                const magnitude = Math.pow(10, Math.floor(Math.log10(roughStep)));
+                const normalized = roughStep / magnitude;
+                let niceNorm;
+                if (normalized <= 1) niceNorm = 1;
+                else if (normalized <= 2) niceNorm = 2;
+                else if (normalized <= 5) niceNorm = 5;
+                else niceNorm = 10;
+                return niceNorm * magnitude * 4;
+            };
+
+            const fmtYVal = (val) => {
+                if (val === 0) return '0';
+                if (val >= 10000) {
+                    const v = val / 10000;
+                    return (v % 1 === 0 ? v.toFixed(0) : v.toFixed(1)) + '\u4e07';
+                }
+                return val % 1 === 0 ? val.toString() : val.toFixed(2);
+            };
+
+            const updateMainChart = (startDate, endDate, periodType, metricField) => {
+                metricField = metricField || selectedChartField;
+                const xAxisGroup = document.getElementById('main-chart-xaxis');
+                const yAxisGroup = document.getElementById('main-chart-yaxis');
+                const linePath   = document.getElementById('main-chart-line');
+                const legendTextEl = document.getElementById('main-chart-legend-text');
+                if (!xAxisGroup || !yAxisGroup || !linePath || !window.MOCK) return;
+
+                // Chart area constants
+                const X_START = 21, X_END = 2288;
+                const Y_TOP = 50, Y_BOTTOM = 270;
+                const CHART_W = X_END - X_START; // 2267
+                const CHART_H = Y_BOTTOM - Y_TOP; // 220
+
+                // 1. Collect data points and labels based on period type
+                let dataPoints = [];
+                let labels = [];
+
+                if (periodType === 'month') {
+                    const start = new Date(startDate);
+                    const year  = start.getFullYear();
+                    const month = start.getMonth(); // 0-indexed
+                    for (let i = 11; i >= 0; i--) {
+                        let m = month - i;
+                        let y = year;
+                        while (m < 0) { m += 12; y--; }
+                        const monthStart = `${y}-${pad2(m + 1)}-01`;
+                        const daysInM   = daysInMonth(y, m + 1);
+                        const monthEnd  = `${y}-${pad2(m + 1)}-${pad2(daysInM)}`;
+                        const agg = window.MOCK.getRange(monthStart, monthEnd);
+                        dataPoints.push(agg[metricField] || 0);
+                        labels.push(`${m + 1}\u6708`);
+                    }
+                } else if (periodType === 'week') {
+                    const start = new Date(startDate);
+                    for (let i = 23; i >= 0; i--) {
+                        const weekStart = new Date(start);
+                        weekStart.setDate(weekStart.getDate() - i * 7);
+                        const weekEnd = new Date(weekStart);
+                        weekEnd.setDate(weekEnd.getDate() + 6);
+                        const ws = weekStart.toISOString().slice(0, 10);
+                        const we = weekEnd.toISOString().slice(0, 10);
+                        const agg = window.MOCK.getRange(ws, we);
+                        dataPoints.push(agg[metricField] || 0);
+                        labels.push(ws.slice(5)); // "MM-DD"
+                    }
+                } else {
+                    // day / 30days / 7days / realtime: 30 daily data points
+                    const end = new Date(endDate);
+                    for (let i = 29; i >= 0; i--) {
+                        const d = new Date(end);
+                        d.setDate(d.getDate() - i);
+                        const key = d.toISOString().slice(0, 10);
+                        const dayData = window.MOCK.DATA[key];
+                        dataPoints.push(dayData ? (dayData[metricField] || 0) : 0);
+                        labels.push(key.slice(5)); // "MM-DD"
+                    }
+                }
+
+                if (dataPoints.length === 0) return;
+                const n = dataPoints.length;
+
+                // 2. Y-axis scale
+                const maxVal = Math.max(...dataPoints);
+                const yMax   = niceYMax(maxVal);
+                const yStep  = yMax / 4;
+                const Y_POSITIONS = [270, 215, 160, 105, 50]; // 5 tick pixel positions
+
+                // 3. X-axis step
+                const xStep = n > 1 ? CHART_W / (n - 1) : CHART_W;
+
+                // 4. Update X-axis ticks
+                let xHTML = '';
+                labels.forEach((label, i) => {
+                    const x = (X_START + i * xStep).toFixed(4);
+                    xHTML += `<g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="2307" height="30" stroke="none" x="${x}" y="282" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#999"><tspan x="${x}" dy="0.71em">${label}</tspan></text></g>`;
+                });
+                xAxisGroup.innerHTML = xHTML;
+
+                // 5. Update Y-axis ticks
+                let yHTML = '';
+                for (let j = 0; j < 5; j++) {
+                    const val = j * yStep;
+                    const yPx = Y_POSITIONS[j];
+                    yHTML += `<g class="recharts-layer recharts-cartesian-axis-tick"><text fill="#999" x="-7" y="${yPx}" text-anchor="start" dx="10" dy="-4">${fmtYVal(val)}</text></g>`;
+                }
+                yAxisGroup.innerHTML = yHTML;
+
+                // 6. Generate line path (Catmull-Rom → cubic bezier)
+                const points = dataPoints.map((v, i) => ({
+                    x: X_START + i * xStep,
+                    y: yMax > 0 ? Y_BOTTOM - (v / yMax) * CHART_H : Y_BOTTOM
+                }));
+                let d = `M${points[0].x.toFixed(3)},${points[0].y.toFixed(3)}`;
+                for (let i = 0; i < points.length - 1; i++) {
+                    const p0 = points[Math.max(0, i - 1)];
+                    const p1 = points[i];
+                    const p2 = points[i + 1];
+                    const p3 = points[Math.min(points.length - 1, i + 2)];
+                    const cp1x = p1.x + (p2.x - p0.x) / 6;
+                    const cp1y = p1.y + (p2.y - p0.y) / 6;
+                    const cp2x = p2.x - (p3.x - p1.x) / 6;
+                    const cp2y = p2.y - (p3.y - p1.y) / 6;
+                    d += `C${cp1x.toFixed(3)},${cp1y.toFixed(3)},${cp2x.toFixed(3)},${cp2y.toFixed(3)},${p2.x.toFixed(3)},${p2.y.toFixed(3)}`;
+                }
+                linePath.setAttribute('d', d);
+
+                // 7. Update legend text
+                if (legendTextEl) {
+                    const card   = document.querySelector(`.multiple-line-selectable[data-chart-field="${metricField}"]`);
+                    const nameEl = card ? card.querySelector('.oui-index-cell-indexName') : null;
+                    legendTextEl.textContent = nameEl ? nameEl.textContent.trim() : metricField;
                 }
             };
 
@@ -4028,6 +4168,7 @@
                     // Re-render the trend chart with the new metric
                     if (currentStartDate && currentEndDate) {
                         updateTrendChart(currentStartDate, currentEndDate, currentPeriodType, selectedChartField);
+                        updateMainChart(currentStartDate, currentEndDate, currentPeriodType, selectedChartField);
 
                         // Update header comparison card
                         const headerComp = document.getElementById("trend-header-comparison");
